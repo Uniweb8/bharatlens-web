@@ -27,8 +27,9 @@
   <div id="gate" class="card">
     <h2>Bharat Lens — Governing Body Admin</h2>
     <p style="font-size:13px;color:#475569;margin-bottom:14px;">Article 29 Sovereign Control Panel (bharatlenshq.com)</p>
-    <input id="pin-in" type="password" placeholder="Enter Admin Passcode (default: goldenstar2026)" />
-    <button class="btn btn-gold" style="width:100%;margin-top:12px;" onclick="unlock()">Unlock Admin Panel</button>
+    <input id="pin-in" type="password" placeholder="Enter your private Admin Passcode" />
+    <button class="btn btn-gold" style="width:100%;margin-top:12px;" onclick="unlock()">Unlock / Set Passcode</button>
+    <p id="pin-hint" style="font-size:11px;color:#64748B;margin-top:10px;"></p>
   </div>
 
   <div id="panel" style="display:none;">
@@ -71,9 +72,30 @@
 <script>
 let ARTICLES = [];
 
-function unlock() {
-  const saved = localStorage.getItem('bl_admin_pin') || 'goldenstar2026';
-  if (document.getElementById('pin-in').value === saved) {
+(function(){
+  if (!localStorage.getItem('bl_admin_pin_hash')) {
+    document.getElementById('pin-hint').textContent = 'First-time device setup: enter a strong private passcode to lock this browser.';
+  }
+})();
+
+async function sha256(str) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+async function unlock() {
+  const val = document.getElementById('pin-in').value;
+  if (!val || val.length < 6) return alert('Passcode must be at least 6 characters.');
+  const h = await sha256(val);
+  const saved = localStorage.getItem('bl_admin_pin_hash');
+  if (!saved) {
+    localStorage.setItem('bl_admin_pin_hash', h);
+    document.getElementById('gate').style.display = 'none';
+    document.getElementById('panel').style.display = 'block';
+    loadArticles();
+    return;
+  }
+  if (h === saved) {
     document.getElementById('gate').style.display = 'none';
     document.getElementById('panel').style.display = 'block';
     loadArticles();
