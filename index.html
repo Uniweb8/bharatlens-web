@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bharat Lens — Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy</title>
+<meta name="description" content="Official Bharat Lens (bharatlenshq.com) portal: verified deep-dive analytical reports on ISRO Gaganyaan, DRDO AMCA, BrahMos-2, Indian Economy & Geopolitics." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Bharat Lens" />
+<meta property="og:title" content="Bharat Lens — Deep-Dive Analysis on India's Space, Defense & Geopolitics" />
+<meta property="og:description" content="Verified primary-source documentary analysis on ISRO, DRDO, Indian Economy & Global Affairs." />
+<meta property="og:url" content="https://bharatlenshq.com/" />
+<meta property="og:image" content="https://bharatlenshq.com/assets/brahmos2.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@BharatLens_HQ" />
+<link rel="canonical" href="https://bharatlenshq.com/" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:wght@700;900&family=Noto+Sans+Devanagari:wght@500;700;800&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsMediaOrganization",
+  "name": "Bharat Lens",
+  "url": "https://bharatlenshq.com",
+  "sameAs": [
+    "https://www.youtube.com/@BharatLens_HQ",
+    "https://x.com/BharatLens_HQ",
+    "https://www.instagram.com/bharatlens_hq/",
+    "https://www.facebook.com/profile.php?id=61598009308530"
+  ]
+}
+</script>
+<style>
+  :root {
+    --navy: #070D19; --navy-2: #0F172A; --gold: #F59E0B; --gold-bright: #FACC15;
+    --green: #16A34A; --bg: #F8FAFC; --card: #FFFFFF; --text: #0F172A; --muted: #475569; --border: #E2E8F0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', 'Noto Sans Devanagari', sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; }
+  a { color: inherit; text-decoration: none; }
+
+  /* Reading Progress Bar */
+  #read-progress { position: fixed; top: 0; left: 0; height: 4px; width: 0%; background: linear-gradient(90deg, #F59E0B, #FACC15, #22C55E); z-index: 200; transition: width 0.08s linear; }
+
+  /* Top Tricolor + Live Ticker */
+  .tricolor-bar { height: 4px; background: linear-gradient(90deg, #FF9933 0%, #FF9933 33.3%, #FFFFFF 33.3%, #FFFFFF 66.6%, #138808 66.6%, #138808 100%); }
+  .ticker-bar { background: #020617; color: #E2E8F0; font-size: 12px; font-weight: 700; padding: 7px 0; overflow: hidden; border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .ticker-wrap { max-width: 1220px; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; gap: 14px; }
+  .ticker-tag { background: #DC2626; color: #fff; padding: 2px 9px; border-radius: 4px; font-size: 11px; font-weight: 900; letter-spacing: 0.8px; flex-shrink: 0; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.65; } }
+  .ticker-text { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #CBD5E1; }
+
+  /* Sticky Masthead */
+  header { background: rgba(7, 13, 25, 0.96); backdrop-filter: blur(12px); color: #fff; position: sticky; top: 0; z-index: 100; box-shadow: 0 6px 24px rgba(7,13,25,0.2); }
+  .nav-wrap { max-width: 1220px; margin: 0 auto; padding: 14px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+  .brand { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+  .brand-logo { width: 42px; height: 42px; border-radius: 11px; background: linear-gradient(135deg, #FACC15, #D97706); display: grid; place-items: center; font-weight: 900; font-size: 18px; color: #070D19; box-shadow: 0 4px 14px rgba(245,158,11,0.35); }
+  .brand-title { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 900; letter-spacing: -0.3px; }
+  .brand-sub { font-size: 11px; color: #94A3B8; letter-spacing: 1.2px; text-transform: uppercase; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .nav-btn { background: transparent; border: 1px solid rgba(255,255,255,0.16); color: #E2E8F0; padding: 7px 14px; border-radius: 99px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s ease; }
+  .nav-btn:hover, .nav-btn.active { background: #F59E0B; color: #070D19; border-color: #F59E0B; font-weight: 800; }
+  .admin-link { background: rgba(250,204,21,0.12); border: 1px solid rgba(250,204,21,0.4); color: #FDE68A; padding: 7px 14px; border-radius: 99px; font-size: 12px; font-weight: 700; transition: 0.2s; }
+  .admin-link:hover { background: rgba(250,204,21,0.25); }
+
+  .container { max-width: 1220px; margin: 0 auto; padding: 28px 20px 64px; }
+
+  /* Cinematic Hero Feature */
+  .hero { position: relative; border-radius: 22px; overflow: hidden; background: #070D19; color: #fff; margin-bottom: 34px; box-shadow: 0 22px 48px rgba(7,13,25,0.22); min-height: 410px; display: grid; grid-template-columns: 1.35fr 1fr; align-items: stretch; }
+  .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.34; transition: transform 6s ease; }
+  .hero:hover .hero-bg { transform: scale(1.04); }
+  .hero-grad { position: absolute; inset: 0; background: linear-gradient(110deg, rgba(7,13,25,0.95) 0%, rgba(7,13,25,0.82) 55%, rgba(7,13,25,0.68) 100%); }
+  .hero-left, .hero-right { position: relative; z-index: 2; padding: 38px; display: flex; flex-direction: column; justify-content: center; }
+  .badge { display: inline-block; width: fit-content; background: rgba(250,204,21,0.18); border: 1px solid #FACC15; color: #FDE047; font-size: 12px; font-weight: 800; padding: 5px 13px; border-radius: 99px; letter-spacing: 0.8px; text-transform: uppercase; margin-bottom: 14px; }
+  .hero h1 { font-family: 'Playfair Display', serif; font-size: 34px; line-height: 1.22; margin-bottom: 10px; }
+  .hero-hi { font-size: 17px; color: #FDE68A; font-weight: 700; margin-bottom: 14px; }
+  .hero p { color: #CBD5E1; font-size: 15px; margin-bottom: 22px; }
+  .hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .h-stat { background: rgba(15,23,42,0.75); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; padding: 16px; transition: transform 0.2s; }
+  .h-stat:hover { transform: translateY(-3px); border-color: rgba(250,204,21,0.5); }
+  .h-stat .v { font-size: 21px; font-weight: 900; color: #FACC15; }
+  .h-stat .l { font-size: 12px; color: #CBD5E1; margin-top: 3px; font-weight: 600; }
+  .btn-primary { background: linear-gradient(135deg, #FACC15, #F59E0B); color: #070D19; border: none; padding: 13px 24px; border-radius: 10px; font-weight: 900; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; width: fit-content; box-shadow: 0 8px 20px rgba(245,158,11,0.3); transition: transform 0.2s; }
+  .btn-primary:hover { transform: translateY(-2px); }
+
+  /* Series Hub Strip */
+  .series-strip { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+  .series-pill { background: #fff; border: 1.5px solid var(--border); padding: 10px 18px; border-radius: 12px; font-size: 13px; font-weight: 800; color: var(--navy); cursor: pointer; display: flex; align-items: center; gap: 8px; transition: all 0.2s; }
+  .series-pill:hover, .series-pill.active { background: var(--navy); color: #FACC15; border-color: var(--navy); transform: translateY(-2px); }
+
+  /* Toolbar */
+  .toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 22px; }
+  .search-input { flex: 1; min-width: 240px; max-width: 420px; padding: 12px 16px; border: 1.5px solid var(--border); border-radius: 12px; font-size: 14px; background: #fff; transition: border-color 0.2s; }
+  .search-input:focus { outline: none; border-color: var(--gold); }
+  .section-head { font-family: 'Playfair Display', serif; font-size: 25px; font-weight: 900; color: var(--navy); border-left: 5px solid var(--gold); padding-left: 14px; }
+
+  /* Documentary Article Cards */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; margin-bottom: 46px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.25s ease, box-shadow 0.25s ease; cursor: pointer; animation: fadeUp 0.45s ease both; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+  .card:hover { transform: translateY(-6px); box-shadow: 0 20px 36px rgba(15,23,42,0.11); border-color: #CBD5E1; }
+  .card-img-wrap { position: relative; height: 196px; overflow: hidden; background: #070D19; }
+  .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+  .card:hover .card-img-wrap img { transform: scale(1.07); }
+  .card-tag { position: absolute; top: 12px; left: 12px; background: rgba(7,13,25,0.85); backdrop-filter: blur(6px); color: #FACC15; border: 1px solid rgba(250,204,21,0.45); font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 99px; letter-spacing: 0.6px; text-transform: uppercase; }
+  .card-body { padding: 20px 22px 18px; display: flex; flex-direction: column; flex: 1; justify-content: space-between; }
+  .card h3 { font-family: 'Playfair Display', serif; font-size: 19px; line-height: 1.34; color: var(--navy); margin-bottom: 8px; }
+  .card-hi { font-size: 14px; font-weight: 700; color: #B45309; margin-bottom: 10px; }
+  .card p { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
+  .card-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); padding-top: 12px; font-size: 12px; color: var(--muted); font-weight: 700; }
+
+  /* Deep Article Reader */
+  #reader-view { display: none; background: #fff; border: 1px solid var(--border); border-radius: 22px; overflow: hidden; max-width: 940px; margin: 0 auto 44px; box-shadow: 0 16px 40px rgba(15,23,42,0.08); animation: fadeUp 0.35s ease; }
+  .reader-cover { width: 100%; height: 340px; object-fit: cover; display: block; background: #070D19; }
+  .reader-pad { padding: 34px 40px 42px; }
+  .back-btn { background: #F1F5F9; border: 1px solid var(--border); color: var(--navy); padding: 9px 16px; border-radius: 9px; font-weight: 700; font-size: 13px; cursor: pointer; margin-bottom: 20px; }
+  .reader-title { font-family: 'Playfair Display', serif; font-size: 32px; line-height: 1.28; color: var(--navy); margin-bottom: 10px; }
+  .reader-hi { font-size: 19px; font-weight: 800; color: #B45309; margin-bottom: 16px; }
+  .share-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 22px; }
+  .share-btn { padding: 8px 14px; border-radius: 8px; font-size: 12px; font-weight: 800; color: #fff; display: inline-flex; align-items: center; gap: 6px; }
+  .share-wa { background: #16A34A; }
+  .share-x { background: #0F172A; }
+  .stat-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 22px 0; }
+  .stat-pill { background: #F8FAFC; border: 1px solid var(--border); border-left: 4px solid var(--navy); border-radius: 10px; padding: 14px; }
+  .stat-pill .sv { font-size: 18px; font-weight: 900; color: var(--navy); }
+  .stat-pill .sl { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .article-sec { margin: 26px 0; }
+  .article-sec h2 { font-family: 'Playfair Display', serif; font-size: 22px; color: var(--navy); margin-bottom: 10px; }
+  .article-sec p { font-size: 16.5px; color: #1E293B; line-height: 1.85; }
+  .yt-box { margin: 28px 0; background: linear-gradient(135deg, #070D19, #1E293B); color: #fff; border-radius: 16px; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+  .poll-box { margin: 28px 0; background: #FFFBEB; border: 1.5px solid #F59E0B; border-radius: 16px; padding: 24px; }
+  .poll-opt { width: 100%; text-align: left; background: #fff; border: 1.5px solid #E2E8F0; border-radius: 10px; padding: 13px 16px; margin-top: 10px; font-size: 15px; font-weight: 700; cursor: pointer; display: flex; justify-content: space-between; transition: 0.15s; }
+  .poll-opt:hover { border-color: #D97706; background: #FEF3C7; }
+  .sources-box { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+  .related-box { margin-top: 28px; padding-top: 20px; border-top: 2px solid var(--border); }
+
+  /* Policies */
+  .policy-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 22px; }
+  .policy-card { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+  .policy-card h4 { font-size: 16px; color: var(--navy); margin-bottom: 8px; }
+  .policy-card p { font-size: 13.5px; color: var(--muted); }
+
+  footer { background: var(--navy); color: #CBD5E1; padding: 40px 20px; margin-top: 48px; }
+  .foot-wrap { max-width: 1220px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; align-items: center; }
+  .social-links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; font-weight: 700; }
+  .social-links a { color: #FDE68A; }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-left, .hero-right { padding: 24px; }
+    .hero h1 { font-size: 26px; }
+    .reader-pad { padding: 22px; }
+    .reader-cover { height: 220px; }
+  }
+</style>
+</head>
+<body>
+<div id="read-progress"></div>
+<div class="tricolor-bar"></div>
+<div class="ticker-bar">
+  <div class="ticker-wrap">
+    <span class="ticker-tag">LIVE REPORTS</span>
+    <div class="ticker-text">BrahMos-2 Mach 8 Hypersonic Analysis • AMCA ₹15,000 Cr 5th-Gen Stealth Jet • ISRO Gaganyaan Complete 4-Part Series • India Mega Trade Deals Hat-Trick</div>
+  </div>
+</div>
+
+<header>
+  <div class="nav-wrap">
+    <div class="brand" onclick="showHome()">
+      <div class="brand-logo">BL</div>
+      <div>
+        <div class="brand-title">Bharat Lens</div>
+        <div class="brand-sub">bharatlenshq.com • Deep Analysis</div>
+      </div>
+    </div>
+    <nav id="cat-nav">
+      <button class="nav-btn active" onclick="filterCat('All', this)">All Reports</button>
+      <button class="nav-btn" onclick="filterCat('Space & ISRO', this)">Space & ISRO</button>
+      <button class="nav-btn" onclick="filterCat('Defense', this)">Defense</button>
+      <button class="nav-btn" onclick="filterCat('Economy', this)">Economy</button>
+      <button class="nav-btn" onclick="filterCat('Geopolitics', this)">Geopolitics</button>
+      <a class="admin-link" href="/admin/">Admin Panel</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div id="home-view">
+    <section class="hero" id="hero-slot"></section>
+
+    <div class="series-strip" id="series-strip">
+      <div class="series-pill active" onclick="filterSeries('All', this)">All Series</div>
+      <div class="series-pill" onclick="filterSeries('Gaganyaan', this)">🚀 Gaganyaan Series (4 Parts)</div>
+      <div class="series-pill" onclick="filterSeries('India Power', this)">✈️ India Power Series (2 Parts)</div>
+      <div class="series-pill" onclick="filterSeries('Economy & Trade', this)">📈 Economy & Trade</div>
+      <div class="series-pill" onclick="filterSeries('Geopolitics', this)">🌐 Geopolitics</div>
+    </div>
+
+    <div class="toolbar">
+      <h2 class="section-head">Deep-Dive Analytical Reports</h2>
+      <input class="search-input" id="search-box" type="search" placeholder="Search ISRO, Gaganyaan, AMCA, BrahMos-2, UNSC..." oninput="renderGrid()" />
+    </div>
+
+    <section class="grid" id="articles-grid"></section>
+
+    <h2 class="section-head" id="about">Editorial Standards & Policies</h2>
+    <section class="policy-grid">
+      <div class="policy-card">
+        <h4>About Bharat Lens</h4>
+        <p>Bharat Lens (bharatlenshq.com) is an independent Indian data journalism & documentary analysis platform covering ISRO spaceflight, indigenous defense, economic policy, and global geopolitics with verified primary sources.</p>
+      </div>
+      <div class="policy-card">
+        <h4>Editorial & Fact-Checking Policy</h4>
+        <p>Every report cites official primary sources including ISRO, DRDO, PIB, Ministry of External Affairs, and UN records. We uphold strict neutrality, constitutional dignity, and zero misinformation.</p>
+      </div>
+      <div class="policy-card">
+        <h4>Privacy, Terms & Contact</h4>
+        <p>We respect reader privacy and never sell personal data. Poll votes are anonymous. All analytical reports are for educational & public awareness purposes. Editorial Desk: adityarajput07delhi@gmail.com</p>
+      </div>
+    </section>
+  </div>
+
+  <article id="reader-view"></article>
+</main>
+
+<footer>
+  <div class="foot-wrap">
+    <div>
+      <strong style="color:#fff;font-size:17px;">Bharat Lens (bharatlenshq.com)</strong>
+      <div style="font-size:12px;margin-top:4px;">© 2026 Bharat Lens HQ • Independent Data, Defense & Geopolitics Media Brand</div>
+    </div>
+    <div class="social-links">
+      <a href="https://www.youtube.com/@BharatLens_HQ" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://x.com/BharatLens_HQ" target="_blank" rel="noopener">X (Twitter)</a>
+      <a href="https://www.instagram.com/bharatlens_hq/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=61598009308530" target="_blank" rel="noopener">Facebook</a>
+      <a href="/admin/">Admin Panel</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+let DATA = { articles: [] };
+let currentCat = 'All';
+let currentSeries = 'All';
+
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+  document.getElementById('read-progress').style.width = pct + '%';
+});
+
+async function init() {
+  const localOverride = localStorage.getItem('bharatlens_custom_articles');
+  const res = await fetch('/data/articles.json');
+  DATA = await res.json();
+  if (localOverride) { try { DATA.articles = JSON.parse(localOverride); } catch(e) {} }
+  renderHero();
+  renderGrid();
+  handleHash();
+  window.addEventListener('hashchange', handleHash);
+}
+
+function renderHero() {
+  const feat = DATA.articles.find(a => a.featured) || DATA.articles[0];
+  if (!feat) return;
+  document.getElementById('hero-slot').innerHTML = `
+    <img class="hero-bg" src="${feat.cover || '/assets/brahmos2.jpg'}" alt="${feat.title}" />
+    <div class="hero-grad"></div>
+    <div class="hero-left">
+      <span class="badge">${feat.series} • ${feat.part} • ${feat.date}</span>
+      <h1>${feat.title}</h1>
+      <div class="hero-hi">${feat.titleHi}</div>
+      <p>${feat.summary}</p>
+      <button class="btn-primary" onclick="openArticle('${feat.id}')">Read Full Deep-Dive Report →</button>
+    </div>
+    <div class="hero-right">
+      <div class="hero-stats">
+        ${feat.keyStats.map(s => `<div class="h-stat"><div class="v">${s.value}</div><div class="l">${s.label}</div></div>`).join('')}
+      </div>
+    </div>
+  `;
+}
+
+function filterCat(cat, btn) {
+  currentCat = cat; currentSeries = 'All';
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  document.querySelectorAll('.series-pill').forEach((p, i) => p.classList.toggle('active', i === 0));
+  showHome();
+  renderGrid();
+}
+
+function filterSeries(ser, pill) {
+  currentSeries = ser; currentCat = 'All';
+  document.querySelectorAll('.series-pill').forEach(p => p.classList.remove('active'));
+  if (pill) pill.classList.add('active');
+  document.querySelectorAll('.nav-btn').forEach((b, i) => b.classList.toggle('active', i === 0));
+  renderGrid();
+}
+
+function renderGrid() {
+  const q = (document.getElementById('search-box')?.value || '').toLowerCase();
+  const list = DATA.articles.filter(a => {
+    const matchCat = currentCat === 'All' || a.category === currentCat;
+    const matchSer = currentSeries === 'All' || a.series === currentSeries;
+    const matchQ = !q || (a.title + ' ' + a.titleHi + ' ' + a.summary + ' ' + a.series).toLowerCase().includes(q);
+    return matchCat && matchSer && matchQ;
+  });
+  document.getElementById('articles-grid').innerHTML = list.map(a => `
+    <div class="card" onclick="openArticle('${a.id}')">
+      <div class="card-img-wrap">
+        <img src="${a.cover || '/assets/gaganyaan.jpg'}" alt="${a.title}" loading="lazy" />
+        <span class="card-tag">${a.series} • ${a.part}</span>
+      </div>
+      <div class="card-body">
+        <div>
+          <h3>${a.title}</h3>
+          <div class="card-hi">${a.titleHi}</div>
+          <p>${a.summary}</p>
+        </div>
+        <div class="card-foot">
+          <span>${a.date} • ${a.readTime}</span>
+          <span style="color:#D97706;">Read Report →</span>
+        </div>
+      </div>
+    </div>
+  `).join('') || '<p style="color:#64748B;">No matching reports found.</p>';
+}
+
+function openArticle(id) { location.hash = 'article/' + id; }
+
+function showHome() {
+  if (location.hash) history.pushState('', document.title, window.location.pathname);
+  document.getElementById('home-view').style.display = 'block';
+  document.getElementById('reader-view').style.display = 'none';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function votePoll(articleId, idx) {
+  const key = 'bl_poll_' + articleId;
+  const counts = JSON.parse(localStorage.getItem(key) || '[14, 11]');
+  counts[idx] = (counts[idx] || 0) + 1;
+  localStorage.setItem(key, JSON.stringify(counts));
+  localStorage.setItem(key + '_voted', String(idx));
+  handleHash();
+}
+
+function handleHash() {
+  const h = location.hash;
+  if (!h.startsWith('#article/')) {
+    document.getElementById('home-view').style.display = 'block';
+    document.getElementById('reader-view').style.display = 'none';
+    return;
+  }
+  const id = h.replace('#article/', '');
+  const a = DATA.articles.find(x => x.id === id);
+  if (!a) return showHome();
+
+  document.title = `${a.title} | Bharat Lens`;
+  document.getElementById('home-view').style.display = 'none';
+  const rv = document.getElementById('reader-view');
+  rv.style.display = 'block';
+
+  const key = 'bl_poll_' + a.id;
+  const counts = JSON.parse(localStorage.getItem(key) || '[14, 11]');
+  const total = counts.reduce((s, n) => s + n, 0) || 1;
+  const voted = localStorage.getItem(key + '_voted');
+  const shareUrl = encodeURIComponent(`https://bharatlenshq.com/#article/${a.id}`);
+  const shareTxt = encodeURIComponent(`${a.titleHi} — Read full analysis on Bharat Lens:`);
+  const related = DATA.articles.filter(x => x.id !== a.id && (x.series === a.series || x.category === a.category)).slice(0, 2);
+
+  rv.innerHTML = `
+    <img class="reader-cover" src="${a.cover || '/assets/brahmos2.jpg'}" alt="${a.title}" />
+    <div class="reader-pad">
+      <button class="back-btn" onclick="showHome()">← Back to All Reports</button>
+      <div style="font-size:12px;font-weight:800;color:#D97706;text-transform:uppercase;margin-bottom:8px;">${a.category} • ${a.series} (${a.part}) • ${a.date} • ${a.readTime}</div>
+      <h1 class="reader-title">${a.title}</h1>
+      <div class="reader-hi">${a.titleHi}</div>
+      <div class="share-bar">
+        <a class="share-btn share-wa" href="https://api.whatsapp.com/send?text=${shareTxt}%20${shareUrl}" target="_blank" rel="noopener">Share on WhatsApp</a>
+        <a class="share-btn share-x" href="https://twitter.com/intent/tweet?text=${shareTxt}&url=${shareUrl}" target="_blank" rel="noopener">Share on X</a>
+      </div>
+      <p style="font-size:16px;color:#475569;margin-bottom:16px;">${a.summary}</p>
+      <div class="stat-strip">
+        ${a.keyStats.map(s => `<div class="stat-pill"><div class="sv">${s.value}</div><div class="sl">${s.label}</div></div>`).join('')}
+      </div>
+      ${a.sections.map(sec => `<div class="article-sec"><h2>${sec.heading}</h2><p>${sec.body}</p></div>`).join('')}
+      <div class="yt-box">
+        <div><strong>Watch the 60fps Official Bharat Lens Short on YouTube</strong><div style="font-size:13px;color:#CBD5E1;">Verified visual documentary summary for this report</div></div>
+        <a class="btn-primary" href="https://www.youtube.com/shorts/${a.ytId}" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+      </div>
+      <div class="poll-box">
+        <div style="font-size:12px;font-weight:800;color:#B45309;text-transform:uppercase;">Live Reader Debate Poll</div>
+        <h3 style="margin-top:6px;font-size:19px;">${a.poll.question}</h3>
+        ${a.poll.options.map((opt, idx) => {
+          const pct = Math.round((counts[idx] / total) * 100);
+          return `<button class="poll-opt" onclick="votePoll('${a.id}', ${idx})"><span>${opt}${voted === String(idx) ? ' ✓' : ''}</span><span style="color:#D97706;">${voted !== null ? pct + '%' : 'Vote'}</span></button>`;
+        }).join('')}
+      </div>
+      <div class="sources-box"><strong>Primary Verified Sources:</strong> ${a.sources.join(' • ')}</div>
+      ${related.length ? `<div class="related-box"><strong style="font-size:15px;color:#070D19;">Continue Reading in This Series:</strong><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:12px;">${related.map(r => `<div style="border:1px solid #E2E8F0;border-radius:12px;padding:14px;cursor:pointer;" onclick="openArticle('${r.id}')"><div style="font-size:11px;font-weight:800;color:#D97706;">${r.series} • ${r.part}</div><div style="font-weight:800;margin-top:4px;font-size:14px;">${r.title}</div></div>`).join('')}</div></div>` : ''}
+    </div>
+  `;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+init();
+</script>
+</body>
+</html>

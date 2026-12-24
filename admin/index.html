@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bharat Lens — Governing Body Admin Panel</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Inter', sans-serif; background: #F8FAFC; color: #0F172A; padding: 24px; }
+  .wrap { max-width: 1020px; margin: 0 auto; }
+  .top { display: flex; justify-content: space-between; align-items: center; background: #0B132B; color: #fff; padding: 18px 24px; border-radius: 14px; margin-bottom: 24px; }
+  .card { background: #fff; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px; margin-bottom: 22px; }
+  h2 { font-size: 18px; margin-bottom: 14px; color: #0B132B; }
+  label { display: block; font-size: 13px; font-weight: 700; margin: 10px 0 4px; color: #334155; }
+  input, textarea, select { width: 100%; padding: 10px 12px; border: 1.5px solid #CBD5E1; border-radius: 8px; font-size: 14px; font-family: inherit; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .btn { background: #0B132B; color: #fff; border: none; padding: 10px 18px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 13px; }
+  .btn-gold { background: #F59E0B; color: #0B132B; }
+  .btn-red { background: #DC2626; color: #fff; padding: 6px 12px; font-size: 12px; }
+  .item { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #E2E8F0; gap: 12px; }
+  #gate { max-width: 420px; margin: 80px auto; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div id="gate" class="card">
+    <h2>Bharat Lens — Governing Body Admin</h2>
+    <p style="font-size:13px;color:#475569;margin-bottom:14px;">Article 29 Sovereign Control Panel (bharatlenshq.com)</p>
+    <input id="pin-in" type="password" placeholder="Enter Admin Passcode (default: goldenstar2026)" />
+    <button class="btn btn-gold" style="width:100%;margin-top:12px;" onclick="unlock()">Unlock Admin Panel</button>
+  </div>
+
+  <div id="panel" style="display:none;">
+    <div class="top">
+      <div><strong>Bharat Lens Admin Panel</strong><div style="font-size:12px;color:#CBD5E1;">Sovereign Governing Body Regulation • bharatlenshq.com</div></div>
+      <div style="display:flex;gap:10px;">
+        <button class="btn btn-gold" onclick="exportJson()">Export articles.json Backup</button>
+        <a class="btn" href="/" style="text-decoration:none;">View Live Site</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Publish New Deep-Dive Article</h2>
+      <div class="row">
+        <div><label>English Title</label><input id="f-title" placeholder="Article Headline..." /></div>
+        <div><label>Hindi Headline</label><input id="f-title-hi" placeholder="हिंदी हेडलाइन..." /></div>
+      </div>
+      <div class="row">
+        <div><label>Category</label><select id="f-cat"><option>Space & ISRO</option><option>Defense</option><option>Economy</option><option>Geopolitics</option></select></div>
+        <div><label>Series / Part</label><input id="f-series" placeholder="e.g. India Power • Part 3" /></div>
+      </div>
+      <div class="row">
+        <div><label>YouTube Short ID</label><input id="f-yt" placeholder="e.g. 3YkeQ0_1Un4" /></div>
+        <div><label>Primary Sources (comma-separated)</label><input id="f-src" placeholder="ISRO, PIB, DRDO" /></div>
+      </div>
+      <label>Executive Summary</label>
+      <textarea id="f-sum" rows="2"></textarea>
+      <label>Full Analysis Body</label>
+      <textarea id="f-body" rows="4"></textarea>
+      <button class="btn btn-gold" style="margin-top:14px;" onclick="addArticle()">+ Save & Publish Article</button>
+    </div>
+
+    <div class="card">
+      <h2>Manage Published Articles (<span id="count">0</span>)</h2>
+      <div id="list"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+let ARTICLES = [];
+
+function unlock() {
+  const saved = localStorage.getItem('bl_admin_pin') || 'goldenstar2026';
+  if (document.getElementById('pin-in').value === saved) {
+    document.getElementById('gate').style.display = 'none';
+    document.getElementById('panel').style.display = 'block';
+    loadArticles();
+  } else {
+    alert('Invalid passcode');
+  }
+}
+
+async function loadArticles() {
+  const ov = localStorage.getItem('bharatlens_custom_articles');
+  if (ov) { ARTICLES = JSON.parse(ov); }
+  else { const r = await fetch('/data/articles.json'); const d = await r.json(); ARTICLES = d.articles; }
+  renderList();
+}
+
+function renderList() {
+  document.getElementById('count').textContent = ARTICLES.length;
+  document.getElementById('list').innerHTML = ARTICLES.map((a, i) => `
+    <div class="item">
+      <div><strong>${a.title}</strong><div style="font-size:12px;color:#64748B;">${a.category} • ${a.date} ${a.featured ? '• ★ FEATURED HERO' : ''}</div></div>
+      <div style="display:flex;gap:8px;">
+        <button class="btn" style="padding:6px 10px;font-size:12px;" onclick="setHero(${i})">Set Hero</button>
+        <button class="btn btn-red" onclick="delArt(${i})">Delete</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function saveLocal() {
+  localStorage.setItem('bharatlens_custom_articles', JSON.stringify(ARTICLES));
+  renderList();
+}
+
+function addArticle() {
+  const title = document.getElementById('f-title').value.trim();
+  if (!title) return alert('Title required');
+  const id = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 48);
+  ARTICLES.unshift({
+    id, series: document.getElementById('f-series').value || 'Special Report', part: 'Analysis',
+    category: document.getElementById('f-cat').value, date: new Date().toISOString().slice(0,10),
+    readTime: '5 min read', featured: false, ytId: document.getElementById('f-yt').value.trim(),
+    title, titleHi: document.getElementById('f-title-hi').value.trim() || title,
+    summary: document.getElementById('f-sum').value.trim(),
+    keyStats: [{ label: 'Verified', value: 'Primary Data' }, { label: 'Platform', value: 'Bharat Lens' }],
+    sections: [{ heading: 'Deep-Dive Analysis', body: document.getElementById('f-body').value.trim() }],
+    sources: (document.getElementById('f-src').value || 'Bharat Lens Research').split(',').map(s => s.trim()),
+    poll: { question: 'इस विषय पर आपकी क्या राय है?', options: ['सहमत हूँ', 'असहमत हूँ'] }
+  });
+  saveLocal();
+  alert('Article published locally! Click "Export articles.json Backup" to sync to GitHub.');
+}
+
+function setHero(idx) {
+  ARTICLES.forEach((a, i) => a.featured = (i === idx));
+  saveLocal();
+}
+
+function delArt(idx) {
+  if (!confirm('Delete this article?')) return;
+  ARTICLES.splice(idx, 1);
+  saveLocal();
+}
+
+function exportJson() {
+  const blob = new Blob([JSON.stringify({ site: { brand: 'Bharat Lens', domain: 'https://bharatlenshq.com', lastUpdated: new Date().toISOString() }, articles: ARTICLES }, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'articles.json';
+  a.click();
+}
+</script>
+</body>
+</html>
