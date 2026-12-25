@@ -1,0 +1,26 @@
+{
+  "name": "Bharat Lens — India Deep Analysis",
+  "short_name": "Bharat Lens",
+  "description": "Verified deep-dive analytical reports on India's Space (ISRO), Defense (DRDO), Economy & Geopolitics.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#070D19",
+  "theme_color": "#070D19",
+  "categories": ["news", "education"],
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
