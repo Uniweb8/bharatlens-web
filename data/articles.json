@@ -4,9 +4,123 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-24T22:50:00+05:30"
+    "lastUpdated": "2026-12-25T17:20:05+05:30"
   },
   "articles": [
+    {
+      "id": "india-upi-vs-visa-mastercard-global-dominance",
+      "cover": "/assets/upi.jpg",
+      "series": "India Power",
+      "part": "Part 3",
+      "category": "Economy",
+      "date": "2026-12-25",
+      "readTime": "6 min read",
+      "featured": true,
+      "ytId": "m-0UbW1s1Ro",
+      "noteProductId": "BLHQ-NOTE-UPI-DPI",
+      "title": "UPI vs. Visa & Mastercard: How India's Zero-Fee Payment Rail Captured 49% of Global Real-Time Transactions",
+      "titleHi": "₹0 फीस और 2 सेकंड में पेमेंट! कैसे भारत के UPI ने दुनिया के 49% रियल-टाइम पेमेंट्स पर कब्ज़ा कर लिया?",
+      "summary": "An in-depth economic and technological breakdown of how NPCI's Unified Payments Interface surpassed 21+ billion monthly transactions, bypassed 2–3% card interchange fees, and expanded across 7+ countries.",
+      "keyStats": [
+        {
+          "label": "Global RT Share",
+          "value": "~49% of World"
+        },
+        {
+          "label": "Monthly Volume",
+          "value": "21B+ Txns / Mo"
+        },
+        {
+          "label": "Merchant Fee",
+          "value": "0% (₹0 MDR)"
+        },
+        {
+          "label": "Global Presence",
+          "value": "7+ Countries Live"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Public Protocol vs. Private Duopoly: The 0% MDR Disruption",
+          "body": "Traditional international card networks like Visa and Mastercard operate multi-layered private interchange infrastructure that charges merchants between 1.5% and 3.0% on every sale. India's NPCI inverted this model by building UPI as an open, interoperable public utility on top of bank accounts—allowing any QR code to work seamlessly with any app and any bank at zero merchant fee (0% MDR) with near-instant 2-second bank-to-bank settlement."
+        },
+        {
+          "heading": "2. Scale Never Seen Before: 21+ Billion Monthly Transactions",
+          "body": "From ₹10 roadside tea stalls to ₹1,00,000 commercial invoices, UPI now processes over 21 billion monthly transactions exceeding ₹25 lakh crore in monthly value. According to ACI Worldwide and RBI data, India alone accounts for nearly half (~49%) of all real-time digital payments globally—far ahead of Brazil's Pix, China, Thailand, and the United States."
+        },
+        {
+          "heading": "3. Going Global: France, UAE, Singapore & Beyond",
+          "body": "Through NPCI International Payments Limited (NIPL), UPI is live across 7+ nations including France, the United Arab Emirates, Singapore (via PayNow), Sri Lanka, Mauritius, Nepal, and Bhutan—enabling Indian travelers and diaspora to scan and pay directly in Rupees while positioning India's payment architecture as a sovereign global benchmark."
+        }
+      ],
+      "sources": [
+        "NPCI Official Monthly Statistics",
+        "Reserve Bank of India (RBI)",
+        "ACI Worldwide Prime Time for Real-Time Report"
+      ],
+      "poll": {
+        "question": "क्या अगले 5 साल में UPI पूरी दुनिया में Visa और Mastercard को पीछे छोड़ देगा?",
+        "options": [
+          "हाँ — ₹0 फीस और 2-सेकंड स्पीड को कोई नहीं हरा सकता",
+          "नहीं — ग्लोबल क्रेडिट कार्ड इकोसिस्टम अभी बहुत मज़बूत है"
+        ]
+      }
+    },
+    {
+      "id": "india-digital-public-infrastructure-dpi-export-2027",
+      "cover": "/assets/dpi.jpg",
+      "series": "Economy & Trade",
+      "part": "Special Report",
+      "category": "Economy",
+      "date": "2026-12-25",
+      "readTime": "5 min read",
+      "featured": false,
+      "ytId": "m-0UbW1s1Ro",
+      "noteProductId": "BLHQ-NOTE-UPI-DPI",
+      "title": "India Stack & DPI Diplomacy: How Aadhaar, UPI & ONDC Became New Delhi's Greatest Global Export",
+      "titleHi": "India Stack का ग्लोबल जादू: कैसे Aadhaar, UPI और ONDC बन गए भारत की सबसे बड़ी सॉफ्ट पावर?",
+      "summary": "How India's open-source Digital Public Infrastructure (DPI) compressed 47 years of financial inclusion into under a decade and won G20 & Global South adoption.",
+      "keyStats": [
+        {
+          "label": "Identity Base",
+          "value": "1.38B+ Aadhaar"
+        },
+        {
+          "label": "DBT Savings",
+          "value": "₹3.48L+ Cr Saved"
+        },
+        {
+          "label": "e-KYC Cost Drop",
+          "value": "₹1,000 → <₹5"
+        },
+        {
+          "label": "Global Standard",
+          "value": "G20 DPI Endorsed"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. The Four-Layer India Stack Blueprint",
+          "body": "Unlike Western Big Tech walled gardens or state-monopolized networks, India Stack separates digital governance into four interoperable open layers: Presence-less Identity (Aadhaar), Cashless Payments (UPI & RuPay), Paperless Consent Data (DigiLocker & Account Aggregator), and Open Commerce (ONDC). This architecture slashed bank e-KYC onboarding costs from ~₹1,000 to under ₹5."
+        },
+        {
+          "heading": "2. Soft Power Across the Global South",
+          "body": "Dozens of nations across Africa, Latin America, and Southeast Asia have signed MoUs with India to deploy sovereign open-source DPI stacks based on MOSIP and UPI—giving developing economies instant financial inclusion without surrendering citizen data sovereignty to foreign tech monopolies."
+        }
+      ],
+      "sources": [
+        "PIB Ministry of Electronics & IT (MeitY)",
+        "IMF DPI Working Paper",
+        "G20 New Delhi Leaders' Declaration"
+      ],
+      "poll": {
+        "question": "भारत की डिजिटल क्रांति में सबसे बड़ा गेम-चेंजर कौन-सा है?",
+        "options": [
+          "UPI रियल-टाइम पेमेंट सिस्टम",
+          "Aadhaar + DigiLocker + ONDC पूरा India Stack"
+        ]
+      }
+    },
     {
       "id": "brahmos-2-mach-8-hypersonic-missile",
       "noteProductId": "BLHQ-NOTE-BRAHMOS2",
@@ -16,16 +130,28 @@
       "category": "Defense",
       "date": "2026-12-24",
       "readTime": "5 min read",
-      "featured": true,
+      "featured": false,
       "ytId": "3YkeQ0_1Un4",
       "title": "BrahMos-2 Hypersonic (Mach 8 / 9,800 km/h): Why No Existing Air Defense Can Intercept India's Next-Gen Cruise Missile",
       "titleHi": "Mach 8 (9,800 km/h)! भारत की BrahMos-2 हाइपरसोनिक मिसाइल को कोई डिफ़ेंस सिस्टम क्यों नहीं रोक सकता?",
       "summary": "A technical and strategic breakdown of India's Mach 8 scramjet-powered BrahMos-2 hypersonic cruise missile, its 1,500 km quad-platform strike envelope, and DRDO's indigenous HSTDV propulsion breakthrough.",
       "keyStats": [
-        { "label": "Top Speed", "value": "Mach 8 (~9,800 km/h)" },
-        { "label": "Distance / Sec", "value": "~2.7–3.0 km/sec" },
-        { "label": "Strike Range", "value": "1,500 km" },
-        { "label": "Propulsion", "value": "Air-Breathing Scramjet" }
+        {
+          "label": "Top Speed",
+          "value": "Mach 8 (~9,800 km/h)"
+        },
+        {
+          "label": "Distance / Sec",
+          "value": "~2.7–3.0 km/sec"
+        },
+        {
+          "label": "Strike Range",
+          "value": "1,500 km"
+        },
+        {
+          "label": "Propulsion",
+          "value": "Air-Breathing Scramjet"
+        }
       ],
       "sections": [
         {
@@ -41,10 +167,17 @@
           "body": "Following DRDO's successful indigenous Hypersonic Technology Demonstrator Vehicle (HSTDV) scramjet flight tests, India is cementing its position alongside the United States, Russia, and China in operational hypersonic deterrence across the Indo-Pacific and Himalayan theaters."
         }
       ],
-      "sources": ["DRDO Official Press Releases", "BrahMos Aerospace Technical Briefs", "PIB Ministry of Defence"],
+      "sources": [
+        "DRDO Official Press Releases",
+        "BrahMos Aerospace Technical Briefs",
+        "PIB Ministry of Defence"
+      ],
       "poll": {
         "question": "भविष्य के युद्ध में ज़्यादा निर्णायक हथियार कौन होगा?",
-        "options": ["Mach 8 हाइपरसोनिक मिसाइल (BrahMos-2)", "5th-Gen स्टील्थ फाइटर जेट (AMCA)"]
+        "options": [
+          "Mach 8 हाइपरसोनिक मिसाइल (BrahMos-2)",
+          "5th-Gen स्टील्थ फाइटर जेट (AMCA)"
+        ]
       }
     },
     {
@@ -62,10 +195,22 @@
       "titleHi": "AMCA 5th-Gen Stealth Jet: ₹15,000 करोड़ का स्वदेशी प्रोजेक्ट जो दुश्मन के राडार को धोखा देगा!",
       "summary": "Deep analysis of the Cabinet Committee on Security (CCS) approved Advanced Medium Combat Aircraft (AMCA): S-duct serpentine intakes, internal weapons bay, Mach 2.15 supercruise, and AI electronic co-pilot.",
       "keyStats": [
-        { "label": "CCS Budget", "value": "₹15,000+ Crore" },
-        { "label": "Max Speed", "value": "Mach 2.15 (~2,600 km/h)" },
-        { "label": "Stealth Payload", "value": "1,500 kg Internal Bay" },
-        { "label": "Global Club", "value": "4th Nation in World" }
+        {
+          "label": "CCS Budget",
+          "value": "₹15,000+ Crore"
+        },
+        {
+          "label": "Max Speed",
+          "value": "Mach 2.15 (~2,600 km/h)"
+        },
+        {
+          "label": "Stealth Payload",
+          "value": "1,500 kg Internal Bay"
+        },
+        {
+          "label": "Global Club",
+          "value": "4th Nation in World"
+        }
       ],
       "sections": [
         {
@@ -81,10 +226,17 @@
           "body": "Only the United States (F-22, F-35), Russia (Su-57), and China (J-20) currently field indigenous fifth-generation fighters. Deploying AMCA Mk1 and Mk2 squadrons gives the Indian Air Force decisive strategic autonomy without foreign export restrictions."
         }
       ],
-      "sources": ["ADA / DRDO Official Specifications", "Cabinet Committee on Security (CCS) Release", "PIB India"],
+      "sources": [
+        "ADA / DRDO Official Specifications",
+        "Cabinet Committee on Security (CCS) Release",
+        "PIB India"
+      ],
       "poll": {
         "question": "भारत को वायुसेना के लिए क्या प्राथमिकता देनी चाहिए?",
-        "options": ["100% स्वदेशी AMCA पर पूरा फोकस", "अंतरिम तौर पर विदेशी F-35 / Su-57 खरीदना"]
+        "options": [
+          "100% स्वदेशी AMCA पर पूरा फोकस",
+          "अंतरिम तौर पर विदेशी F-35 / Su-57 खरीदना"
+        ]
       }
     },
     {
@@ -102,10 +254,22 @@
       "titleHi": "560 KG दबाव! गगनयान के 4 भारतीय एस्ट्रोनॉट्स की ख़तरनाक 8G व -20°C स्पेस ट्रेनिंग",
       "summary": "Meet Group Captains Prashanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap, and Shubhanshu Shukla — selected from 60+ elite IAF test pilots to make India the 4th nation in human spaceflight.",
       "keyStats": [
-        { "label": "Astronauts", "value": "4 IAF Test Pilots" },
-        { "label": "Centrifuge Load", "value": "8G (~560 kg chest load)" },
-        { "label": "Survival Range", "value": "-20°C Snow to +50°C Desert" },
-        { "label": "Mission Orbit", "value": "400 km LEO • 3 Days" }
+        {
+          "label": "Astronauts",
+          "value": "4 IAF Test Pilots"
+        },
+        {
+          "label": "Centrifuge Load",
+          "value": "8G (~560 kg chest load)"
+        },
+        {
+          "label": "Survival Range",
+          "value": "-20°C Snow to +50°C Desert"
+        },
+        {
+          "label": "Mission Orbit",
+          "value": "400 km LEO • 3 Days"
+        }
       ],
       "sections": [
         {
@@ -121,10 +285,17 @@
           "body": "To prepare for off-nominal splashdowns, the crew passed survival drills in -20°C winter forests, +50°C deserts, and open ocean swells. Their 3-day mission to a 400 km Low Earth Orbit will place India in an exclusive 4-nation club alongside the USA, Russia, and China."
         }
       ],
-      "sources": ["ISRO Human Space Flight Centre (HSFC)", "PIB Prime Minister Announcement", "Indian Air Force IAM"],
+      "sources": [
+        "ISRO Human Space Flight Centre (HSFC)",
+        "PIB Prime Minister Announcement",
+        "Indian Air Force IAM"
+      ],
       "poll": {
         "question": "गगनयान के बाद ISRO का सबसे बड़ा अगला लक्ष्य क्या होना चाहिए?",
-        "options": ["चाँद पर भारतीय एस्ट्रोनॉट भेजना", "अपना खुद का भारतीय अंतरिक्ष स्टेशन (BAS)"]
+        "options": [
+          "चाँद पर भारतीय एस्ट्रोनॉट भेजना",
+          "अपना खुद का भारतीय अंतरिक्ष स्टेशन (BAS)"
+        ]
       }
     },
     {
@@ -142,10 +313,22 @@
       "titleHi": "1,600°C की आग से कैसे बचेंगे भारतीय एस्ट्रोनॉट्स? ISRO हीट शील्ड और 10-पैराशूट का विज्ञान",
       "summary": "How ISRO's Gaganyaan Crew Module slows down from 28,000 km/h orbital velocity to a gentle 28 km/h Bay of Bengal splashdown while keeping cabin temperature at a comfortable 25°C.",
       "keyStats": [
-        { "label": "Plasma Heat", "value": "1,600°C Exterior" },
-        { "label": "Cabin Temp", "value": "25°C Controlled" },
-        { "label": "Braking System", "value": "10 Recovery Parachutes" },
-        { "label": "Splashdown Speed", "value": "~28 km/h (8 m/s)" }
+        {
+          "label": "Plasma Heat",
+          "value": "1,600°C Exterior"
+        },
+        {
+          "label": "Cabin Temp",
+          "value": "25°C Controlled"
+        },
+        {
+          "label": "Braking System",
+          "value": "10 Recovery Parachutes"
+        },
+        {
+          "label": "Splashdown Speed",
+          "value": "~28 km/h (8 m/s)"
+        }
       ],
       "sections": [
         {
@@ -161,10 +344,17 @@
           "body": "Within minutes of splashdown in the Bay of Bengal (with Arabian Sea backup), Indian Navy recovery warships and helicopters locate the floating capsule's beacon and extract the crew — delivering human-rated safety at a fraction of SpaceX/NASA costs."
         }
       ],
-      "sources": ["ISRO VSSC Thermal Protection Reports", "DRDO ADRDE Agra Parachute Qualification", "Indian Navy Joint Recovery Trials"],
+      "sources": [
+        "ISRO VSSC Thermal Protection Reports",
+        "DRDO ADRDE Agra Parachute Qualification",
+        "Indian Navy Joint Recovery Trials"
+      ],
       "poll": {
         "question": "स्पेस इंजीनियरिंग में ज़्यादा स्मार्ट मॉडल कौन-सा है?",
-        "options": ["ISRO का कम बजट वाला 100% स्वदेशी सिस्टम", "SpaceX का महंगा रियूजेबल कैप्सूल"]
+        "options": [
+          "ISRO का कम बजट वाला 100% स्वदेशी सिस्टम",
+          "SpaceX का महंगा रियूजेबल कैप्सूल"
+        ]
       }
     },
     {
@@ -182,10 +372,22 @@
       "titleHi": "ISRO की AI रोबोट 'व्योममित्र': इंसानों से पहले बिना पैरों वाली रोबोट अंतरिक्ष क्यों जा रही है?",
       "summary": "Developed by ISRO's IISU, Vyommitra has zero legs for microgravity efficiency, speaks Hindi and English, operates cockpit switch panels, and validates life-support systems on Gaganyaan G1.",
       "keyStats": [
-        { "label": "Design", "value": "Half-Humanoid (0 Legs)" },
-        { "label": "Languages", "value": "Hindi & English AI" },
-        { "label": "Uncrewed Flight", "value": "Gaganyaan G1 (Q1 2027)" },
-        { "label": "Crewed Flight", "value": "Gaganyaan H1 (Nov 2028)" }
+        {
+          "label": "Design",
+          "value": "Half-Humanoid (0 Legs)"
+        },
+        {
+          "label": "Languages",
+          "value": "Hindi & English AI"
+        },
+        {
+          "label": "Uncrewed Flight",
+          "value": "Gaganyaan G1 (Q1 2027)"
+        },
+        {
+          "label": "Crewed Flight",
+          "value": "Gaganyaan H1 (Nov 2028)"
+        }
       ],
       "sections": [
         {
@@ -197,10 +399,16 @@
           "body": "Instead of sending animals into orbit as early Cold War programs did, India uses Vyommitra to monitor cabin oxygen levels, air pressure, temperature, and radiation while physically flipping cockpit switch panels and communicating mission telemetry in both Hindi and English."
         }
       ],
-      "sources": ["ISRO IISU Official Briefs", "Department of Space Parliamentary Replies"],
+      "sources": [
+        "ISRO IISU Official Briefs",
+        "Department of Space Parliamentary Replies"
+      ],
       "poll": {
         "question": "क्या भविष्य में AI रोबोट अंतरिक्ष में इंसानों की जगह ले लेंगे?",
-        "options": ["हाँ — AI ज़्यादा सुरक्षित व सस्ता है", "नहीं — इंसान की क्रिएटिविटी की जगह कोई नहीं ले सकता"]
+        "options": [
+          "हाँ — AI ज़्यादा सुरक्षित व सस्ता है",
+          "नहीं — इंसान की क्रिएटिविटी की जगह कोई नहीं ले सकता"
+        ]
       }
     },
     {
@@ -218,10 +426,22 @@
       "titleHi": "8,000+ टेस्ट पास! ISRO के गगनयान मिशन (2027–28) का पूरा रोडमैप",
       "summary": "From HLVM3 human-rated launch vehicle qualification to Crew Escape System (CES) abort trials, explore every milestone behind India's ₹9,023+ Crore human spaceflight program.",
       "keyStats": [
-        { "label": "Tests Completed", "value": "8,000+ Ground Tests" },
-        { "label": "Launch Vehicle", "value": "Human-Rated LVM3 (HLVM3)" },
-        { "label": "Abort Safety", "value": "Crew Escape System (CES)" },
-        { "label": "Program Cost", "value": "~₹9,023 Cr" }
+        {
+          "label": "Tests Completed",
+          "value": "8,000+ Ground Tests"
+        },
+        {
+          "label": "Launch Vehicle",
+          "value": "Human-Rated LVM3 (HLVM3)"
+        },
+        {
+          "label": "Abort Safety",
+          "value": "Crew Escape System (CES)"
+        },
+        {
+          "label": "Program Cost",
+          "value": "~₹9,023 Cr"
+        }
       ],
       "sections": [
         {
@@ -233,10 +453,16 @@
           "body": "ISRO's conservative safety roadmap mandates three uncrewed orbital flights (G1, G2, G3) carrying Vyommitra and full environmental telemetry before Indian astronauts board H1."
         }
       ],
-      "sources": ["ISRO Official Gaganyaan Portal", "PIB Department of Space"],
+      "sources": [
+        "ISRO Official Gaganyaan Portal",
+        "PIB Department of Space"
+      ],
       "poll": {
         "question": "ISRO का सबसे बड़ा ऐतिहासिक मिशन कौन-सा होगा?",
-        "options": ["गगनयान मानव अंतरिक्ष मिशन", "चंद्रयान-4 सैंपल रिटर्न मिशन"]
+        "options": [
+          "गगनयान मानव अंतरिक्ष मिशन",
+          "चंद्रयान-4 सैंपल रिटर्न मिशन"
+        ]
       }
     },
     {
@@ -254,10 +480,22 @@
       "titleHi": "99% एक्सपोर्ट टैक्स फ्री! भारत की मेगा ट्रेड डील्स (EU, UK, EFTA) से क्या बदलेगा?",
       "summary": "Analyzing India's historic trade agreements, zero-duty export corridors for textiles, pharma, and engineering goods, and the $100 Billion EFTA investment commitment.",
       "keyStats": [
-        { "label": "EFTA Commitment", "value": "$100 Billion FDI" },
-        { "label": "Job Target", "value": "10 Lakh+ Direct Jobs" },
-        { "label": "Tariff Relief", "value": "Up to 99% Duty Cuts" },
-        { "label": "Economy Rank", "value": "World's 4th Largest" }
+        {
+          "label": "EFTA Commitment",
+          "value": "$100 Billion FDI"
+        },
+        {
+          "label": "Job Target",
+          "value": "10 Lakh+ Direct Jobs"
+        },
+        {
+          "label": "Tariff Relief",
+          "value": "Up to 99% Duty Cuts"
+        },
+        {
+          "label": "Economy Rank",
+          "value": "World's 4th Largest"
+        }
       ],
       "sections": [
         {
@@ -269,10 +507,16 @@
           "body": "Indian pharmaceuticals, textiles, leather, IT services, and precision engineering gain preferential zero-duty access to high-value European markets, while Indian consumers benefit from lower duties on precision machinery, clean-tech, and medical equipment."
         }
       ],
-      "sources": ["Ministry of Commerce & Industry (India)", "PIB TEPA / EFTA Fact Sheet"],
+      "sources": [
+        "Ministry of Commerce & Industry (India)",
+        "PIB TEPA / EFTA Fact Sheet"
+      ],
       "poll": {
         "question": "भारत की तेज़ आर्थिक ग्रोथ का सबसे बड़ा इंजन क्या है?",
-        "options": ["मेगा फ्री ट्रेड डील्स व मैन्युफैक्चरिंग", "डिजिटल पब्लिक इंफ्रास्ट्रक्चर (UPI/AI)"]
+        "options": [
+          "मेगा फ्री ट्रेड डील्स व मैन्युफैक्चरिंग",
+          "डिजिटल पब्लिक इंफ्रास्ट्रक्चर (UPI/AI)"
+        ]
       }
     },
     {
@@ -290,10 +534,22 @@
       "titleHi": "184 देशों का समर्थन! भारत की 9वीं UNSC बिड और P5 वीटो रिफ़ॉर्म का सच",
       "summary": "Why the world's most populous democracy and fastest-growing major economy still lacks a permanent UN Security Council seat — and how India is leading Global South diplomacy.",
       "keyStats": [
-        { "label": "Previous Mandate", "value": "184 / 192 UN Votes" },
-        { "label": "UNSC Terms", "value": "8 Completed • 9th Bid" },
-        { "label": "G4 Coalition", "value": "India, Japan, Germany, Brazil" },
-        { "label": "Global Share", "value": "17.7% of Humanity" }
+        {
+          "label": "Previous Mandate",
+          "value": "184 / 192 UN Votes"
+        },
+        {
+          "label": "UNSC Terms",
+          "value": "8 Completed • 9th Bid"
+        },
+        {
+          "label": "G4 Coalition",
+          "value": "India, Japan, Germany, Brazil"
+        },
+        {
+          "label": "Global Share",
+          "value": "17.7% of Humanity"
+        }
       ],
       "sections": [
         {
@@ -305,10 +561,16 @@
           "body": "Backed by overwhelming UNGA support (184 out of 192 votes in its 2021–22 term), UN Peacekeeping leadership, and Global South consensus, India's 9th non-permanent bid intensifies pressure for text-based UNSC reform negotiations."
         }
       ],
-      "sources": ["Ministry of External Affairs (MEA India)", "UN General Assembly Voting Records"],
+      "sources": [
+        "Ministry of External Affairs (MEA India)",
+        "UN General Assembly Voting Records"
+      ],
       "poll": {
         "question": "क्या UNSC में P5 देशों का वीटो पावर समाप्त या विस्तारित होना चाहिए?",
-        "options": ["भारत को स्थायी वीटो सीट मिलनी चाहिए", "पूरा वीटो सिस्टम ही खत्म होना चाहिए"]
+        "options": [
+          "भारत को स्थायी वीटो सीट मिलनी चाहिए",
+          "पूरा वीटो सिस्टम ही खत्म होना चाहिए"
+        ]
       }
     }
   ]

@@ -16,7 +16,11 @@
     "shippingFeeInr": 49,
     "freeShippingAboveInr": 499,
     "dispatchDays": "2–4 business days",
-    "couriers": ["India Post", "Delhivery", "DTDC"],
+    "couriers": [
+      "India Post",
+      "Delhivery",
+      "DTDC"
+    ],
     "coverage": "Pan-India Courier Delivery (All Serviceable Indian PIN Codes)",
     "packaging": "Moisture-sealed protective mailer with corner guards"
   },
@@ -56,6 +60,54 @@
   ],
   "products": [
     {
+      "id": "BLHQ-NOTE-UPI-DPI",
+      "title": "India's UPI vs. Visa/Mastercard & DPI Revolution — Complete Economy & UPSC GS-III Study Notes PDF",
+      "shortTitle": "UPI & India Stack DPI Study Notes PDF",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "study-note",
+      "priceInr": 29,
+      "mrpInr": 79,
+      "discountPct": 63,
+      "isFree": false,
+      "articleId": "india-upi-vs-visa-mastercard-global-dominance",
+      "articleIds": [
+        "india-upi-vs-visa-mastercard-global-dominance",
+        "india-digital-public-infrastructure-dpi-export-2027"
+      ],
+      "fileUrl": "/notes/BLHQ-NOTE-UPI-DPI.pdf",
+      "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
+      "cover": "/assets/upi.jpg",
+      "includedInTier": "insider",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "deliveryMode": "instant-download",
+      "deliveryLabel": "Instant PDF Download",
+      "format": "A4 Print-Ready PDF (Pure Light Editorial Table-Box)",
+      "pages": 3,
+      "fileSizeKb": 148,
+      "badge": "New Economy Note",
+      "featured": true,
+      "rating": 4.9,
+      "reviewsCount": 24,
+      "summary": "Complete 3-page A4 UPSC GS-III & Economy dossier covering UPI vs. Visa/Mastercard structural comparison, 4-layer India Stack matrix, NIPL global expansion across 7+ countries, Prelims MCQs & Mains prompts.",
+      "highlights": [
+        "UPI (0% MDR) vs. Visa/Mastercard (1.5–3% MDR) technical comparison table",
+        "Complete 4-layer India Stack (Aadhaar, UPI, DigiLocker/AA, ONDC) revision matrix",
+        "NIPL cross-border expansion across France, UAE, Singapore & Global South",
+        "3 UPSC Prelims MCQs with Answer Key + 2 GS-II/GS-III Mains prompts"
+      ],
+      "tags": [
+        "Economy",
+        "UPI",
+        "NPCI",
+        "DPI",
+        "India Stack",
+        "UPSC GS-III",
+        "PDF Notes"
+      ]
+    },
+    {
       "id": "BLHQ-NOTE-BRAHMOS2",
       "title": "BrahMos-2 Mach 8 Hypersonic — Complete Technical & Strategic Study Notes PDF",
       "shortTitle": "BrahMos-2 Mach 8 Study Notes PDF",
@@ -67,7 +119,9 @@
       "discountPct": 63,
       "isFree": false,
       "articleId": "brahmos-2-mach-8-hypersonic-missile",
-      "articleIds": ["brahmos-2-mach-8-hypersonic-missile"],
+      "articleIds": [
+        "brahmos-2-mach-8-hypersonic-missile"
+      ],
       "fileUrl": "/notes/BLHQ-NOTE-BRAHMOS2.pdf",
       "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
       "cover": "/assets/brahmos2.jpg",
@@ -91,7 +145,14 @@
         "DRDO HSTDV Mach 6 test & 4-Nation Hypersonic Club comparison",
         "UPSC GS-III quick-revision table + 4 Prelims MCQs (with key) & 2 Mains prompts"
       ],
-      "tags": ["Defense", "DRDO", "Hypersonic", "BrahMos-2", "UPSC GS-III", "PDF Notes"]
+      "tags": [
+        "Defense",
+        "DRDO",
+        "Hypersonic",
+        "BrahMos-2",
+        "UPSC GS-III",
+        "PDF Notes"
+      ]
     },
     {
       "id": "BLHQ-NOTE-AMCA",
@@ -105,7 +166,9 @@
       "discountPct": 63,
       "isFree": false,
       "articleId": "india-amca-5th-gen-stealth-fighter",
-      "articleIds": ["india-amca-5th-gen-stealth-fighter"],
+      "articleIds": [
+        "india-amca-5th-gen-stealth-fighter"
+      ],
       "fileUrl": "/notes/BLHQ-NOTE-AMCA.pdf",
       "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
       "cover": "/assets/amca.jpg",
@@ -129,7 +192,14 @@
         "Uttam GaN AESA radar, AI Electronic Pilot & Stealth vs. Beast Mode analysis",
         "UPSC GS-III indigenization brief + 4 Prelims MCQs (with key) & 2 Mains prompts"
       ],
-      "tags": ["Defense", "AMCA", "ADA", "DRDO", "5th-Gen Stealth", "UPSC GS-III"]
+      "tags": [
+        "Defense",
+        "AMCA",
+        "ADA",
+        "DRDO",
+        "5th-Gen Stealth",
+        "UPSC GS-III"
+      ]
     },
     {
       "id": "BLHQ-NOTE-GAGANYAAN",
@@ -172,7 +242,14 @@
         "Part 4: Complete profiles of all 4 IAF Gaganyatris, 8G centrifuge & -20°C/+50°C survival",
         "ISRO/DRDO institutional matching matrix + 4 Prelims MCQs & 2 Mains questions"
       ],
-      "tags": ["ISRO", "Gaganyaan", "Vyommitra", "Space", "Human Spaceflight", "UPSC GS-III"]
+      "tags": [
+        "ISRO",
+        "Gaganyaan",
+        "Vyommitra",
+        "Space",
+        "Human Spaceflight",
+        "UPSC GS-III"
+      ]
     },
     {
       "id": "BLHQ-NOTE-TRADE",
@@ -186,7 +263,9 @@
       "discountPct": 63,
       "isFree": false,
       "articleId": "india-mega-trade-deals-hat-trick-eu-uk-efta",
-      "articleIds": ["india-mega-trade-deals-hat-trick-eu-uk-efta"],
+      "articleIds": [
+        "india-mega-trade-deals-hat-trick-eu-uk-efta"
+      ],
       "fileUrl": "/notes/BLHQ-NOTE-INDIA-TRADE.pdf",
       "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
       "cover": "/assets/trade.jpg",
@@ -210,7 +289,14 @@
         "Safeguards analysis: Sensitive exclusion lists, Rules of Origin & EU CBAM",
         "UPSC GS-III Economy concepts + 4 Prelims MCQs (with key) & 2 Mains prompts"
       ],
-      "tags": ["Economy", "EFTA", "TEPA", "EU FTA", "UK FTA", "UPSC GS-III"]
+      "tags": [
+        "Economy",
+        "EFTA",
+        "TEPA",
+        "EU FTA",
+        "UK FTA",
+        "UPSC GS-III"
+      ]
     },
     {
       "id": "BLHQ-NOTE-UNSC",
@@ -224,7 +310,9 @@
       "discountPct": 63,
       "isFree": false,
       "articleId": "india-9th-unsc-non-permanent-bid-reforms",
-      "articleIds": ["india-9th-unsc-non-permanent-bid-reforms"],
+      "articleIds": [
+        "india-9th-unsc-non-permanent-bid-reforms"
+      ],
       "fileUrl": "/notes/BLHQ-NOTE-UNSC-REFORMS.pdf",
       "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
       "cover": "/assets/unsc.jpg",
@@ -248,7 +336,14 @@
         "UN Charter Article 108 amendment rules, IGN deadlock & UNGA Veto Initiative",
         "UPSC GS-II IR revision box + 4 Prelims MCQs (with key) & 2 Mains prompts"
       ],
-      "tags": ["Geopolitics", "UNSC", "G4", "Foreign Policy", "MEA", "UPSC GS-II"]
+      "tags": [
+        "Geopolitics",
+        "UNSC",
+        "G4",
+        "Foreign Policy",
+        "MEA",
+        "UPSC GS-II"
+      ]
     },
     {
       "id": "BLHQ-EBOOK-INDIA2027",
@@ -291,7 +386,15 @@
         "Designed for UPSC/PCS aspirants, defense analysts, researchers & policy students",
         "Includes instant download access + free access for HQ Pro Research members"
       ],
-      "tags": ["Almanac", "E-Book", "Bharat 2027", "ISRO", "DRDO", "Economy", "Geopolitics"]
+      "tags": [
+        "Almanac",
+        "E-Book",
+        "Bharat 2027",
+        "ISRO",
+        "DRDO",
+        "Economy",
+        "Geopolitics"
+      ]
     },
     {
       "id": "BLHQ-FREE-SAMPLE",
@@ -328,7 +431,13 @@
         "Sample UPSC Prelims MCQs with Answer Key",
         "Complete BharatLens HQ Study Notes & Membership Tier directory"
       ],
-      "tags": ["Free", "Sample", "Preview", "Study Notes", "PDF"]
+      "tags": [
+        "Free",
+        "Sample",
+        "Preview",
+        "Study Notes",
+        "PDF"
+      ]
     },
     {
       "id": "BLHQ-SW-NEWS-KIT",
@@ -364,7 +473,14 @@
         "Interactive category filters, live search, reading progress bar & poll widgets",
         "Step-by-step GitHub Pages + Cloudflare custom domain SSL deployment guide"
       ],
-      "tags": ["HTML5", "CSS3", "PWA", "SEO", "News Template", "Zero-Framework"]
+      "tags": [
+        "HTML5",
+        "CSS3",
+        "PWA",
+        "SEO",
+        "News Template",
+        "Zero-Framework"
+      ]
     },
     {
       "id": "BLHQ-SW-PORTFOLIO",
@@ -399,7 +515,13 @@
         "SEO-ready OpenGraph meta tags, sitemap.xml & robots.txt boilerplate",
         "Hosts free forever on GitHub Pages, Cloudflare Pages, or Netlify"
       ],
-      "tags": ["Portfolio", "Business Website", "HTML Template", "Zero-Framework", "Static Site"]
+      "tags": [
+        "Portfolio",
+        "Business Website",
+        "HTML Template",
+        "Zero-Framework",
+        "Static Site"
+      ]
     },
     {
       "id": "BLHQ-SW-CREATOR-PACK",
@@ -435,7 +557,13 @@
         "Automated HTML-to-A4 PDF dossier pipeline template using Python + Playwright",
         "Included FREE for HQ Pro Research & Institutional/Patron members"
       ],
-      "tags": ["Creator Tools", "Automation", "YouTube", "Cloudflare", "Python Scripts"]
+      "tags": [
+        "Creator Tools",
+        "Automation",
+        "YouTube",
+        "Cloudflare",
+        "Python Scripts"
+      ]
     },
     {
       "id": "BLHQ-HC-GAGANYAAN",
@@ -469,7 +597,11 @@
       "shippingFeeInr": 49,
       "freeShippingAboveInr": 499,
       "dispatchDays": "2–4 business days",
-      "couriers": ["India Post", "Delhivery", "DTDC"],
+      "couriers": [
+        "India Post",
+        "Delhivery",
+        "DTDC"
+      ],
       "requiresBrief": false,
       "deliveryMode": "courier-shipping",
       "deliveryLabel": "Pan-India Courier (2–4 Business Days)",
@@ -486,7 +618,14 @@
         "Dispatched in 2–4 business days via India Post / Delhivery / DTDC (₹49; FREE above ₹499)",
         "HQ Pro & Patron members receive an automatic 15% discount"
       ],
-      "tags": ["Hard Copy", "Printed Book", "Spiral Bound", "ISRO", "Defense", "Courier"]
+      "tags": [
+        "Hard Copy",
+        "Printed Book",
+        "Spiral Bound",
+        "ISRO",
+        "Defense",
+        "Courier"
+      ]
     },
     {
       "id": "BLHQ-HC-WALLCHART",
@@ -513,7 +652,11 @@
       "shippingFeeInr": 49,
       "freeShippingAboveInr": 499,
       "dispatchDays": "2–4 business days",
-      "couriers": ["India Post", "Delhivery", "DTDC"],
+      "couriers": [
+        "India Post",
+        "Delhivery",
+        "DTDC"
+      ],
       "requiresBrief": false,
       "deliveryMode": "courier-shipping",
       "deliveryLabel": "Pan-India Courier Tube (2–4 Business Days)",
@@ -529,7 +672,13 @@
         "Ships crease-free in a sturdy cylindrical mailing tube pan-India",
         "Dispatched in 2–4 business days via India Post / Delhivery / DTDC (₹49; FREE above ₹499)"
       ],
-      "tags": ["Wall Chart", "A3 Laminated", "ISRO Timeline", "DRDO", "UPSC Study Room"]
+      "tags": [
+        "Wall Chart",
+        "A3 Laminated",
+        "ISRO Timeline",
+        "DRDO",
+        "UPSC Study Room"
+      ]
     },
     {
       "id": "BLHQ-HC-CUSTOM-PRINT",
@@ -556,7 +705,11 @@
       "shippingFeeInr": 49,
       "freeShippingAboveInr": 499,
       "dispatchDays": "2–4 business days",
-      "couriers": ["India Post", "Delhivery", "DTDC"],
+      "couriers": [
+        "India Post",
+        "Delhivery",
+        "DTDC"
+      ],
       "requiresBrief": false,
       "allowOrderNote": true,
       "deliveryMode": "courier-shipping",
@@ -573,7 +726,13 @@
         "Includes printed Table of Contents & consolidated UPSC Answer Key sheet",
         "Dispatched in 2–4 business days via India Post / Delhivery / DTDC (₹49; FREE above ₹499)"
       ],
-      "tags": ["Custom Print", "Hard Copy", "Study Pack", "UPSC Notes", "Courier"]
+      "tags": [
+        "Custom Print",
+        "Hard Copy",
+        "Study Pack",
+        "UPSC Notes",
+        "Courier"
+      ]
     },
     {
       "id": "BLHQ-SRV-BUGFIX",
@@ -609,7 +768,13 @@
         "Image compression, caching headers & PageSpeed / Core Web Vitals tuning",
         "Delivered with a clear before/after audit checklist within 24–48 hours"
       ],
-      "tags": ["Website Fix", "Cloudflare", "SSL", "Speed Optimization", "Web Support"]
+      "tags": [
+        "Website Fix",
+        "Cloudflare",
+        "SSL",
+        "Speed Optimization",
+        "Web Support"
+      ]
     },
     {
       "id": "BLHQ-SRV-CUSTOM-WEB",
@@ -645,7 +810,13 @@
         "Full on-page SEO: Schema.org JSON-LD, OpenGraph tags, sitemap & Google Search Console",
         "WhatsApp / inquiry integration + 2 rounds of revisions within 5–7 days"
       ],
-      "tags": ["Custom Website", "Business Web", "SEO", "Cloudflare CDN", "Web Development"]
+      "tags": [
+        "Custom Website",
+        "Business Web",
+        "SEO",
+        "Cloudflare CDN",
+        "Web Development"
+      ]
     },
     {
       "id": "BLHQ-SRV-RESEARCH",
@@ -681,7 +852,13 @@
         "Custom comparison matrices, stat callouts & structured analytical takeaways",
         "Delivered in high-resolution print & digital PDF format within 48 hours"
       ],
-      "tags": ["Research Dossier", "PDF Design", "Policy Brief", "Custom Report", "Editorial"]
+      "tags": [
+        "Research Dossier",
+        "PDF Design",
+        "Policy Brief",
+        "Custom Report",
+        "Editorial"
+      ]
     }
   ],
   "memberships": [
@@ -694,7 +871,9 @@
       "yearlySavingsPct": 0,
       "badge": "Open Access",
       "featured": false,
-      "unlocksTiers": ["free"],
+      "unlocksTiers": [
+        "free"
+      ],
       "hardCopyDiscountPct": 0,
       "freeQuarterlyPrint": false,
       "ctaLabel": "Current Free Tier",
@@ -713,7 +892,10 @@
       "yearlySavingsPct": 24,
       "badge": "Most Popular",
       "featured": true,
-      "unlocksTiers": ["free", "insider"],
+      "unlocksTiers": [
+        "free",
+        "insider"
+      ],
       "hardCopyDiscountPct": 0,
       "freeQuarterlyPrint": false,
       "ctaLabel": "Join HQ Insider",
@@ -733,7 +915,11 @@
       "yearlySavingsPct": 26,
       "badge": "Best Value",
       "featured": false,
-      "unlocksTiers": ["free", "insider", "pro"],
+      "unlocksTiers": [
+        "free",
+        "insider",
+        "pro"
+      ],
       "hardCopyDiscountPct": 15,
       "freeQuarterlyPrint": false,
       "ctaLabel": "Upgrade to HQ Pro",
@@ -754,7 +940,12 @@
       "yearlySavingsPct": 25,
       "badge": "Institutional",
       "featured": false,
-      "unlocksTiers": ["free", "insider", "pro", "patron"],
+      "unlocksTiers": [
+        "free",
+        "insider",
+        "pro",
+        "patron"
+      ],
       "hardCopyDiscountPct": 15,
       "freeQuarterlyPrint": true,
       "ctaLabel": "Join Institutional Plan",
@@ -765,5 +956,6 @@
         "Quarterly 1-on-1 consulting or bespoke research dossier request included"
       ]
     }
-  ]
+  ],
+  "lastUpdated": "2026-12-25T17:20:05+05:30"
 }
