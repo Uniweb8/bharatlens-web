@@ -1,7 +1,7 @@
 {
   "gateway": "razorpay",
-  "mode": "pending_setup",
-  "razorpayKeyId": "",
+  "mode": "test",
+  "razorpayKeyId": "rzp_test_UGFCjG8xJFXZZT",
   "merchantName": "BharatLens HQ Store",
   "merchantDescription": "Official Digital Notes, Software, Hard Copy Prints & Memberships",
   "currency": "INR",
@@ -10,5 +10,5 @@
   "upiEnabled": true,
   "cardsEnabled": true,
   "netbankingEnabled": true,
-  "allowDemoCheckoutUntilLiveKey": true
+  "allowDemoCheckoutUntilLiveKey": false
 }
