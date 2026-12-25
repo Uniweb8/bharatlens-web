@@ -138,10 +138,6 @@
         <span class="material-symbols-outlined" style="font-size:17px;">workspace_premium</span>
         <span>Membership</span>
       </button>
-      <button type="button" class="nav-tab" data-nav-view="support" onclick="BLApp.navigate('support')">
-        <span class="material-symbols-outlined" style="font-size:17px;">volunteer_activism</span>
-        <span>Donate &amp; Fund</span>
-      </button>
       <a class="nav-tab" href="/contact.html">
         <span class="material-symbols-outlined" style="font-size:17px;">mail</span>
         <span>Contact</span>
@@ -172,7 +168,6 @@
     <button type="button" class="nav-tab active" data-nav-view="home" onclick="BLApp.navigate('home')">Reports</button>
     <button type="button" class="nav-tab" data-nav-view="store" onclick="BLApp.navigate('store')">HQ Store</button>
     <button type="button" class="nav-tab" data-nav-view="membership" onclick="BLApp.navigate('membership')">Membership</button>
-    <button type="button" class="nav-tab" data-nav-view="support" onclick="BLApp.navigate('support')">Donate &amp; Fund</button>
     <button type="button" class="nav-tab" data-nav-view="account" onclick="BLApp.navigate('account')">My Account</button>
     <a class="nav-tab" href="/contact.html">Contact</a>
   </div>
@@ -183,7 +178,6 @@
       <button type="button" class="nav-tab" data-nav-view="home" onclick="BLApp.navigate('home')">Reports &amp; Analysis</button>
       <button type="button" class="nav-tab" data-nav-view="store" onclick="BLApp.navigate('store')">BharatLens HQ Store</button>
       <button type="button" class="nav-tab" data-nav-view="membership" onclick="BLApp.navigate('membership')">Premium Membership Plans</button>
-      <button type="button" class="nav-tab" data-nav-view="support" onclick="BLApp.navigate('support')">Donate &amp; Strategic Funding</button>
       <button type="button" class="nav-tab" data-nav-view="account" onclick="BLApp.navigate('account')">My Library &amp; Orders</button>
       <a class="nav-tab" href="/contact.html">Official Contact &amp; Policies</a>
       <a class="nav-tab" href="/admin/">Administrative Authority Panel</a>
@@ -320,7 +314,7 @@
             </tr>
             <tr>
               <td><strong>Support &amp; Partnerships</strong></td>
-              <td>Reader &amp; Order Support: <strong>contact@bharatlenshq.com</strong> • Sponsorships &amp; Funding: <strong>partnerships@bharatlenshq.com</strong> • Legal/DMCA: <strong>legal@bharatlenshq.com</strong></td>
+              <td>Reader &amp; Order Support: <strong>contact@bharatlenshq.com</strong> • Commercial Partnerships &amp; Media: <strong>partnerships@bharatlenshq.com</strong> • Legal/DMCA: <strong>legal@bharatlenshq.com</strong></td>
               <td><a href="/contact.html" class="btn btn-outline btn-xs">Contact Directory</a></td>
             </tr>
           </tbody>
@@ -338,10 +332,7 @@
   <!-- ==================== VIEW 4: TIERED MEMBERSHIP PLANS ==================== -->
   <section id="membership-view" class="view-section" style="display:none;"></section>
 
-  <!-- ==================== VIEW 5: DONATE & STRATEGIC FUNDING ==================== -->
-  <section id="support-view" class="view-section" style="display:none;"></section>
-
-  <!-- ==================== VIEW 6: USER ACCOUNT DASHBOARD ==================== -->
+  <!-- ==================== VIEW 5: USER ACCOUNT DASHBOARD ==================== -->
   <section id="account-view" class="view-section" style="display:none;"></section>
 
 </main>
@@ -387,7 +378,7 @@
             <a href="#store/hard-copy" onclick="BLApp.navigate('store/hard-copy'); return false;">Hard Copy &amp; Prints</a>
             <a href="#store/misc-services" onclick="BLApp.navigate('store/misc-services'); return false;">Miscellaneous Services</a>
             <a href="#membership" onclick="BLApp.navigate('membership'); return false;">Membership Plans (₹99+)</a>
-            <a href="#support" onclick="BLApp.navigate('support'); return false;">Donate &amp; Strategic Funding</a>
+            <a href="/contact.html">Support &amp; Partnerships</a>
           </div>
         </div>
 
@@ -411,7 +402,7 @@
               <a class="footer-dept-email" href="mailto:contact@bharatlenshq.com">contact@bharatlenshq.com</a>
             </div>
             <div class="footer-dept-item">
-              <span class="footer-dept-label">Sponsorships &amp; Funding</span>
+              <span class="footer-dept-label">Brand &amp; Media Partnerships</span>
               <a class="footer-dept-email" href="mailto:partnerships@bharatlenshq.com">partnerships@bharatlenshq.com</a>
             </div>
             <div class="footer-dept-item">
@@ -454,10 +445,10 @@
 <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 
 <!-- Modular BharatLens HQ Application Engines (v2.0) -->
-<script src="/js/firebase-init.js?v=2.0"></script>
-<script src="/js/analytics-leads.js?v=2.0"></script>
-<script src="/js/auth-engine.js?v=2.0"></script>
-<script src="/js/store-checkout.js?v=2.0"></script>
-<script src="/js/editorial-app.js?v=2.0"></script>
+<script src="/js/firebase-init.js?v=2.1"></script>
+<script src="/js/analytics-leads.js?v=2.1"></script>
+<script src="/js/auth-engine.js?v=2.1"></script>
+<script src="/js/store-checkout.js?v=2.1"></script>
+<script src="/js/editorial-app.js?v=2.1"></script>
 </body>
 </html>

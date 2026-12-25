@@ -747,8 +747,8 @@
     },
     {
       "id": "patron",
-      "name": "Institutional / Patron",
-      "tagline": "For libraries, coaching academies, think-tanks & sponsors",
+      "name": "Institutional Research",
+      "tagline": "For libraries, coaching academies & institutional research teams",
       "monthlyInr": 999,
       "yearlyInr": 8999,
       "yearlySavingsPct": 25,
@@ -757,11 +757,11 @@
       "unlocksTiers": ["free", "insider", "pro", "patron"],
       "hardCopyDiscountPct": 15,
       "freeQuarterlyPrint": true,
-      "ctaLabel": "Become a Patron",
+      "ctaLabel": "Join Institutional Plan",
       "perks": [
         "Everything in HQ Pro Research",
         "Quarterly printed spiral-bound master dossier couriered FREE pan-India",
-        "Official website & dossier Patron / Sponsor recognition credit",
+        "Dedicated multi-seat institutional digital research license",
         "Quarterly 1-on-1 consulting or bespoke research dossier request included"
       ]
     }

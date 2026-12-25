@@ -186,11 +186,7 @@
     }
 
     if (head === 'support' || head === 'donate' || head === 'funding') {
-      showOnlyView('support');
-      document.title = 'Donate & Strategic Funding — BharatLens HQ';
-      if (window.BLStore) await window.BLStore.renderSupportView();
-      track('page_view', { view: 'support' });
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      location.hash = 'store';
       return;
     }
 

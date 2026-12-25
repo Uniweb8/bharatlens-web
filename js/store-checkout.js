@@ -853,7 +853,7 @@
         '<div class="membership-hero">' +
           '<span class="eyebrow">INDEPENDENT INDIAN INTELLIGENCE & STUDY VAULT</span>' +
           '<h1 class="section-title" style="margin-top:6px;">BharatLens HQ Memberships</h1>' +
-          '<p class="section-subtitle">Unlock every verified Study Notes PDF, E-Book Almanac, Zero-Framework Software Kit, and Pan-India Hard Copy discounts while powering independent primary-source Indian journalism.</p>' +
+          '<p class="section-subtitle">Unlock every verified Study Notes PDF, E-Book Almanac, Zero-Framework Software Kit, and Pan-India Hard Copy discounts under one research subscription.</p>' +
           '<div class="billing-controls-bar">' +
             '<div class="billing-toggle-group" id="membership-billing-toggle">' +
               '<button type="button" class="billing-toggle-btn ' + (!isAnnual ? 'active' : '') + '" onclick="BLStore.setBillingCycle(\'monthly\')">Monthly Billing</button>' +
@@ -880,7 +880,7 @@
                   '<th>Free Reader</th>' +
                   '<th>HQ Insider</th>' +
                   '<th class="col-featured">HQ Pro Research</th>' +
-                  '<th>Institutional / Patron</th>' +
+                  '<th>Institutional Research</th>' +
                 '</tr>' +
               '</thead>' +
               '<tbody>' +
@@ -926,248 +926,12 @@
   // 3. RENDER DONATE & STRATEGIC FUNDING VIEW (#support-view)
   // ---------------------------------------------------------------------------
   async function renderSupportView() {
-    await init();
-    const container = document.getElementById('support-view');
-    if (!container) return;
-
-    const authUser = window.BLAuth && window.BLAuth.getUser ? window.BLAuth.getUser() : null;
-    const authProfile = window.BLAuth && window.BLAuth.getProfile ? window.BLAuth.getProfile() : null;
-    const preName = (authProfile && authProfile.name) || (authUser && authUser.displayName) || '';
-    const preEmail = (authUser && authUser.email) || '';
-    const prePhone = (authProfile && authProfile.phone10) || '';
-    const presets = [49, 149, 499, 999];
-
-    container.innerHTML =
-      '<section class="funding-section">' +
-        '<div class="store-hero" style="margin-bottom:0;">' +
-          '<span class="eyebrow">READER-BACKED INDEPENDENT MEDIA & STRATEGIC ALLIANCES</span>' +
-          '<h1 class="store-hero-title">Support BharatLens HQ & Strategic Funding</h1>' +
-          '<p class="store-hero-sub">Every rupee directly funds primary-source defense, ISRO, economy & geopolitics research, high-craft A4 infographics, and zero-clickbait public-interest analysis.</p>' +
-        '</div>' +
-
-        '<div class="funding-grid">' +
-          // LEFT CARD: Donate for BharatLens HQ Improvement
-          '<div class="donate-card">' +
-            '<div>' +
-              '<span class="bl-pill bl-pill--gold" style="margin-bottom:8px;">VOLUNTARY READER CONTRIBUTION</span>' +
-              '<h2 class="donate-card-title">Donate for BharatLens HQ Improvement</h2>' +
-              '<p style="font-size:13.5px;color:#475569;margin-top:6px;">Support as a guest or signed-in reader. 100% transparent digital contribution receipt via Razorpay UPI / Cards.</p>' +
-            '</div>' +
-
-            '<div>' +
-              '<label class="bl-label">Select Contribution Amount (INR)</label>' +
-              '<div class="donate-presets">' +
-                presets.map(function (amt) {
-                  const active = !state.donationCustomMode && state.donationAmount === amt;
-                  return '<button type="button" class="donate-preset-pill ' + (active ? 'active' : '') + '" onclick="BLStore.selectDonationPreset(' + amt + ')">₹' + amt + '</button>';
-                }).join('') +
-                '<button type="button" class="donate-preset-pill ' + (state.donationCustomMode ? 'active' : '') + '" onclick="BLStore.selectDonationCustom()">Custom</button>' +
-              '</div>' +
-              '<div id="donate-custom-wrap" style="margin-top:10px;display:' + (state.donationCustomMode ? 'block' : 'none') + ';">' +
-                '<label class="bl-label" for="donate-custom-amount">Custom Amount in ₹ (Min ₹10)</label>' +
-                '<input class="bl-input" id="donate-custom-amount" type="number" min="10" max="500000" value="' + U.esc(state.donationAmount) + '" oninput="BLStore.updateCustomDonation(this.value)" placeholder="Enter INR amount" />' +
-              '</div>' +
-            '</div>' +
-
-            '<form id="donate-form" onsubmit="BLStore.startDonationCheckout(event)">' +
-              '<div class="bl-grid-2">' +
-                '<div class="bl-field">' +
-                  '<label class="bl-label" for="donate-name">Donor Name *</label>' +
-                  '<input class="bl-input" id="donate-name" type="text" required value="' + U.esc(preName) + '" placeholder="Your Full Name" />' +
-                '</div>' +
-                '<div class="bl-field">' +
-                  '<label class="bl-label" for="donate-email">Email for Receipt *</label>' +
-                  '<input class="bl-input" id="donate-email" type="email" required value="' + U.esc(preEmail) + '" placeholder="you@example.com" />' +
-                '</div>' +
-              '</div>' +
-              '<div class="bl-field">' +
-                '<label class="bl-label" for="donate-note">Optional Appreciation / Topic Suggestion Note</label>' +
-                '<input class="bl-input" id="donate-note" type="text" maxlength="200" placeholder="e.g. Keep publishing ISRO & DRDO deep dives!" />' +
-              '</div>' +
-              '<button type="submit" id="donate-submit-btn" class="bl-btn bl-btn--gold bl-btn--full">Donate ' + U.esc(U.formatINR(state.donationAmount)) + ' via Razorpay (UPI / Card) →</button>' +
-            '</form>' +
-
-            '<div class="donate-transparency-note">' +
-              '<strong>Transparency Notice:</strong> Reader contributions directly support BharatLens HQ hosting, primary-source archival tools, bilingual Hindi-English typesetting, and open-access investigative reporting. (Note: Voluntary media support contributions are not 80G tax-exempt charity donations.)' +
-            '</div>' +
-          '</div>' +
-
-          // RIGHT CARD: Investment & Strategic Funding Inquiry
-          '<div class="partnership-card">' +
-            '<div>' +
-              '<span class="bl-pill bl-pill--navy" style="margin-bottom:8px;">INVESTORS • BRAND SPONSORS • GRANTS</span>' +
-              '<h2 class="donate-card-title">Investment & Strategic Funding Inquiry</h2>' +
-              '<p style="font-size:13.5px;color:#475569;margin-top:6px;">Looking to back India\'s fastest-growing independent documentary intelligence platform? Submit a structured proposal directly to <strong>' + PARTNERSHIPS_EMAIL + '</strong>.</p>' +
-            '</div>' +
-
-            '<form id="funding-inquiry-form" onsubmit="BLStore.submitFundingInquiry(event)">' +
-              '<div class="bl-grid-2">' +
-                '<div class="bl-field">' +
-                  '<label class="bl-label" for="fund-name">Full Name *</label>' +
-                  '<input class="bl-input" id="fund-name" type="text" required value="' + U.esc(preName) + '" placeholder="Your Name" />' +
-                '</div>' +
-                '<div class="bl-field">' +
-                  '<label class="bl-label" for="fund-org">Organization / Company *</label>' +
-                  '<input class="bl-input" id="fund-org" type="text" required placeholder="Fund / Brand / Institution" />' +
-                '</div>' +
-              '</div>' +
-              '<div class="bl-grid-2">' +
-                '<div class="bl-field">' +
-                  '<label class="bl-label" for="fund-email">Work Email *</label>' +
-                  '<input class="bl-input" id="fund-email" type="email" required value="' + U.esc(preEmail) + '" placeholder="name@company.com" />' +
-                '</div>' +
-                '<div class="bl-field">' +
-                  '<label class="bl-label" for="fund-phone">Mobile Number (+91) *</label>' +
-                  '<div class="bl-input-group">' +
-                    '<span class="bl-input-prefix">+91</span>' +
-                    '<input class="bl-input" id="fund-phone" type="tel" required maxlength="10" inputmode="numeric" value="' + U.esc(prePhone) + '" placeholder="9876543210" />' +
-                  '</div>' +
-                '</div>' +
-              '</div>' +
-              '<div class="bl-grid-2">' +
-                '<div class="bl-field">' +
-                  '<label class="bl-label" for="fund-type">Partnership Type *</label>' +
-                  '<select class="bl-select" id="fund-type">' +
-                    '<option value="Angel Investment / Equity">Angel Investment / Equity</option>' +
-                    '<option value="Brand Sponsorship">Brand Sponsorship</option>' +
-                    '<option value="Institutional Grant">Institutional Grant</option>' +
-                    '<option value="Custom Media Partnership">Custom Media Partnership</option>' +
-                  '</select>' +
-                '</div>' +
-                '<div class="bl-field">' +
-                  '<label class="bl-label" for="fund-budget">Estimated Budget Range *</label>' +
-                  '<select class="bl-select" id="fund-budget">' +
-                    '<option value="Under ₹1 Lakh">Under ₹1 Lakh</option>' +
-                    '<option value="₹1 Lakh – ₹5 Lakhs">₹1 Lakh – ₹5 Lakhs</option>' +
-                    '<option value="₹5 Lakhs – ₹25 Lakhs">₹5 Lakhs – ₹25 Lakhs</option>' +
-                    '<option value="₹25 Lakhs – ₹1 Crore">₹25 Lakhs – ₹1 Crore</option>' +
-                    '<option value="₹1 Crore+ / Strategic Equity">₹1 Crore+ / Strategic Equity</option>' +
-                  '</select>' +
-                '</div>' +
-              '</div>' +
-              '<div class="bl-field">' +
-                '<label class="bl-label" for="fund-brief">Proposal Brief & Objectives *</label>' +
-                '<textarea class="bl-textarea" id="fund-brief" rows="4" required minlength="15" placeholder="Outline your investment thesis, campaign goals, sponsorship timeline, or grant scope..."></textarea>' +
-              '</div>' +
-              '<button type="submit" class="bl-btn bl-btn--navy bl-btn--full">Submit Strategic Proposal & Generate Reference ID →</button>' +
-            '</form>' +
-            '<div id="funding-inquiry-confirmation" style="display:none;"></div>' +
-          '</div>' +
-        '</div>' +
-      '</section>';
-  }
-
-  function selectDonationPreset(amt) {
-    state.donationCustomMode = false;
-    state.donationAmount = Number(amt) || 149;
-    renderSupportView();
-  }
-
-  function selectDonationCustom() {
-    state.donationCustomMode = true;
-    renderSupportView();
-    const inp = document.getElementById('donate-custom-amount');
-    if (inp) inp.focus();
-  }
-
-  function updateCustomDonation(val) {
-    const n = parseInt(val, 10);
-    if (Number.isFinite(n) && n >= 10) {
-      state.donationAmount = n;
-      const btn = document.getElementById('donate-submit-btn');
-      if (btn) btn.textContent = 'Donate ' + U.formatINR(n) + ' via Razorpay (UPI / Card) →';
+    if (window.BLApp && window.BLApp.navigate) {
+      window.BLApp.navigate('store');
     }
   }
 
-  function startDonationCheckout(event) {
-    event.preventDefault();
-    const name = (document.getElementById('donate-name').value || '').trim();
-    const email = (document.getElementById('donate-email').value || '').trim();
-    const note = (document.getElementById('donate-note').value || '').trim();
-    let amount = state.donationAmount;
-    if (state.donationCustomMode) {
-      amount = parseInt(document.getElementById('donate-custom-amount').value, 10);
-    }
-    if (!Number.isFinite(amount) || amount < 10) {
-      return window.showToast('Minimum contribution amount is ₹10.', 'warning');
-    }
-    if (!U.isValidEmail(email)) {
-      return window.showToast('Please enter a valid email address for your receipt.', 'warning');
-    }
 
-    openCheckout({
-      id: 'BLHQ-DONATE-' + amount,
-      title: 'Reader Contribution to BharatLens HQ',
-      shortTitle: 'BharatLens HQ Improvement Contribution',
-      category: 'donation',
-      categoryName: 'Donation',
-      priceInr: amount,
-      donorName: name,
-      donorEmail: email,
-      donorNote: note,
-      requiresShipping: false,
-      requiresBrief: false
-    }, 'donation');
-  }
-
-  async function submitFundingInquiry(event) {
-    event.preventDefault();
-    const name = (document.getElementById('fund-name').value || '').trim();
-    const org = (document.getElementById('fund-org').value || '').trim();
-    const email = (document.getElementById('fund-email').value || '').trim();
-    const phoneRaw = (document.getElementById('fund-phone').value || '').trim();
-    const type = (document.getElementById('fund-type').value || '').trim();
-    const budget = (document.getElementById('fund-budget').value || '').trim();
-    const brief = (document.getElementById('fund-brief').value || '').trim();
-
-    if (!U.isValidEmail(email)) return window.showToast('Please enter a valid work email address.', 'warning');
-    if (!U.isValidIndianMobile(phoneRaw)) return window.showToast('Please enter a valid 10-digit Indian mobile number.', 'warning');
-    if (brief.length < 15) return window.showToast('Please provide a brief proposal overview (min 15 characters).', 'warning');
-
-    const record = await Sync.recordInquiry({
-      name: name,
-      organization: org,
-      email: email,
-      phone: '+91' + U.normalizeIndianMobile(phoneRaw),
-      partnershipType: type,
-      budgetRange: budget,
-      proposalBrief: brief
-    });
-
-    const mailSubject = encodeURIComponent('[' + record.id + '] ' + type + ' — ' + org);
-    const mailBody = encodeURIComponent(
-      'Reference ID: ' + record.id + '\n' +
-      'Name: ' + name + '\n' +
-      'Organization: ' + org + '\n' +
-      'Email: ' + email + '\n' +
-      'Mobile: +91' + U.normalizeIndianMobile(phoneRaw) + '\n' +
-      'Partnership Type: ' + type + '\n' +
-      'Estimated Budget: ' + budget + '\n\n' +
-      'Proposal Brief:\n' + brief
-    );
-    const mailtoHref = 'mailto:' + PARTNERSHIPS_EMAIL + '?subject=' + mailSubject + '&body=' + mailBody;
-
-    const formEl = document.getElementById('funding-inquiry-form');
-    const confEl = document.getElementById('funding-inquiry-confirmation');
-    if (formEl) formEl.style.display = 'none';
-    if (confEl) {
-      confEl.style.display = 'block';
-      confEl.innerHTML =
-        '<div class="bl-alert bl-alert--success">' +
-          '<div style="font-size:15px;font-weight:800;margin-bottom:6px;">✓ Strategic Proposal Registered</div>' +
-          '<div><strong>Reference ID:</strong> <code style="font-family:monospace;font-weight:800;">' + U.esc(record.id) + '</code></div>' +
-          '<div style="margin-top:4px;">Recorded securely for <strong>' + U.esc(org) + '</strong> (' + U.esc(type) + '). Click below to send an immediate email copy directly to our Partnerships Desk.</div>' +
-        '</div>' +
-        '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
-          '<a class="bl-btn bl-btn--navy" href="' + mailtoHref + '">✉ Open Pre-Filled Email (' + PARTNERSHIPS_EMAIL + ')</a>' +
-          '<button type="button" class="bl-btn bl-btn--outline" onclick="BLUtils.copyText(\'' + U.esc(record.id) + '\', \'Reference ID copied!\')">Copy Reference ID</button>' +
-          '<button type="button" class="bl-btn bl-btn--ghost" onclick="BLStore.renderSupportView()">Submit Another Inquiry</button>' +
-        '</div>';
-    }
-    window.showToast('Proposal submitted! Reference ID: ' + record.id, 'success');
-  }
-
-  // ---------------------------------------------------------------------------
   // 4. SMART CHECKOUT MODAL (openCheckout)
   // ---------------------------------------------------------------------------
   async function openCheckoutById(productId) {
@@ -1876,11 +1640,6 @@
     executeRazorpayPayment: executeRazorpayPayment,
     executeSandboxPreviewOrder: executeSandboxPreviewOrder,
     executeDirectEmailOrderRequest: executeDirectEmailOrderRequest,
-    selectDonationPreset: selectDonationPreset,
-    selectDonationCustom: selectDonationCustom,
-    updateCustomDonation: updateCustomDonation,
-    startDonationCheckout: startDonationCheckout,
-    submitFundingInquiry: submitFundingInquiry,
     printReceipt: printReceipt
   };
 })(window, document);
