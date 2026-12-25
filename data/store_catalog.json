@@ -60,6 +60,53 @@
   ],
   "products": [
     {
+      "id": "BLHQ-NOTE-SEMICON-INDIA",
+      "title": "India's ₹1.52 Lakh Cr Semiconductor Mission & Electronics Boom — Complete Analysis Report PDF",
+      "shortTitle": "India Semiconductor Mission Analysis Report PDF",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "study-note",
+      "priceInr": 29,
+      "mrpInr": 79,
+      "discountPct": 63,
+      "isFree": false,
+      "articleId": "india-semiconductor-mission-dholera-fab-assam-osat-chip-war",
+      "articleIds": [
+        "india-semiconductor-mission-dholera-fab-assam-osat-chip-war",
+        "india-electronics-manufacturing-iphone-export-boom-2027"
+      ],
+      "fileUrl": "/notes/BLHQ-NOTE-SEMICON-INDIA.pdf",
+      "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
+      "cover": "/assets/semicon_india.jpg",
+      "includedInTier": "insider",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "deliveryMode": "instant-download",
+      "deliveryLabel": "Instant PDF Download",
+      "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
+      "pages": 3,
+      "fileSizeKb": 148,
+      "badge": "New Tech Report",
+      "featured": true,
+      "rating": 4.9,
+      "reviewsCount": 21,
+      "summary": "Complete 3-page A4 UPSC GS-III Economy & Tech Analysis Report covering all 5 approved semiconductor plants (Tata–PSMC Dholera, Assam OSAT, Micron Sanand), Fab vs. OSAT breakdown, electronics export surge, Prelims MCQs & Mains prompts.",
+      "highlights": [
+        "All 5 Cabinet-approved semiconductor plants capex & capacity table",
+        "Fab vs. OSAT / ATMP technical architecture comparison",
+        "India's $115B+ electronics & PLI export surge analysis",
+        "3 UPSC Prelims MCQs with Answer Key + 2 GS-III Mains prompts"
+      ],
+      "tags": [
+        "Semiconductor",
+        "India Tech",
+        "Tata Electronics",
+        "Economy",
+        "UPSC GS-III",
+        "Analysis Report"
+      ]
+    },
+    {
       "id": "BLHQ-NOTE-BAS-SPACE",
       "title": "Bharatiya Antariksh Station (BAS-2035) & NGLV 'Soorya' — Complete ISRO Analysis Report PDF",
       "shortTitle": "BAS-2035 & NGLV Soorya Analysis Report PDF",
@@ -1004,5 +1051,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-25T17:45:48+05:30"
+  "lastUpdated": "2026-12-25T18:18:09+05:30"
 }

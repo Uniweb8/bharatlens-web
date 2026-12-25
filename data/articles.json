@@ -4,9 +4,119 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-25T17:45:48+05:30"
+    "lastUpdated": "2026-12-25T18:18:09+05:30"
   },
   "articles": [
+    {
+      "id": "india-semiconductor-mission-dholera-fab-assam-osat-chip-war",
+      "cover": "/assets/semicon_india.jpg",
+      "series": "India Tech",
+      "part": "Part 1",
+      "category": "Economy",
+      "date": "2026-12-25",
+      "readTime": "6 min read",
+      "featured": true,
+      "ytId": "owt34jIJgKQ",
+      "noteProductId": "BLHQ-NOTE-SEMICON-INDIA",
+      "title": "India's ₹1.52 Lakh Crore Semiconductor Revolution: Inside Tata Dholera Fab, Assam OSAT & Micron Sanand",
+      "titleHi": "₹1.52 लाख करोड़ चिप क्रांति: धोलेरा फैब और असम OSAT प्लांट से कैसे बदलेगा ग्लोबल सेमीकंडक्टर मैप?",
+      "summary": "Deep-dive analysis of India Semiconductor Mission's 5 Cabinet-approved chip plants: Tata–PSMC ₹91,000 Cr Dholera fab, ₹27,000 Cr Assam OSAT (4.8 Cr chips/day), Micron Sanand ATMP, and strategic supply-chain sovereignty.",
+      "keyStats": [
+        {
+          "label": "Total Approved Capex",
+          "value": "₹1.52+ Lakh Cr"
+        },
+        {
+          "label": "Dholera Wafer Fab",
+          "value": "50,000 Wafers/Mo"
+        },
+        {
+          "label": "Assam OSAT Output",
+          "value": "4.8 Cr Chips/Day"
+        },
+        {
+          "label": "Central ISM Subsidy",
+          "value": "50% Pari-Passu"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Five Cabinet-Approved Plants Anchor India's Chip Core",
+          "body": "Backed by the ₹76,000 Crore India Semiconductor Mission offering 50% central fiscal support, India has moved rapidly from policy to concrete steel: Tata Electronics–PSMC's ₹91,000 Crore commercial wafer fab in Dholera (50,000 wafers/month), Tata's ₹27,000 Crore Morigaon OSAT plant in Assam (4.8 Crore chips/day), Micron's ₹22,516 Crore memory ATMP plant in Sanand, CG Power–Renesas (₹7,600 Crore), and Kaynes Semicon (₹3,307 Crore)."
+        },
+        {
+          "heading": "2. Why 28nm–110nm Mature Nodes Are the Smartest Strategic Bet",
+          "body": "While global headlines fixate on 2nm AI processors, over two-thirds of real-world chips powering EVs, 5G telecom towers, power grids, medical devices, and defense radars run on 28nm–110nm mature nodes. Mastering these nodes first lets India capture high-margin industrial demand while building domestic ultra-pure water, specialty gas, and VLSI talent supply chains."
+        }
+      ],
+      "sources": [
+        "MeitY India Semiconductor Mission",
+        "Union Cabinet PIB Releases",
+        "ISM Official Fact Sheets"
+      ],
+      "poll": {
+        "question": "क्या 2030 तक भारत दुनिया का टॉप-5 सेमीकंडक्टर हब बन पाएगा?",
+        "options": [
+          "हाँ — Tata, Micron और 50% सब्सिडी से गेम बदल रहा है",
+          "चुनौती है — पावर, पानी और R&D इकोसिस्टम में समय लगेगा"
+        ]
+      }
+    },
+    {
+      "id": "india-electronics-manufacturing-iphone-export-boom-2027",
+      "cover": "/assets/electronics_boom.jpg",
+      "series": "India Tech",
+      "part": "Part 2",
+      "category": "Economy",
+      "date": "2026-12-25",
+      "readTime": "5 min read",
+      "featured": false,
+      "ytId": "owt34jIJgKQ",
+      "noteProductId": "BLHQ-NOTE-SEMICON-INDIA",
+      "title": "From Net Importer to World's #2 Smartphone Maker: Inside India's $115B+ Electronics Manufacturing Surge",
+      "titleHi": "इम्पोर्टर से ग्लोबल एक्सपोर्टर: कैसे भारत दुनिया का दूसरा सबसे बड़ा स्मार्टफोन निर्माता बना?",
+      "summary": "How PLI schemes, global China+1 diversification, and semiconductor packaging clusters are transforming Tamil Nadu, Gujarat, and Karnataka into Asia's fastest-growing electronics export corridor.",
+      "keyStats": [
+        {
+          "label": "Global Rank",
+          "value": "#2 Mobile Maker"
+        },
+        {
+          "label": "Production Value",
+          "value": "$115+ Billion"
+        },
+        {
+          "label": "Export Growth",
+          "value": "$29+ Billion/Yr"
+        },
+        {
+          "label": "Design Talent Share",
+          "value": "~20% of World"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. The PLI Catalyst & China+1 Supply-Chain Realignment",
+          "body": "A decade ago, India imported over 75% of its mobile phones. Today, over 99% of smartphones sold in India are assembled domestically, and electronics has surged into India's top export categories—powered by Foxconn, Tata Electronics, Pegatron, Dixon Technologies, and expanding component ecosystems across Tamil Nadu, Uttar Pradesh, Karnataka, and Gujarat."
+        },
+        {
+          "heading": "2. Moving Up the Value Chain: From Assembly to Silicon",
+          "body": "Domestic semiconductor fabrication and OSAT packaging are the missing bridge between final assembly and deep component value addition. Pairing India's ~20% share of global chip-design engineers with domestic fabs positions India to retain dramatically higher export value per device over the next decade."
+        }
+      ],
+      "sources": [
+        "MeitY Annual Electronics Report",
+        "ICEA Export Data",
+        "PIB PLI Scheme Updates"
+      ],
+      "poll": {
+        "question": "भारत की इलेक्ट्रॉनिक्स क्रांति का अगला बड़ा मील का पत्थर क्या होना चाहिए?",
+        "options": [
+          "लैपटॉप, सर्वर और AI हार्डवेयर का घरेलू निर्माण",
+          "100% मेड-इन-इंडिया डिस्प्ले और बैटरी सेल फैक्ट्रियाँ"
+        ]
+      }
+    },
     {
       "id": "bharatiya-antariksh-station-bas-2035-india-space-station",
       "cover": "/assets/bas2035.jpg",
@@ -15,7 +125,7 @@
       "category": "Space & ISRO",
       "date": "2026-12-25",
       "readTime": "6 min read",
-      "featured": true,
+      "featured": false,
       "ytId": "11uC84L9Zco",
       "noteProductId": "BLHQ-NOTE-BAS-SPACE",
       "title": "Bharatiya Antariksh Station (BAS-2035): Inside India's Cabinet-Approved 5-Module Orbital Space Station",
