@@ -230,10 +230,6 @@
     if (!slot || !state.articles.length) return;
 
     const feat = state.articles.find(function (a) { return a.featured; }) || state.articles[0];
-    const noteProd = getNoteForArticle(feat);
-    const notePriceLabel = noteProd
-      ? (window.BLStore && window.BLStore.isProductUnlocked(noteProd) ? 'Download Study Notes PDF (Unlocked)' : ('Download Study Notes PDF (' + U.formatINR(noteProd.priceInr) + ')'))
-      : 'Download Study Notes PDF';
 
     slot.innerHTML =
       '<div class="editorial-hero">' +
@@ -256,21 +252,18 @@
               }).join('') +
             '</div>' +
             '<div class="hero-cta-row">' +
-              '<button type="button" class="btn btn-navy btn-lg" onclick="BLApp.openArticle(\'' + U.esc(feat.id) + '\')">Read Full Report →</button>' +
-              (noteProd
-                ? '<button type="button" class="btn btn-gold btn-lg" onclick="BLStore && BLStore.openProductById(\'' + U.esc(noteProd.id) + '\')">📄 ' + U.esc(notePriceLabel) + '</button>'
-                : '<button type="button" class="btn btn-gold btn-lg" onclick="BLApp.navigate(\'store/soft-digital\')">📄 Browse Study Notes PDFs</button>') +
+              '<button type="button" class="btn btn-navy" onclick="BLApp.openArticle(\'' + U.esc(feat.id) + '\')">Read Full Analysis →</button>' +
             '</div>' +
           '</div>' +
           '<div class="hero-media-col">' +
             '<div class="hero-cover-frame">' +
               '<div class="hero-cover-stage">' +
                 '<img src="' + U.esc(U.safeUrl(feat.cover, '/assets/brahmos2.jpg')) + '" alt="' + U.esc(feat.title) + '" />' +
-                '<span class="hero-cover-badge">★ Flagship Briefing</span>' +
+                '<span class="hero-cover-badge">★ Featured Briefing</span>' +
               '</div>' +
               '<div class="hero-cover-caption">' +
                 '<span class="hero-caption-label">Primary-Source Verified Analysis</span>' +
-                '<span class="hero-caption-code">' + U.esc(feat.noteProductId || 'BLHQ-REPORT') + '</span>' +
+                '<span class="hero-caption-code">' + U.esc(feat.category || 'REPORT') + '</span>' +
               '</div>' +
             '</div>' +
           '</div>' +
@@ -385,15 +378,16 @@
     grid.innerHTML = list.map(function (a) {
       const noteProd = getNoteForArticle(a);
       const noteLabel = noteProd
-        ? (window.BLStore && window.BLStore.isProductUnlocked(noteProd) ? '✓ Notes PDF' : ('📄 Notes PDF ' + U.formatINR(noteProd.priceInr)))
-        : '📄 Notes PDF ₹29';
+        ? (window.BLStore && window.BLStore.isProductUnlocked(noteProd) ? '✓ Analysis Report' : ('Analysis Report • ' + U.formatINR(noteProd.priceInr)))
+        : 'Analysis Report • ₹29';
       const noteId = noteProd ? noteProd.id : (a.noteProductId || 'BLHQ-NOTE-BRAHMOS2');
+      const catCls = a.category === 'Defense' ? 'cat-defense' : (a.category === 'Economy' ? 'cat-economy' : (a.category === 'Geopolitics' ? 'cat-geo' : 'cat-space'));
 
-      return '<article class="article-card" onclick="BLApp.openArticle(\'' + U.esc(a.id) + '\')">' +
+      return '<article class="article-card ' + catCls + '" onclick="BLApp.openArticle(\'' + U.esc(a.id) + '\')">' +
         '<div class="article-thumb">' +
           '<img src="' + U.esc(U.safeUrl(a.cover, '/assets/gaganyaan.jpg')) + '" alt="' + U.esc(a.title) + '" loading="lazy" />' +
           '<span class="article-cat-tag">' + U.esc((a.series || a.category) + (a.part ? ' • ' + a.part : '')) + '</span>' +
-          '<button type="button" class="article-notes-pill" title="Open Study Notes PDF" onclick="event.stopPropagation(); BLStore && BLStore.openProductById(\'' + U.esc(noteId) + '\')">' + U.esc(noteLabel) + '</button>' +
+          '<button type="button" class="article-notes-pill" title="Get Printable Analysis Report PDF" onclick="event.stopPropagation(); BLStore && BLStore.openProductById(\'' + U.esc(noteId) + '\')">' + U.esc(noteLabel) + '</button>' +
         '</div>' +
         '<div class="article-card-body">' +
           '<div class="article-meta-line">' +
@@ -403,7 +397,7 @@
           (a.titleHi ? '<div class="article-card-hindi">' + U.esc(a.titleHi) + '</div>' : '') +
           '<p class="article-card-excerpt">' + U.esc(a.summary) + '</p>' +
           '<div class="article-card-footer">' +
-            '<span class="article-read-cta">Read Report →</span>' +
+            '<span class="article-read-cta">Read Full Report →</span>' +
             '<button type="button" class="article-notes-link" onclick="event.stopPropagation(); BLStore && BLStore.openProductById(\'' + U.esc(noteId) + '\')">' + U.esc(noteLabel) + '</button>' +
           '</div>' +
         '</div>' +
@@ -475,30 +469,34 @@
       return x.id !== a.id && (x.series === a.series || x.category === a.category);
     }).slice(0, 3);
 
-    // Sticky Sidebar Study Notes PDF Purchase Card
-    const stickyNotesCardHtml = noteProd
-      ? '<div class="notes-purchase-card">' +
-          '<span class="notes-card-eyebrow">📄 PRINT-READY A4 STUDY NOTES PDF</span>' +
-          '<h3 class="notes-card-title">' + U.esc(noteProd.shortTitle) + '</h3>' +
-          '<p class="notes-card-desc">' + U.esc(noteProd.summary) + '</p>' +
-          '<ul class="notes-specs-list">' +
-            '<li><span>Format</span><strong>' + U.esc(noteProd.pages ? (noteProd.pages + ' A4 Pages PDF') : 'A4 Print-Ready PDF') + '</strong></li>' +
-            '<li><span>Exam Focus</span><strong>UPSC GS-II / GS-III + MCQs</strong></li>' +
-            '<li><span>Delivery</span><strong>Instant Download + Library</strong></li>' +
-          '</ul>' +
-          '<div class="notes-price-row">' +
-            '<span class="notes-price-now">' + U.esc(U.formatINR(noteProd.priceInr)) + '</span>' +
-            (noteProd.mrpInr > noteProd.priceInr ? '<span class="notes-price-mrp">' + U.esc(U.formatINR(noteProd.mrpInr)) + '</span>' : '') +
-            (noteProd.discountPct ? '<span class="price-off-badge">' + noteProd.discountPct + '% OFF</span>' : '') +
+    // Bottom-Only Analysis Report PDF Box (Strictly at the end AFTER full article!)
+    const bottomReportBoxHtml = noteProd
+      ? '<div class="bottom-report-cta">' +
+          '<div>' +
+            '<span class="badge badge-gold" style="margin-bottom:6px;">PRINT-READY A4 ANALYSIS REPORT PDF</span>' +
+            '<h3>' + U.esc(noteProd.shortTitle.replace(/Study Notes/gi, 'Analysis Report')) + '</h3>' +
+            '<p style="font-size:13.5px;color:#475569;margin-bottom:8px;">' + U.esc(noteProd.summary) + '</p>' +
+            '<div style="display:flex;flex-wrap:wrap;gap:12px;font-size:12px;font-weight:700;color:#0B2545;">' +
+              '<span>✓ ' + U.esc(noteProd.pages ? (noteProd.pages + ' A4 Pages') : 'A4 PDF') + '</span>' +
+              '<span>✓ Tables, MCQs &amp; Primary Sources</span>' +
+              '<span>✓ Instant Library Delivery</span>' +
+            '</div>' +
           '</div>' +
-          '<div class="notes-pro-strip">' +
-            (noteUnlocked ? '✓ Already Unlocked in Your Digital Library!' : '★ Free for HQ Insider & Pro Research Members') +
-          '</div>' +
-          '<div class="notes-card-actions">' +
-            (noteUnlocked
-              ? '<button type="button" class="bl-btn bl-btn--emerald bl-btn--full" onclick="BLStore && BLStore.triggerDigitalDownload(\'' + U.esc(noteProd.id) + '\')">⬇ Download Complete Notes PDF</button>'
-              : '<button type="button" class="bl-btn bl-btn--gold bl-btn--full" onclick="BLStore && BLStore.openCheckoutById(\'' + U.esc(noteProd.id) + '\')">Buy Study Notes PDF • ' + U.esc(U.formatINR(noteProd.priceInr)) + ' →</button>') +
-            '<button type="button" class="bl-btn bl-btn--outline bl-btn--sm bl-btn--full" onclick="BLStore && BLStore.openProductPreview(\'' + U.esc(noteProd.id) + '\')">👁 Preview 2 Pages Free</button>' +
+          '<div style="background:#FFFFFF;border:1.5px solid #CBD5E1;border-radius:4px;padding:14px 16px;">' +
+            '<div style="display:flex;align-items:baseline;gap:8px;margin-bottom:8px;">' +
+              '<span style="font-size:24px;font-weight:900;color:#0B2545;">' + U.esc(U.formatINR(noteProd.priceInr)) + '</span>' +
+              (noteProd.mrpInr > noteProd.priceInr ? '<span style="font-size:13px;color:#94A3B8;text-decoration:line-through;">' + U.esc(U.formatINR(noteProd.mrpInr)) + '</span>' : '') +
+              (noteProd.discountPct ? '<span style="font-size:12px;font-weight:800;color:#15803D;">' + noteProd.discountPct + '% off</span>' : '') +
+            '</div>' +
+            '<div style="font-size:11.5px;font-weight:700;color:#059669;margin-bottom:10px;">' +
+              (noteUnlocked ? '✓ Unlocked in Your Digital Library' : 'Free for HQ Insider & Pro Members') +
+            '</div>' +
+            '<div style="display:flex;flex-direction:column;gap:7px;">' +
+              (noteUnlocked
+                ? '<button type="button" class="bl-btn bl-btn--emerald bl-btn--full" onclick="BLStore && BLStore.triggerDigitalDownload(\'' + U.esc(noteProd.id) + '\')">⬇ Download Analysis Report PDF</button>'
+                : '<button type="button" class="fk-btn-buy" style="width:100%;" onclick="BLStore && BLStore.openCheckoutById(\'' + U.esc(noteProd.id) + '\')">Get Analysis Report PDF • ' + U.esc(U.formatINR(noteProd.priceInr)) + ' →</button>') +
+              '<button type="button" class="fk-btn-prev" style="width:100%;" onclick="BLStore && BLStore.openProductPreview(\'' + U.esc(noteProd.id) + '\')">👁 Preview 2 Pages Free</button>' +
+            '</div>' +
           '</div>' +
         '</div>'
       : '';
@@ -558,7 +556,7 @@
         '<button type="button" class="bl-btn bl-btn--outline bl-btn--sm" onclick="BLApp.showHome()">← Back to Editorial Desk</button>' +
       '</div>' +
 
-      '<div class="reader-layout">' +
+      '<div class="reader-layout reader-single-col">' +
         '<div class="reader-main">' +
           '<header class="reader-header-card">' +
             '<div class="reader-badges-row">' +
@@ -617,6 +615,8 @@
             '</ul>' +
           '</div>' +
 
+          bottomReportBoxHtml +
+
           // Cross-Platform Social Follow Strip
           '<div class="bl-social-strip">' +
             '<div><strong style="color:#0B2545;font-size:14.5px;">Follow BharatLens HQ Across Platforms</strong><div style="font-size:12.5px;color:#64748B;">Daily 60fps Shorts, verified defense threads & geopolitics visual explainers</div></div>' +
@@ -643,11 +643,6 @@
               '</section>'
             : '') +
         '</div>' +
-
-        '<aside class="reader-sidebar">' +
-          stickyNotesCardHtml +
-          tocHtml +
-        '</aside>' +
       '</div>';
   }
 

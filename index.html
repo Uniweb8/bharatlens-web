@@ -25,10 +25,10 @@
 <link rel="apple-touch-icon" href="/assets/icon-192.png" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B2545'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23D97706' stroke-width='4'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-weight='900' font-size='24' fill='%23FFFFFF'%3EBL%3C/text%3E%3C/svg%3E" />
 
-<!-- Institutional Typography: Plus Jakarta Sans + Playfair Display + Noto Sans Devanagari + Material Symbols -->
+<!-- Institutional Bold Modern Typography: Outfit + Plus Jakarta Sans + Noto Sans Devanagari -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700;800&family=Playfair+Display:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700;800&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
 
 <!-- Structured Data (Google Search Rich Identity: Organization + WebSite + BharatLens HQ Store) -->
@@ -84,6 +84,7 @@
 <link rel="stylesheet" href="/css/04-store-commerce.css?v=2.0" />
 <link rel="stylesheet" href="/css/05-auth-membership.css?v=2.0" />
 <link rel="stylesheet" href="/css/06-policies-modals.css?v=2.0" />
+<link rel="stylesheet" href="/css/07-v22-upgrade.css?v=2.2" />
 </head>
 <body>
 <!-- Reading Progress Bar -->
@@ -193,67 +194,10 @@
 
   <!-- ==================== VIEW 1: EDITORIAL HOME ==================== -->
   <section id="home-view" class="view-section">
-    <!-- Light-Theme Magazine Hero Slot (rendered by editorial-app.js) -->
+    <!-- Light-Theme Sharp Table-Box Editorial Hero Slot (rendered by editorial-app.js) -->
     <div id="hero-slot">
       <div class="loading-state"><span class="spinner"></span><span>Loading BharatLens HQ Reports...</span></div>
     </div>
-
-    <!-- Compact Commercial Ecosystem Quick Strip (Links straight into BharatLens HQ Store & Membership) -->
-    <section class="card-surface" style="padding:18px 22px;margin-bottom:26px;border-top:3px solid var(--navy);">
-      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:14px;">
-        <div>
-          <span class="eyebrow">BharatLens HQ Commercial Ecosystem</span>
-          <h2 class="section-title" style="font-size:21px;margin-top:2px;">BharatLens HQ Store, Study Notes PDFs &amp; Institutional Access</h2>
-        </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="btn btn-navy btn-sm" onclick="BLApp.navigate('store')">Explore HQ Store (16 Items) →</button>
-          <button type="button" class="btn btn-gold btn-sm" onclick="BLApp.navigate('membership')">View Plans from ₹99/mo</button>
-        </div>
-      </div>
-      <div class="table-box">
-        <table>
-          <thead>
-            <tr>
-              <th>Store Division</th>
-              <th>What You Get</th>
-              <th>Starting Price</th>
-              <th>Delivery Mode</th>
-              <th>Action</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>1. Soft Digital Products</strong></td>
-              <td>A4 Study Notes PDFs for every article, UPSC GS-II/III packs, MCQs &amp; E-Books (2-Page Free Preview)</td>
-              <td class="tabular-nums"><strong>₹0 – ₹149</strong></td>
-              <td><span class="badge badge-emerald">Instant Download + Dashboard</span></td>
-              <td><button type="button" class="btn btn-outline btn-xs" onclick="BLApp.navigate('store/soft-digital')">Browse PDFs</button></td>
-            </tr>
-            <tr>
-              <td><strong>2. Software &amp; Kits</strong></td>
-              <td>Zero-framework editorial portal templates, portfolio websites &amp; creator automation blueprints (Interactive Demo)</td>
-              <td class="tabular-nums"><strong>₹199 – ₹399</strong></td>
-              <td><span class="badge badge-blue">Instant Digital License</span></td>
-              <td><button type="button" class="btn btn-outline btn-xs" onclick="BLApp.navigate('store/software')">View Software</button></td>
-            </tr>
-            <tr>
-              <td><strong>3. Hard Copy &amp; Physical</strong></td>
-              <td>HD Laser-Printed Spiral-Bound Dossiers &amp; A3 Laminated Space/Defense Wall Charts</td>
-              <td class="tabular-nums"><strong>₹149 – ₹249</strong></td>
-              <td><span class="badge badge-gold">Pan-India Courier (2–4 Days)</span></td>
-              <td><button type="button" class="btn btn-outline btn-xs" onclick="BLApp.navigate('store/hard-copy')">Order Print</button></td>
-            </tr>
-            <tr>
-              <td><strong>4. Miscellaneous Services</strong></td>
-              <td>Website Bug Fix, SSL/Cloudflare Setup, Custom Business Websites &amp; Bespoke Research Dossiers</td>
-              <td class="tabular-nums"><strong>₹399 – ₹2,499</strong></td>
-              <td><span class="badge badge-navy">24–48h / Dedicated Delivery</span></td>
-              <td><button type="button" class="btn btn-outline btn-xs" onclick="BLApp.navigate('store/misc-services')">Book Service</button></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
 
     <!-- Series Hub Strip -->
     <div id="series-strip" class="series-strip"></div>
@@ -444,10 +388,10 @@
 <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 
 <!-- Modular BharatLens HQ Application Engines (v2.0) -->
-<script src="/js/firebase-init.js?v=2.1"></script>
-<script src="/js/analytics-leads.js?v=2.1"></script>
-<script src="/js/auth-engine.js?v=2.1"></script>
-<script src="/js/store-checkout.js?v=2.1"></script>
-<script src="/js/editorial-app.js?v=2.1"></script>
+<script src="/js/firebase-init.js?v=2.2"></script>
+<script src="/js/analytics-leads.js?v=2.2"></script>
+<script src="/js/auth-engine.js?v=2.2"></script>
+<script src="/js/store-checkout.js?v=2.2"></script>
+<script src="/js/editorial-app.js?v=2.2"></script>
 </body>
 </html>

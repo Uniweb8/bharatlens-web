@@ -319,20 +319,19 @@
     };
 
     const tabs = [
-      { id: 'all', label: 'All Products' },
-      { id: 'soft-digital', label: 'Soft Digital Products' },
-      { id: 'software', label: 'Software' },
-      { id: 'hard-copy', label: 'Hard Copy & Physical Products' },
-      { id: 'misc-services', label: 'Miscellaneous Services' }
+      { id: 'all', label: 'All Products', sub: 'Browse full catalog' },
+      { id: 'soft-digital', label: 'Soft Digital Products', sub: 'Analysis Reports & PDFs' },
+      { id: 'software', label: 'Software & Kits', sub: 'Templates & Automation' },
+      { id: 'hard-copy', label: 'Hard Copy & Prints', sub: 'Pan-India Courier' },
+      { id: 'misc-services', label: 'Misc. Services', sub: 'Web & Custom Research' }
     ];
 
     container.innerHTML =
-      '<section class="store-hero">' +
-        '<div class="store-hero-top">' +
-          '<div class="store-hero-copy">' +
-            '<span class="eyebrow">OFFICIAL DIGITAL & PRINT COMMERCE • BHARATLENSHQ.COM</span>' +
-            '<h1 class="store-hero-title">BharatLens HQ Store</h1>' +
-            '<p class="store-hero-sub">Print-ready A4 UPSC & Defense Study Notes PDFs, zero-framework Software Kits, Pan-India laser-printed Hard Copy dossiers, and turnkey Web/Research Services — with live previews before you buy.</p>' +
+      '<section class="fk-store-header">' +
+        '<div class="fk-top-row">' +
+          '<div>' +
+            '<span class="eyebrow">OFFICIAL DIGITAL & PRINT STOREFRONT • BHARATLENSHQ.COM</span>' +
+            '<h1 class="store-hero-title" style="font-size:26px;margin-top:2px;">BharatLens HQ Store</h1>' +
           '</div>' +
           '<div class="store-trust-strip">' +
             '<span class="store-trust-pill trust-emerald">✓ Instant Digital Delivery</span>' +
@@ -341,43 +340,27 @@
           '</div>' +
         '</div>' +
 
-        // Free Sample Download Banner
-        '<div class="bl-alert bl-alert--success" style="margin:16px 0 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">' +
-          '<div>' +
-            '<strong>📄 Inspect Our Quality Free — Download 2-Page Sample Study Notes PDF</strong>' +
-            '<div style="font-size:12.5px;margin-top:2px;">Contains live excerpts from BrahMos-2 Mach 8 & ISRO Gaganyaan Master Dossier + sample UPSC MCQs. Zero payment needed.</div>' +
-          '</div>' +
-          '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-            '<button type="button" class="bl-btn bl-btn--outline bl-btn--sm" onclick="BLStore.openProductPreview(\'BLHQ-FREE-SAMPLE\')">👁 Preview 2 Pages Free</button>' +
-            '<a class="bl-btn bl-btn--emerald bl-btn--sm" href="' + SAMPLE_PDF_URL + '" download="BLHQ-SAMPLE-PREVIEW.pdf">⬇ Download Free Sample PDF</a>' +
-          '</div>' +
+        '<div class="fk-cat-strip" role="tablist">' +
+          tabs.map(function (t) {
+            return '<button type="button" class="fk-cat-btn ' + (state.activeCategory === t.id ? 'active' : '') + '" onclick="BLStore.setCategory(\'' + t.id + '\')">' +
+              '<span class="fk-cat-name">' + U.esc(t.label) + ' (' + (counts[t.id] || 0) + ')</span>' +
+              '<span class="fk-cat-meta">' + U.esc(t.sub) + '</span>' +
+            '</button>';
+          }).join('') +
         '</div>' +
 
-        '<div class="store-controls">' +
-          '<div class="store-cat-tabs" role="tablist">' +
-            tabs.map(function (t) {
-              return '<button type="button" class="store-cat-tab ' + (state.activeCategory === t.id ? 'active' : '') + '" onclick="BLStore.setCategory(\'' + t.id + '\')">' +
-                '<span>' + U.esc(t.label) + '</span>' +
-                '<span class="store-cat-count">' + (counts[t.id] || 0) + '</span>' +
-              '</button>';
-            }).join('') +
-          '</div>' +
-          '<div class="store-search-sort">' +
-            '<div class="store-search-wrap">' +
-              '<input id="store-search-input" type="search" value="' + U.esc(state.searchQuery) + '" placeholder="Search Study Notes, Software, Hard Copy, Services..." oninput="BLStore.setSearch(this.value)" />' +
-            '</div>' +
-            '<div class="store-sort-group">' +
-              '<select id="store-sort-select" class="store-sort-select" onchange="BLStore.setSort(this.value)">' +
-                '<option value="featured"' + (state.sortBy === 'featured' ? ' selected' : '') + '>Sort: Featured First</option>' +
-                '<option value="price-asc"' + (state.sortBy === 'price-asc' ? ' selected' : '') + '>Price: Low to High</option>' +
-                '<option value="price-desc"' + (state.sortBy === 'price-desc' ? ' selected' : '') + '>Price: High to Low</option>' +
-              '</select>' +
-            '</div>' +
-          '</div>' +
+        '<div class="fk-search-bar">' +
+          '<input id="store-search-input" type="search" value="' + U.esc(state.searchQuery) + '" placeholder="Search for Analysis Reports, Software Kits, Printed Dossiers, Web Services..." oninput="BLStore.setSearch(this.value)" />' +
+          '<select id="store-sort-select" class="store-sort-select" onchange="BLStore.setSort(this.value)" style="padding:10px 12px;border-radius:4px;">' +
+            '<option value="featured"' + (state.sortBy === 'featured' ? ' selected' : '') + '>Sort: Featured</option>' +
+            '<option value="price-asc"' + (state.sortBy === 'price-asc' ? ' selected' : '') + '>Price: Low to High</option>' +
+            '<option value="price-desc"' + (state.sortBy === 'price-desc' ? ' selected' : '') + '>Price: High to Low</option>' +
+          '</select>' +
+          '<button type="button" class="fk-btn-prev" onclick="BLStore.openProductPreview(\'BLHQ-FREE-SAMPLE\')">👁 2-Page Free Sample</button>' +
         '</div>' +
       '</section>' +
 
-      '<div id="store-products-grid" class="store-grid"></div>' +
+      '<div id="store-products-grid" class="fk-store-grid"></div>' +
       '<div id="store-lead-banner"></div>';
 
     renderStoreGrid();
@@ -422,65 +405,53 @@
 
     grid.innerHTML = list.map(function (p) {
       const unlocked = isProductUnlocked(p);
-      const formatClass = p.category === 'soft-digital' ? 'format-pdf'
-        : (p.category === 'software' ? 'format-software'
-        : (p.category === 'hard-copy' ? 'format-courier' : 'format-service'));
+      const displayTitle = p.shortTitle.replace(/Study Notes/gi, 'Analysis Report');
+      const fmtShort = p.category === 'soft-digital' ? 'PDF Report'
+        : (p.category === 'software' ? 'Software Kit'
+        : (p.category === 'hard-copy' ? 'Hard Copy' : 'Service'));
 
-      const previewBtnHtml = p.category === 'soft-digital'
-        ? '<button type="button" class="bl-btn bl-btn--ghost bl-btn--sm bl-btn--full" style="margin-bottom:8px;border-color:#FDE68A;background:#FFFBEB;color:#92400E;" onclick="BLStore.openProductPreview(\'' + U.esc(p.id) + '\')">👁 Preview 2 Pages Free</button>'
+      const leftAction = p.category === 'soft-digital'
+        ? '<button type="button" class="fk-btn-prev" onclick="BLStore.openProductPreview(\'' + U.esc(p.id) + '\')">👁 Preview</button>'
         : (p.category === 'software'
-          ? '<button type="button" class="bl-btn bl-btn--ghost bl-btn--sm bl-btn--full" style="margin-bottom:8px;border-color:#BFDBFE;background:#EFF6FF;color:#0B5ED7;" onclick="BLStore.openSoftwareDemo(\'' + U.esc(p.id) + '\')">▶ Interactive Live Demo</button>'
-          : '');
+          ? '<button type="button" class="fk-btn-prev" onclick="BLStore.openSoftwareDemo(\'' + U.esc(p.id) + '\')">▶ Demo</button>'
+          : '<button type="button" class="fk-btn-prev" onclick="BLStore.openProductById(\'' + U.esc(p.id) + '\')">Details</button>');
 
-      let primaryBtnHtml = '';
+      let buyAction = '';
       if (p.isFree) {
-        primaryBtnHtml = '<button type="button" class="bl-btn bl-btn--emerald bl-btn--sm" onclick="BLStore.openCheckoutById(\'' + U.esc(p.id) + '\')">⬇ Download Free</button>';
+        buyAction = '<button type="button" class="bl-btn bl-btn--emerald bl-btn--sm" onclick="BLStore.openCheckoutById(\'' + U.esc(p.id) + '\')">⬇ Free PDF</button>';
       } else if (unlocked && !p.requiresShipping && !p.requiresBrief) {
-        primaryBtnHtml = '<button type="button" class="bl-btn bl-btn--emerald bl-btn--sm" onclick="BLStore.triggerDigitalDownload(\'' + U.esc(p.id) + '\')">⬇ Download Unlocked</button>';
+        buyAction = '<button type="button" class="bl-btn bl-btn--emerald bl-btn--sm" onclick="BLStore.triggerDigitalDownload(\'' + U.esc(p.id) + '\')">⬇ Download</button>';
       } else {
-        const label = p.requiresShipping ? 'Order Hard Copy' : (p.requiresBrief ? 'Book Service' : 'Buy Now');
-        primaryBtnHtml = '<button type="button" class="bl-btn bl-btn--navy bl-btn--sm" onclick="BLStore.openCheckoutById(\'' + U.esc(p.id) + '\')">' + label + ' • ' + U.esc(U.formatINR(p.priceInr)) + '</button>';
+        const lbl = p.requiresShipping ? 'Order Now' : (p.requiresBrief ? 'Book Now' : 'Buy Now');
+        buyAction = '<button type="button" class="fk-btn-buy" onclick="BLStore.openCheckoutById(\'' + U.esc(p.id) + '\')">' + lbl + '</button>';
       }
 
-      const memberPerkHtml = unlocked && !p.isFree
-        ? '<span class="pro-member-badge" style="background:#ECFDF5;border-color:#A7F3D0;color:#065F46;">✓ Unlocked in Your Digital Library</span>'
-        : (p.includedInTier && p.includedInTier !== 'free'
-          ? '<span class="pro-member-badge">★ Free with ' + (p.includedInTier === 'insider' ? 'HQ Insider & Pro' : 'HQ Pro Research') + '</span>'
-          : (p.requiresShipping
-            ? '<span class="pro-member-badge">📦 ₹49 Pan-India Courier (FREE ≥ ₹499) • 15% Off for Pro</span>'
-            : ''));
+      const delLine = p.requiresShipping
+        ? '📦 Courier ₹49 (Free ≥ ₹499)'
+        : (p.requiresBrief ? ('⚡ Delivery: ' + (p.turnaround || '24–48 hrs')) : '⚡ Instant Download + Library');
 
-      return '<article class="product-card">' +
-        '<div class="product-media">' +
-          '<img src="' + U.esc(U.safeUrl(p.cover, '/assets/icon-512.png')) + '" alt="' + U.esc(p.shortTitle) + '" loading="lazy" />' +
-          '<div class="product-top-badges">' +
-            '<span class="product-cat-badge">' + U.esc(p.categoryName) + '</span>' +
-            '<span class="format-badge ' + formatClass + '">' + U.esc(p.deliveryLabel || p.badge || p.format) + '</span>' +
-          '</div>' +
+      return '<article class="fk-card">' +
+        '<div class="fk-img-stage" onclick="BLStore.openProductById(\'' + U.esc(p.id) + '\')">' +
+          '<img src="' + U.esc(U.safeUrl(p.cover, '/assets/icon-512.png')) + '" alt="' + U.esc(displayTitle) + '" loading="lazy" />' +
+          (p.badge ? '<span class="fk-tag-top">' + U.esc(p.badge) + '</span>' : '') +
+          '<span class="fk-tag-fmt">' + U.esc(fmtShort) + '</span>' +
         '</div>' +
-        '<div class="product-card-body">' +
-          '<div class="product-sku-row">' +
-            '<span>' + U.esc(p.id) + '</span>' +
-            (p.badge ? '<span class="bl-pill bl-pill--gold" style="padding:2px 7px;font-size:10px;">' + U.esc(p.badge) + '</span>' : '') +
+        '<div class="fk-body">' +
+          '<div class="fk-cat-mini">' + U.esc(p.categoryName) + '</div>' +
+          '<h3 class="fk-title" onclick="BLStore.openProductById(\'' + U.esc(p.id) + '\')">' + U.esc(displayTitle) + '</h3>' +
+          '<div class="fk-rating-row">' +
+            '<span class="fk-rating-pill">' + U.esc((p.rating || 4.9).toFixed(1)) + ' ★</span>' +
+            '<span>(' + U.esc(p.reviewsCount || 28) + ')</span>' +
+            '<span class="fk-assured">✓ HQ Verified</span>' +
           '</div>' +
-          '<h3 class="product-title">' + U.esc(p.shortTitle) + '</h3>' +
-          '<p class="product-desc">' + U.esc(p.summary) + '</p>' +
-          (p.highlights.length
-            ? '<ul class="product-highlights">' + p.highlights.slice(0, 3).map(function (h) { return '<li>' + U.esc(h) + '</li>'; }).join('') + '</ul>'
-            : '') +
-          '<div class="product-pricing-block">' +
-            '<div class="product-price-row">' +
-              '<span class="price-current">' + U.esc(U.formatINR(p.priceInr, 'FREE')) + '</span>' +
-              (p.mrpInr > p.priceInr ? '<span class="price-mrp">' + U.esc(U.formatINR(p.mrpInr)) + '</span>' : '') +
-              (p.discountPct > 0 ? '<span class="price-off-badge">' + p.discountPct + '% OFF</span>' : '') +
-            '</div>' +
-            memberPerkHtml +
-            previewBtnHtml +
-            '<div class="product-actions">' +
-              '<button type="button" class="bl-btn bl-btn--outline bl-btn--sm" onclick="BLStore.openProductById(\'' + U.esc(p.id) + '\')">Details & Specs</button>' +
-              primaryBtnHtml +
-            '</div>' +
+          '<p class="fk-summary">' + U.esc(p.summary) + '</p>' +
+          '<div class="fk-price-row">' +
+            '<span class="fk-price-now">' + U.esc(U.formatINR(p.priceInr, 'FREE')) + '</span>' +
+            (p.mrpInr > p.priceInr ? '<span class="fk-price-mrp">' + U.esc(U.formatINR(p.mrpInr)) + '</span>' : '') +
+            (p.discountPct > 0 ? '<span class="fk-price-off">' + p.discountPct + '% off</span>' : '') +
           '</div>' +
+          '<div class="fk-delivery">' + U.esc(delLine) + '</div>' +
+          '<div class="fk-actions">' + leftAction + buyAction + '</div>' +
         '</div>' +
       '</article>';
     }).join('');
