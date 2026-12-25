@@ -60,6 +60,53 @@
   ],
   "products": [
     {
+      "id": "BLHQ-NOTE-BULLET-RAIL",
+      "title": "India's 320 km/h Bullet Train (MAHSR), Undersea Tunnel & Kavach 4.0 — Complete Analysis Report PDF",
+      "shortTitle": "Bullet Train & Rail Modernization Analysis Report PDF",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "study-note",
+      "priceInr": 29,
+      "mrpInr": 79,
+      "discountPct": 63,
+      "isFree": false,
+      "articleId": "india-mumbai-ahmedabad-bullet-train-undersea-tunnel-320kmh",
+      "articleIds": [
+        "india-mumbai-ahmedabad-bullet-train-undersea-tunnel-320kmh",
+        "india-vande-bharat-sleeper-kavach-rail-modernization-2027"
+      ],
+      "fileUrl": "/notes/BLHQ-NOTE-BULLET-RAIL.pdf",
+      "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
+      "cover": "/assets/bullet_train.jpg",
+      "includedInTier": "insider",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "deliveryMode": "instant-download",
+      "deliveryLabel": "Instant PDF Download",
+      "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
+      "pages": 3,
+      "fileSizeKb": 148,
+      "badge": "New Rail Report",
+      "featured": true,
+      "rating": 4.9,
+      "reviewsCount": 24,
+      "summary": "Complete 3-page A4 UPSC GS-III Infrastructure Analysis Report covering the 508 km Mumbai–Ahmedabad Bullet Train, 7 km Thane Creek Undersea Tunnel, 0.1% JICA loan, Vande Bharat Sleeper, Kavach 4.0, Prelims MCQs & Mains prompts.",
+      "highlights": [
+        "508 km MAHSR engineering & 7 km Thane Creek Undersea Tunnel breakdown",
+        "Bullet Train vs. Vande Bharat Sleeper vs. Conventional Rail comparison table",
+        "0.1% JICA soft loan & UrEDAS / Kavach 4.0 safety architecture",
+        "3 UPSC Prelims MCQs with Answer Key + 2 GS-III Mains prompts"
+      ],
+      "tags": [
+        "Bullet Train",
+        "MAHSR",
+        "Vande Bharat",
+        "Infrastructure",
+        "UPSC GS-III",
+        "Analysis Report"
+      ]
+    },
+    {
       "id": "BLHQ-NOTE-SEMICON-INDIA",
       "title": "India's ₹1.52 Lakh Cr Semiconductor Mission & Electronics Boom — Complete Analysis Report PDF",
       "shortTitle": "India Semiconductor Mission Analysis Report PDF",
@@ -1051,5 +1098,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-25T18:18:09+05:30"
+  "lastUpdated": "2026-12-25T18:22:50+05:30"
 }

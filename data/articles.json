@@ -4,9 +4,119 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-25T18:18:09+05:30"
+    "lastUpdated": "2026-12-25T18:22:50+05:30"
   },
   "articles": [
+    {
+      "id": "india-mumbai-ahmedabad-bullet-train-undersea-tunnel-320kmh",
+      "cover": "/assets/bullet_train.jpg",
+      "series": "India Rail",
+      "part": "Part 1",
+      "category": "Economy",
+      "date": "2026-12-25",
+      "readTime": "6 min read",
+      "featured": true,
+      "ytId": "-v19mI3kPFY",
+      "noteProductId": "BLHQ-NOTE-BULLET-RAIL",
+      "title": "India's 320 km/h Bullet Train & 7 km Thane Creek Undersea Tunnel: Inside the 508 km Mumbai–Ahmedabad Corridor",
+      "titleHi": "320 km/h और 7 KM अंडरसी टनल! मुंबई–अहमदाबाद बुलेट ट्रेन कैसे बदलेगी भारत की अर्थव्यवस्था?",
+      "summary": "Complete engineering and economic breakdown of NHSRCL's 508 km Mumbai–Ahmedabad High-Speed Rail corridor: 21 km BKC–Shilphata tunnel (7 km under sea), 0.1% JICA 50-year soft loan, and Shinkansen UrEDAS seismic safety.",
+      "keyStats": [
+        {
+          "label": "Corridor Length",
+          "value": "508 km • 12 Stations"
+        },
+        {
+          "label": "Operating Speed",
+          "value": "320 km/h (2h 07m)"
+        },
+        {
+          "label": "Undersea Tunnel",
+          "value": "7 km (21 km Total)"
+        },
+        {
+          "label": "JICA Soft Loan",
+          "value": "0.1% • 50 Years"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Engineering Marvel Beneath Thane Creek",
+          "body": "Among the most complex stretches of the 508 km Mumbai–Ahmedabad High-Speed Rail (MAHSR) corridor is the 21 km underground tunnel connecting Bandra Kurla Complex (BKC) to Shilphata—including a 7 km undersea section bored deep beneath Thane Creek using 13.1-meter mega Tunnel Boring Machines (TBMs) engineered to accommodate dual standard-gauge tracks inside a single tube."
+        },
+        {
+          "heading": "2. Japanese Shinkansen Safety & 0.1% Concessional Finance",
+          "body": "Built with Japan's Shinkansen system—which boasts over 60 years of zero fatal passenger derailments—the corridor integrates UrEDAS earthquake early-warning seismometers and ballastless J-Slab tracks. Financed primarily through a 50-year JICA loan at 0.1% annual interest (with a 15-year moratorium), the line compresses India's premier financial and industrial belt into a two-hour commuter zone."
+        }
+      ],
+      "sources": [
+        "NHSRCL Official Progress Briefs",
+        "Ministry of Railways PIB",
+        "JICA Project Documentation"
+      ],
+      "poll": {
+        "question": "मुंबई–अहमदाबाद के बाद भारत का अगला बुलेट ट्रेन कॉरिडोर सबसे पहले किस रूट पर बनना चाहिए?",
+        "options": [
+          "दिल्ली – वाराणसी (800+ km उत्तर भारत कॉरिडोर)",
+          "दिल्ली – अहमदाबाद (पश्चिम भारत हाई-स्पीड लिंक)"
+        ]
+      }
+    },
+    {
+      "id": "india-vande-bharat-sleeper-kavach-rail-modernization-2027",
+      "cover": "/assets/vande_bharat.jpg",
+      "series": "India Rail",
+      "part": "Part 2",
+      "category": "Economy",
+      "date": "2026-12-25",
+      "readTime": "5 min read",
+      "featured": false,
+      "ytId": "-v19mI3kPFY",
+      "noteProductId": "BLHQ-NOTE-BULLET-RAIL",
+      "title": "Vande Bharat Sleeper, Kavach 4.0 & 100% Electrification: Inside Indian Railways' Indigenous Speed & Safety Overhaul",
+      "titleHi": "वंदे भारत स्लीपर और कवच 4.0: कैसे स्वदेशी तकनीक से सुरक्षित व हाई-स्पीड बन रहा है भारतीय रेलवे?",
+      "summary": "Beyond dedicated bullet rail corridors, how indigenous 160 km/h Vande Bharat trainsets, SIL-4 certified Kavach 4.0 anti-collision tech, and Amrit Bharat stations are modernizing India's vast broad-gauge rail spine.",
+      "keyStats": [
+        {
+          "label": "Design Speed",
+          "value": "160–180 km/h"
+        },
+        {
+          "label": "Safety System",
+          "value": "Kavach 4.0 (SIL-4)"
+        },
+        {
+          "label": "Electrification",
+          "value": "~99%+ Broad Gauge"
+        },
+        {
+          "label": "Production",
+          "value": "100% Make in India"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Scaling Indigenous Semi-High-Speed Trainsets",
+          "body": "While dedicated 320 km/h bullet corridors require new standard-gauge viaducts, Vande Bharat Chair Car and Sleeper trainsets bring rapid acceleration, regenerative braking, bio-vacuum cabins, and automated doors directly onto India's existing broad-gauge trunk routes at a fraction of imported trainset cost."
+        },
+        {
+          "heading": "2. Kavach 4.0: India's Indigenous Anti-Collision Shield",
+          "body": "Developed by RDSO with Indian industry partners, Kavach 4.0 is an internationally certified SIL-4 Automatic Train Protection (ATP) system that monitors signal aspects, speed limits, and track occupancy in real time—automatically applying brakes to prevent overspeeding, fog-related delays, and Signal Passed at Danger (SPAD) accidents."
+        }
+      ],
+      "sources": [
+        "Ministry of Railways Year-End Review",
+        "RDSO Kavach 4.0 Specification",
+        "PIB India"
+      ],
+      "poll": {
+        "question": "भारतीय रेलवे के आधुनिकीकरण में सबसे बड़ी प्राथमिकता क्या होनी चाहिए?",
+        "options": [
+          "पूरे रेल नेटवर्क पर 100% कवच 4.0 सुरक्षा प्रणाली",
+          "वंदे भारत स्लीपर और आम यात्रियों के लिए नए रूट"
+        ]
+      }
+    },
     {
       "id": "india-semiconductor-mission-dholera-fab-assam-osat-chip-war",
       "cover": "/assets/semicon_india.jpg",
@@ -15,7 +125,7 @@
       "category": "Economy",
       "date": "2026-12-25",
       "readTime": "6 min read",
-      "featured": true,
+      "featured": false,
       "ytId": "owt34jIJgKQ",
       "noteProductId": "BLHQ-NOTE-SEMICON-INDIA",
       "title": "India's ₹1.52 Lakh Crore Semiconductor Revolution: Inside Tata Dholera Fab, Assam OSAT & Micron Sanand",
