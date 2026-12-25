@@ -3,169 +3,884 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Bharat Lens — Administrative Authority Admin Panel</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<title>BharatLens HQ — Administrative Authority Control Panel</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/01-tokens.css" />
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'Inter', sans-serif; background: #F8FAFC; color: #0F172A; padding: 24px; }
-  .wrap { max-width: 1020px; margin: 0 auto; }
-  .top { display: flex; justify-content: space-between; align-items: center; background: #0B132B; color: #fff; padding: 18px 24px; border-radius: 14px; margin-bottom: 24px; }
-  .card { background: #fff; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px; margin-bottom: 22px; }
-  h2 { font-size: 18px; margin-bottom: 14px; color: #0B132B; }
-  label { display: block; font-size: 13px; font-weight: 700; margin: 10px 0 4px; color: #334155; }
-  input, textarea, select { width: 100%; padding: 10px 12px; border: 1.5px solid #CBD5E1; border-radius: 8px; font-size: 14px; font-family: inherit; }
-  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .btn { background: #0B132B; color: #fff; border: none; padding: 10px 18px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 13px; }
-  .btn-gold { background: #F59E0B; color: #0B132B; }
-  .btn-red { background: #DC2626; color: #fff; padding: 6px 12px; font-size: 12px; }
-  .item { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #E2E8F0; gap: 12px; }
-  #gate { max-width: 420px; margin: 80px auto; text-align: center; }
+  /* Clean Light-Porcelain Admin Layout (Complements /css/01-tokens.css) */
+  body { background: var(--bg-canvas, #F5F7FB); color: var(--text-primary, #0F233C); font-family: var(--font-sans, 'Plus Jakarta Sans', sans-serif); padding: 24px 18px 64px; }
+  .admin-wrap { max-width: 1180px; margin: 0 auto; }
+  .admin-gate { max-width: 460px; margin: 72px auto; background: #FFFFFF; border: 1px solid var(--border-light, #E2E8F0); border-top: 4px solid var(--navy, #0B2545); border-radius: 16px; padding: 32px 28px; box-shadow: 0 12px 32px rgba(11,37,69,0.08); text-align: center; }
+  .admin-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; background: #FFFFFF; border: 1px solid var(--border-light, #E2E8F0); border-top: 4px solid var(--navy, #0B2545); border-radius: 16px; padding: 18px 24px; margin-bottom: 20px; box-shadow: 0 4px 14px rgba(11,37,69,0.05); }
+  .admin-brand-title { font-family: var(--font-serif, 'Playfair Display', serif); font-size: 22px; font-weight: 800; color: var(--navy, #0B2545); }
+  .admin-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; background: #FFFFFF; padding: 10px; border: 1px solid var(--border-light, #E2E8F0); border-radius: 14px; }
+  .admin-tab { background: #F8FAFD; border: 1px solid #E2E8F0; color: #475569; padding: 10px 16px; border-radius: 9px; font-size: 13px; font-weight: 700; cursor: pointer; transition: all 0.15s; }
+  .admin-tab:hover { color: #0B2545; border-color: #CBD5E1; }
+  .admin-tab.active { background: #0B2545; color: #FFFFFF; border-color: #0B2545; }
+  .admin-panel { display: none; }
+  .admin-panel.active { display: block; }
+  .admin-card { background: #FFFFFF; border: 1px solid var(--border-light, #E2E8F0); border-radius: 14px; padding: 24px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(11,37,69,0.04); }
+  .admin-card h2 { font-family: var(--font-serif, 'Playfair Display', serif); font-size: 20px; color: var(--navy, #0B2545); margin-bottom: 14px; }
+  .admin-card h3 { font-size: 15.5px; color: var(--navy, #0B2545); margin: 16px 0 10px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 18px; }
+  .kpi-tile { background: #F8FAFD; border: 1px solid #E2E8F0; border-top: 3px solid #0B2545; border-radius: 12px; padding: 14px 16px; }
+  .kpi-label { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #64748B; }
+  .kpi-val { font-size: 24px; font-weight: 800; color: #0B2545; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .warn-secret { background: #FEF2F2; border: 1.5px solid #FECACA; border-left: 5px solid #DC2626; border-radius: 12px; padding: 16px 18px; color: #7F1D1D; margin-bottom: 18px; font-size: 13.5px; line-height: 1.6; }
+  .item-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #E2E8F0; flex-wrap: wrap; }
+  .item-row:last-child { border-bottom: none; }
+  @media (max-width: 780px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <div id="gate" class="card">
-    <h2>Bharat Lens — Administrative Authority Admin</h2>
-    <p style="font-size:13px;color:#475569;margin-bottom:14px;">Article 29 Sovereign Control Panel (bharatlenshq.com)</p>
-    <input id="pin-in" type="password" placeholder="Enter your private Admin Passcode" />
-    <button class="btn btn-gold" style="width:100%;margin-top:12px;" onclick="unlock()">Unlock / Set Passcode</button>
-    <p id="pin-hint" style="font-size:11px;color:#64748B;margin-top:10px;"></p>
-  </div>
+<div class="admin-wrap">
+  <!-- Secure Client-Side SHA-256 Passcode Gate (ZERO hardcoded passcodes) -->
+  <section id="gate" class="admin-gate">
+    <span class="bl-pill bl-pill--navy" style="margin-bottom:10px;">SOVEREIGN CONTROL PANEL</span>
+    <h1 style="font-family:var(--font-serif,'Playfair Display',serif);font-size:24px;color:#0B2545;margin-bottom:6px;">BharatLens HQ Admin</h1>
+    <p style="font-size:13px;color:#475569;margin-bottom:18px;">Article 29 Administrative Authority • bharatlenshq.com<br>Protected by browser-local SHA-256 passcode verification.</p>
+    <form onsubmit="event.preventDefault(); unlock();">
+      <input id="pin-in" class="bl-input" type="password" autocomplete="current-password" placeholder="Enter your private Admin Passcode (min 6 chars)" />
+      <button type="submit" class="bl-btn bl-btn--navy bl-btn--full" style="margin-top:12px;">Unlock / Set Device Passcode</button>
+    </form>
+    <p id="pin-hint" style="font-size:12px;color:#64748B;margin-top:12px;line-height:1.5;"></p>
+    <div style="margin-top:16px;"><a href="/" class="bl-btn bl-btn--ghost bl-btn--sm">← Back to bharatlenshq.com</a></div>
+  </section>
 
+  <!-- Unlocked 5-Tab Control Center -->
   <div id="panel" style="display:none;">
-    <div class="top">
-      <div><strong>Bharat Lens Admin Panel</strong><div style="font-size:12px;color:#CBD5E1;">Sovereign Administrative Authority Regulation • bharatlenshq.com</div></div>
-      <div style="display:flex;gap:10px;">
-        <button class="btn btn-gold" onclick="exportJson()">Export articles.json Backup</button>
-        <a class="btn" href="/" style="text-decoration:none;">View Live Site</a>
+    <header class="admin-top">
+      <div>
+        <div class="admin-brand-title">BharatLens HQ — Administrative Authority</div>
+        <div style="font-size:12.5px;color:#64748B;">Editorial CMS • Store Catalog • Razorpay Public Key • Orders & Inquiries • Conversion Funnel & Leads</div>
       </div>
-    </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a class="bl-btn bl-btn--outline bl-btn--sm" href="/" target="_blank" rel="noopener">↗ View Live Site</a>
+        <button type="button" class="bl-btn bl-btn--ghost bl-btn--sm" onclick="lockPanel()">🔒 Lock Panel</button>
+      </div>
+    </header>
 
-    <div class="card">
-      <h2>Publish New Deep-Dive Article</h2>
-      <div class="row">
-        <div><label>English Title</label><input id="f-title" placeholder="Article Headline..." /></div>
-        <div><label>Hindi Headline</label><input id="f-title-hi" placeholder="हिंदी हेडलाइन..." /></div>
-      </div>
-      <div class="row">
-        <div><label>Category</label><select id="f-cat"><option>Space & ISRO</option><option>Defense</option><option>Economy</option><option>Geopolitics</option></select></div>
-        <div><label>Series / Part</label><input id="f-series" placeholder="e.g. India Power • Part 3" /></div>
-      </div>
-      <div class="row">
-        <div><label>YouTube Short ID</label><input id="f-yt" placeholder="e.g. 3YkeQ0_1Un4" /></div>
-        <div><label>Primary Sources (comma-separated)</label><input id="f-src" placeholder="ISRO, PIB, DRDO" /></div>
-      </div>
-      <label>Executive Summary</label>
-      <textarea id="f-sum" rows="2"></textarea>
-      <label>Full Analysis Body</label>
-      <textarea id="f-body" rows="4"></textarea>
-      <button class="btn btn-gold" style="margin-top:14px;" onclick="addArticle()">+ Save & Publish Article</button>
-    </div>
+    <nav class="admin-tabs" role="tablist">
+      <button type="button" class="admin-tab active" data-tab="articles" onclick="switchTab('articles')">1. Articles Manager</button>
+      <button type="button" class="admin-tab" data-tab="store" onclick="switchTab('store')">2. BharatLens HQ Store</button>
+      <button type="button" class="admin-tab" data-tab="razorpay" onclick="switchTab('razorpay')">3. Razorpay Gateway</button>
+      <button type="button" class="admin-tab" data-tab="orders" onclick="switchTab('orders')">4. Orders & Funding Inquiries</button>
+      <button type="button" class="admin-tab" data-tab="analytics" onclick="switchTab('analytics')">5. Funnel Analytics & Email Leads</button>
+    </nav>
 
-    <div class="card">
-      <h2>Manage Published Articles (<span id="count">0</span>)</h2>
-      <div id="list"></div>
-    </div>
+    <!-- ================================================================ -->
+    <!-- TAB 1: ARTICLES MANAGER                                          -->
+    <!-- ================================================================ -->
+    <section id="tab-articles" class="admin-panel active">
+      <div class="admin-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+          <h2 style="margin:0;">Publish New Deep-Dive Article</h2>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="bl-btn bl-btn--gold bl-btn--sm" onclick="exportArticlesJson()">⬇ Export articles.json</button>
+            <button type="button" class="bl-btn bl-btn--outline bl-btn--sm" onclick="resetArticlesLocal()">Reset to Live JSON</button>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="bl-field"><label class="bl-label">English Headline *</label><input class="bl-input" id="f-title" placeholder="Article Headline..." /></div>
+          <div class="bl-field"><label class="bl-label">Hindi Subhead</label><input class="bl-input" id="f-title-hi" placeholder="हिंदी हेडलाइन..." /></div>
+        </div>
+        <div class="grid-3">
+          <div class="bl-field">
+            <label class="bl-label">Category</label>
+            <select class="bl-select" id="f-cat">
+              <option>Space & ISRO</option>
+              <option>Defense</option>
+              <option>Economy</option>
+              <option>Geopolitics</option>
+            </select>
+          </div>
+          <div class="bl-field"><label class="bl-label">Series Name</label><input class="bl-input" id="f-series" placeholder="e.g. India Power" /></div>
+          <div class="bl-field"><label class="bl-label">Part Label</label><input class="bl-input" id="f-part" placeholder="e.g. Part 3 / Special Report" /></div>
+        </div>
+        <div class="grid-3">
+          <div class="bl-field">
+            <label class="bl-label">Linked Study Notes Product (noteProductId)</label>
+            <select class="bl-select" id="f-note-id"></select>
+          </div>
+          <div class="bl-field"><label class="bl-label">Cover Image Path</label><input class="bl-input" id="f-cover" value="/assets/brahmos2.jpg" placeholder="/assets/..." /></div>
+          <div class="bl-field"><label class="bl-label">YouTube Short ID</label><input class="bl-input" id="f-yt" placeholder="e.g. 3YkeQ0_1Un4" /></div>
+        </div>
+        <div class="bl-field"><label class="bl-label">Primary Verified Sources (comma-separated)</label><input class="bl-input" id="f-src" placeholder="ISRO, PIB, DRDO, MEA" /></div>
+        <div class="bl-field"><label class="bl-label">Executive Summary *</label><textarea class="bl-textarea" id="f-sum" rows="2"></textarea></div>
+        <div class="bl-field"><label class="bl-label">Full Deep-Dive Analysis Body *</label><textarea class="bl-textarea" id="f-body" rows="4"></textarea></div>
+        <button type="button" class="bl-btn bl-btn--navy" onclick="addArticle()">+ Save & Publish Article</button>
+      </div>
+
+      <div class="admin-card">
+        <h2>Published Articles (<span id="art-count">0</span>)</h2>
+        <div id="art-list"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 2: BHARATLENS HQ STORE MANAGER (4 Categories)                -->
+    <!-- ================================================================ -->
+    <section id="tab-store" class="admin-panel">
+      <div class="admin-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;">
+          <h2 style="margin:0;" id="store-form-heading">Add / Edit Store Product</h2>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="bl-btn bl-btn--gold bl-btn--sm" onclick="exportStoreJson()">⬇ Export store_catalog.json</button>
+            <button type="button" class="bl-btn bl-btn--outline bl-btn--sm" onclick="resetStoreLocal()">Reset to Live JSON</button>
+          </div>
+        </div>
+        <input type="hidden" id="p-edit-idx" value="-1" />
+        <div class="grid-3">
+          <div class="bl-field"><label class="bl-label">Product SKU / ID *</label><input class="bl-input" id="p-id" placeholder="e.g. BLHQ-NOTE-CHANDRAYAAN4" /></div>
+          <div class="bl-field"><label class="bl-label">Short Display Title *</label><input class="bl-input" id="p-short" placeholder="Concise product name" /></div>
+          <div class="bl-field">
+            <label class="bl-label">Store Category (All 4 Supported) *</label>
+            <select class="bl-select" id="p-cat">
+              <option value="soft-digital">Soft Digital Products</option>
+              <option value="software">Software</option>
+              <option value="hard-copy">Hard Copy & Physical Products</option>
+              <option value="misc-services">Miscellaneous Services</option>
+            </select>
+          </div>
+        </div>
+        <div class="bl-field"><label class="bl-label">Full Product Title *</label><input class="bl-input" id="p-title" placeholder="Complete descriptive title" /></div>
+        <div class="grid-3">
+          <div class="bl-field"><label class="bl-label">Price (INR ₹) *</label><input class="bl-input" id="p-price" type="number" min="0" value="29" /></div>
+          <div class="bl-field"><label class="bl-label">MRP (INR ₹)</label><input class="bl-input" id="p-mrp" type="number" min="0" value="79" /></div>
+          <div class="bl-field"><label class="bl-label">Badge Label</label><input class="bl-input" id="p-badge" placeholder="e.g. Bestseller Note" /></div>
+        </div>
+        <div class="grid-3">
+          <div class="bl-field"><label class="bl-label">Format / Delivery Description</label><input class="bl-input" id="p-format" placeholder="A4 Print-Ready PDF (3 Pages)" /></div>
+          <div class="bl-field"><label class="bl-label">Download File URL (for Digital PDFs)</label><input class="bl-input" id="p-file" placeholder="/notes/BLHQ-NOTE-....pdf" /></div>
+          <div class="bl-field"><label class="bl-label">Cover Image URL</label><input class="bl-input" id="p-cover" value="/assets/icon-512.png" placeholder="/assets/..." /></div>
+        </div>
+        <div class="grid-3">
+          <div class="bl-field">
+            <label class="bl-label">Included Free in Membership Tier</label>
+            <select class="bl-select" id="p-tier">
+              <option value="">None (Standalone Purchase)</option>
+              <option value="free">Free Reader (All Users)</option>
+              <option value="insider">HQ Insider & Above</option>
+              <option value="pro">HQ Pro Research & Patron</option>
+            </select>
+          </div>
+          <div class="bl-field" style="display:flex;align-items:center;gap:8px;padding-top:24px;">
+            <input type="checkbox" id="p-ship" style="width:18px;height:18px;" />
+            <label for="p-ship" style="font-size:13px;font-weight:700;">Requires Indian Courier Shipping (Hard Copy)</label>
+          </div>
+          <div class="bl-field" style="display:flex;align-items:center;gap:8px;padding-top:24px;">
+            <input type="checkbox" id="p-brief" style="width:18px;height:18px;" />
+            <label for="p-brief" style="font-size:13px;font-weight:700;">Requires Project Requirement Brief (Service)</label>
+          </div>
+        </div>
+        <div class="bl-field"><label class="bl-label">Product Summary *</label><textarea class="bl-textarea" id="p-summary" rows="2"></textarea></div>
+        <div class="bl-field"><label class="bl-label">Bullet Highlights (One per line)</label><textarea class="bl-textarea" id="p-highlights" rows="3" placeholder="Point 1&#10;Point 2&#10;Point 3"></textarea></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button type="button" class="bl-btn bl-btn--navy" onclick="saveStoreProduct()">+ Save Store Product</button>
+          <button type="button" class="bl-btn bl-btn--ghost" onclick="clearStoreForm()">Clear Form</button>
+        </div>
+      </div>
+
+      <div class="admin-card">
+        <h2>BharatLens HQ Store Catalog (<span id="store-count">0</span> Products)</h2>
+        <div class="bl-table-box">
+          <table class="bl-table">
+            <thead>
+              <tr><th>SKU & Title</th><th>Category</th><th>Price / MRP</th><th>Delivery / Tier</th><th>Actions</th></tr>
+            </thead>
+            <tbody id="store-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 3: RAZORPAY GATEWAY CONFIG                                   -->
+    <!-- ================================================================ -->
+    <section id="tab-razorpay" class="admin-panel">
+      <div class="admin-card">
+        <h2>Razorpay Payment Gateway Configuration</h2>
+        <div class="warn-secret">
+          <strong>⚠️ CRITICAL SECURITY WARNING — NEVER PASTE YOUR RAZORPAY KEY SECRET HERE!</strong><br>
+          Only your <strong>PUBLIC Key ID</strong> (starting with <code>rzp_test_...</code> or <code>rzp_live_...</code>) is safe for client-side Razorpay Checkout.<br>
+          <strong>NEVER</strong> enter, commit, or store your Razorpay <strong>Key Secret</strong> in this browser, in <code>payment_config.json</code>, or in GitHub. Keep your Key Secret strictly on a private backend / Firebase Cloud Function!
+        </div>
+
+        <div id="rzp-status-banner" class="bl-alert bl-alert--info"></div>
+
+        <div class="grid-2">
+          <div class="bl-field">
+            <label class="bl-label" for="rzp-key-input">Public Razorpay Key ID (rzp_test_... or rzp_live_...)</label>
+            <input class="bl-input" id="rzp-key-input" type="text" placeholder="Leave blank for KYC Pending / Sandbox mode" />
+          </div>
+          <div class="bl-field">
+            <label class="bl-label" for="rzp-merchant-input">Merchant Display Name</label>
+            <input class="bl-input" id="rzp-merchant-input" type="text" value="BharatLens HQ Store" />
+          </div>
+        </div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;">
+          <button type="button" class="bl-btn bl-btn--navy" onclick="saveRazorpayConfig()">Save Public Key Locally</button>
+          <button type="button" class="bl-btn bl-btn--gold" onclick="exportPaymentConfigJson()">⬇ Export payment_config.json</button>
+          <button type="button" class="bl-btn bl-btn--danger" onclick="clearRazorpayKey()">Clear Key (Revert to KYC Sandbox)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 4: ORDERS & STRATEGIC FUNDING INQUIRIES                      -->
+    <!-- ================================================================ -->
+    <section id="tab-orders" class="admin-panel">
+      <div class="admin-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+          <div>
+            <h2 style="margin:0;">Orders, Hard Copy Couriers & Strategic Funding Inquiries</h2>
+            <p style="font-size:12.5px;color:#64748B;margin-top:2px;">Displays live orders synced from Firebase / local browser cache including Indian courier shipping addresses & service briefs.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="bl-btn bl-btn--outline bl-btn--sm" onclick="refreshOrdersTab()">↻ Refresh Live Data</button>
+            <button type="button" class="bl-btn bl-btn--gold bl-btn--sm" onclick="exportOrdersJson()">⬇ Export Orders & Inquiries JSON</button>
+          </div>
+        </div>
+
+        <div class="kpi-grid" id="orders-kpi-row"></div>
+
+        <h3>Store, Membership & Donation Orders</h3>
+        <div class="bl-table-box">
+          <table class="bl-table">
+            <thead>
+              <tr><th>Order ID & Date</th><th>Customer</th><th>Item & Category</th><th>Amount (₹)</th><th>Payment Status</th><th>Courier Address / Brief & Status</th></tr>
+            </thead>
+            <tbody id="admin-orders-tbody"></tbody>
+          </table>
+        </div>
+
+        <h3 style="margin-top:26px;">Investment, Sponsorship & Support Inquiries</h3>
+        <div class="bl-table-box">
+          <table class="bl-table">
+            <thead>
+              <tr><th>Reference ID & Date</th><th>Contact & Organization</th><th>Type & Budget</th><th>Proposal / Issue Brief</th><th>Action</th></tr>
+            </thead>
+            <tbody id="admin-inquiries-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- TAB 5: FUNNEL ANALYTICS & EMAIL LEADS                            -->
+    <!-- ================================================================ -->
+    <section id="tab-analytics" class="admin-panel">
+      <div class="admin-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px;">
+          <div>
+            <h2 style="margin:0;">Customer Conversion Funnel & Email Leads</h2>
+            <p style="font-size:12.5px;color:#64748B;margin-top:2px;">End-to-end journey visibility: Page Views → Product Views → Previews → Checkout → Orders & Drop-off Diagnostics.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="bl-btn bl-btn--outline bl-btn--sm" onclick="refreshAnalyticsTab()">↻ Refresh Funnel</button>
+            <button type="button" class="bl-btn bl-btn--emerald bl-btn--sm" onclick="exportAdminLeadsCSV()">⬇ Export Email Leads CSV</button>
+          </div>
+        </div>
+
+        <div class="kpi-grid" id="funnel-kpi-row"></div>
+
+        <h3>Conversion Funnel Stage Breakdown</h3>
+        <div class="bl-table-box">
+          <table class="bl-table">
+            <thead>
+              <tr><th>Funnel Stage</th><th>Event Key</th><th>Count</th><th>Stage Rate / Notes</th></tr>
+            </thead>
+            <tbody id="funnel-table-body"></tbody>
+          </table>
+        </div>
+
+        <h3 style="margin-top:24px;">Customer Issues, Payment Errors & Checkout Drop-Off Log</h3>
+        <div class="bl-table-box">
+          <table class="bl-table">
+            <thead>
+              <tr><th>Timestamp</th><th>Event Type</th><th>Customer / Email</th><th>Product / Context</th><th>Error Code & Details</th></tr>
+            </thead>
+            <tbody id="issues-table-body"></tbody>
+          </table>
+        </div>
+
+        <h3 style="margin-top:24px;">Captured Email Leads (<span id="leads-count">0</span>)</h3>
+        <div class="bl-table-box">
+          <table class="bl-table">
+            <thead>
+              <tr><th>Lead ID & Date</th><th>Email Address</th><th>Name</th><th>Topic Interest</th><th>Source</th></tr>
+            </thead>
+            <tbody id="leads-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </div>
 </div>
 
-<script>
-let ARTICLES = [];
+<!-- Firebase v10 Compat SDKs + BharatLens Core & Analytics Modules -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="/js/firebase-init.js"></script>
+<script src="/js/analytics-leads.js"></script>
 
-(function(){
-  if (!localStorage.getItem('bl_admin_pin_hash')) {
-    document.getElementById('pin-hint').textContent = 'First-time device setup: enter a strong private passcode to lock this browser.';
+<script>
+(function () {
+  'use strict';
+
+  const U = window.BLUtils;
+  const Sync = window.BLStoreSync;
+
+  const CAT_NAMES = {
+    'soft-digital': 'Soft Digital Products',
+    'software': 'Software',
+    'hard-copy': 'Hard Copy & Physical Products',
+    'misc-services': 'Miscellaneous Services'
+  };
+
+  let ARTICLES = [];
+  let STORE_CATALOG = { products: [], memberships: [] };
+  let PAYMENT_CONFIG = { gateway: 'razorpay', mode: 'pending_setup', razorpayKeyId: '', merchantName: 'BharatLens HQ Store', currency: 'INR', supportEmail: 'contact@bharatlenshq.com', themeColor: '#0B2545' };
+  let LAST_ORDERS = [];
+  let LAST_INQUIRIES = [];
+  let LAST_LEADS = [];
+
+  // -------------------------------------------------------------------------
+  // Secure Client-Side SHA-256 Passcode Gate (ZERO hardcoded passcodes!)
+  // -------------------------------------------------------------------------
+  (function initGateHint() {
+    const hint = document.getElementById('pin-hint');
+    if (!localStorage.getItem('bl_admin_pin_hash')) {
+      hint.textContent = 'First-time setup on this device: choose a strong private passcode (min. 6 characters). Its SHA-256 hash is stored strictly in this browser.';
+    } else {
+      hint.textContent = 'Enter the private Admin Passcode configured on this device.';
+    }
+  })();
+
+  async function sha256(str) {
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+    return Array.from(new Uint8Array(buf)).map(function (b) { return b.toString(16).padStart(2, '0'); }).join('');
+  }
+
+  window.unlock = async function () {
+    const val = (document.getElementById('pin-in').value || '');
+    if (val.length < 6) return window.showToast('Passcode must be at least 6 characters.', 'warning');
+    const h = await sha256(val);
+    const saved = localStorage.getItem('bl_admin_pin_hash');
+    if (!saved) {
+      localStorage.setItem('bl_admin_pin_hash', h);
+      window.showToast('Device Admin Passcode set securely via SHA-256.', 'success');
+      enterPanel();
+      return;
+    }
+    if (h === saved) {
+      enterPanel();
+    } else {
+      window.showToast('Invalid Admin Passcode.', 'error');
+    }
+  };
+
+  window.lockPanel = function () {
+    document.getElementById('pin-in').value = '';
+    document.getElementById('panel').style.display = 'none';
+    document.getElementById('gate').style.display = 'block';
+  };
+
+  async function enterPanel() {
+    document.getElementById('gate').style.display = 'none';
+    document.getElementById('panel').style.display = 'block';
+    await Promise.all([loadStoreCatalog(), loadArticles(), loadPaymentConfig()]);
+    populateNoteSelector();
+    renderArticlesList();
+    renderStoreTable();
+    renderRazorpayTab();
+    refreshOrdersTab();
+    refreshAnalyticsTab();
+  }
+
+  window.switchTab = function (tabId) {
+    document.querySelectorAll('.admin-tab').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-tab') === tabId);
+    });
+    document.querySelectorAll('.admin-panel').forEach(function (p) {
+      p.classList.toggle('active', p.id === 'tab-' + tabId);
+    });
+    if (tabId === 'orders') refreshOrdersTab();
+    if (tabId === 'analytics') refreshAnalyticsTab();
+  };
+
+  // -------------------------------------------------------------------------
+  // TAB 1: Articles Manager
+  // -------------------------------------------------------------------------
+  async function loadArticles() {
+    const ov = localStorage.getItem('bharatlens_custom_articles');
+    if (ov) {
+      ARTICLES = U.safeJsonParse(ov, []);
+      if (ARTICLES.length) return;
+    }
+    try {
+      const r = await fetch('/data/articles.json', { cache: 'no-cache' });
+      const d = await r.json();
+      ARTICLES = Array.isArray(d.articles) ? d.articles : [];
+    } catch (e) {
+      ARTICLES = [];
+    }
+  }
+
+  function populateNoteSelector() {
+    const sel = document.getElementById('f-note-id');
+    if (!sel) return;
+    const notes = (STORE_CATALOG.products || []).filter(function (p) {
+      return p.category === 'soft-digital' || p.categoryName === 'Soft Digital Products';
+    });
+    sel.innerHTML = '<option value="">— Auto Match / None —</option>' + notes.map(function (n) {
+      return '<option value="' + U.esc(n.id) + '">' + U.esc(n.id + ' — ' + (n.shortTitle || n.title) + ' (' + U.formatINR(n.priceInr || 0) + ')') + '</option>';
+    }).join('');
+  }
+
+  function renderArticlesList() {
+    document.getElementById('art-count').textContent = ARTICLES.length;
+    document.getElementById('art-list').innerHTML = ARTICLES.map(function (a, i) {
+      return '<div class="item-row">' +
+        '<div>' +
+          '<strong>' + U.esc(a.title) + '</strong>' +
+          '<div style="font-size:12px;color:#64748B;margin-top:3px;">' +
+            U.esc(a.category) + ' • ' + U.esc(a.series || '') + ' • ' + U.esc(a.date || '') +
+            (a.noteProductId ? ' • <span style="color:#0B5ED7;font-weight:700;">Note: ' + U.esc(a.noteProductId) + '</span>' : '') +
+            (a.featured ? ' • <span style="color:#D97706;font-weight:800;">★ FEATURED HERO</span>' : '') +
+          '</div>' +
+        '</div>' +
+        '<div style="display:flex;gap:8px;">' +
+          '<button type="button" class="bl-btn bl-btn--outline bl-btn--sm" onclick="setHero(' + i + ')">Set Hero</button>' +
+          '<button type="button" class="bl-btn bl-btn--danger bl-btn--sm" onclick="delArt(' + i + ')">Delete</button>' +
+        '</div>' +
+      '</div>';
+    }).join('') || '<p style="color:#64748B;">No articles loaded.</p>';
+  }
+
+  function saveArticlesLocal() {
+    localStorage.setItem('bharatlens_custom_articles', JSON.stringify(ARTICLES));
+    renderArticlesList();
+  }
+
+  window.addArticle = function () {
+    const title = (document.getElementById('f-title').value || '').trim();
+    const sum = (document.getElementById('f-sum').value || '').trim();
+    const body = (document.getElementById('f-body').value || '').trim();
+    if (!title || !sum || !body) return window.showToast('Title, Summary, and Analysis Body are required.', 'warning');
+
+    const id = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 56);
+    ARTICLES.unshift({
+      id: id,
+      noteProductId: document.getElementById('f-note-id').value || null,
+      cover: (document.getElementById('f-cover').value || '/assets/brahmos2.jpg').trim(),
+      series: (document.getElementById('f-series').value || 'Special Report').trim(),
+      part: (document.getElementById('f-part').value || 'Analysis').trim(),
+      category: document.getElementById('f-cat').value,
+      date: new Date().toISOString().slice(0, 10),
+      readTime: '5 min read',
+      featured: false,
+      ytId: (document.getElementById('f-yt').value || '').trim(),
+      title: title,
+      titleHi: (document.getElementById('f-title-hi').value || '').trim() || title,
+      summary: sum,
+      keyStats: [{ label: 'Verification', value: 'Primary Sources' }, { label: 'Publisher', value: 'BharatLens HQ' }],
+      sections: [{ heading: '1. Deep-Dive Analysis', body: body }],
+      sources: (document.getElementById('f-src').value || 'BharatLens HQ Research Desk').split(',').map(function (s) { return s.trim(); }).filter(Boolean),
+      poll: { question: 'इस विषय पर आपकी क्या राय है?', options: ['सहमत हूँ', 'असहमत हूँ'] }
+    });
+    saveArticlesLocal();
+    window.showToast('Article published locally! Click "Export articles.json" to commit to GitHub.', 'success');
+  };
+
+  window.setHero = function (idx) {
+    ARTICLES.forEach(function (a, i) { a.featured = (i === idx); });
+    saveArticlesLocal();
+    window.showToast('Featured Hero article updated.', 'success');
+  };
+
+  window.delArt = function (idx) {
+    if (!confirm('Delete this article from local list?')) return;
+    ARTICLES.splice(idx, 1);
+    saveArticlesLocal();
+  };
+
+  window.resetArticlesLocal = async function () {
+    localStorage.removeItem('bharatlens_custom_articles');
+    await loadArticles();
+    renderArticlesList();
+    window.showToast('Reset to live /data/articles.json.', 'info');
+  };
+
+  window.exportArticlesJson = function () {
+    downloadJson({
+      site: { brand: 'Bharat Lens', domain: 'https://bharatlenshq.com', handle: '@BharatLens_HQ', lastUpdated: new Date().toISOString() },
+      articles: ARTICLES
+    }, 'articles.json');
+  };
+
+  // -------------------------------------------------------------------------
+  // TAB 2: BharatLens HQ Store Manager (All 4 Categories CRUD)
+  // -------------------------------------------------------------------------
+  async function loadStoreCatalog() {
+    try {
+      const r = await fetch('/data/store_catalog.json', { cache: 'no-cache' });
+      if (r.ok) STORE_CATALOG = await r.json();
+    } catch (e) {}
+    const custom = localStorage.getItem(Sync.KEYS.CUSTOM_STORE);
+    if (custom) {
+      const parsed = U.safeJsonParse(custom, null);
+      if (parsed && Array.isArray(parsed.products)) STORE_CATALOG = parsed;
+      else if (Array.isArray(parsed)) STORE_CATALOG.products = parsed;
+    }
+    if (!Array.isArray(STORE_CATALOG.products)) STORE_CATALOG.products = [];
+  }
+
+  function renderStoreTable() {
+    const prods = STORE_CATALOG.products || [];
+    document.getElementById('store-count').textContent = prods.length;
+    document.getElementById('store-table-body').innerHTML = prods.map(function (p, idx) {
+      const catName = p.categoryName || CAT_NAMES[p.category] || p.category;
+      const flags = [];
+      if (p.requiresShipping) flags.push('📦 Courier');
+      if (p.requiresBrief) flags.push('🛠️ Brief');
+      if (p.includedInTier) flags.push('★ Tier: ' + p.includedInTier);
+      return '<tr>' +
+        '<td><strong>' + U.esc(p.shortTitle || p.title) + '</strong><div style="font-size:11.5px;color:#64748B;font-family:monospace;">' + U.esc(p.id) + '</div></td>' +
+        '<td><span class="bl-pill bl-pill--navy">' + U.esc(catName) + '</span></td>' +
+        '<td><strong>' + U.esc(U.formatINR(p.priceInr || 0, 'FREE')) + '</strong>' + (p.mrpInr ? ' <span style="text-decoration:line-through;color:#94A3B8;font-size:12px;">' + U.esc(U.formatINR(p.mrpInr)) + '</span>' : '') + '</td>' +
+        '<td style="font-size:12px;">' + U.esc(flags.join(' • ') || 'Instant Digital') + '</td>' +
+        '<td style="white-space:nowrap;">' +
+          '<button type="button" class="bl-btn bl-btn--outline bl-btn--sm" onclick="editStoreProduct(' + idx + ')">Edit</button> ' +
+          '<button type="button" class="bl-btn bl-btn--danger bl-btn--sm" onclick="deleteStoreProduct(' + idx + ')">Delete</button>' +
+        '</td>' +
+      '</tr>';
+    }).join('') || '<tr><td colspan="5">No products yet.</td></tr>';
+  }
+
+  window.editStoreProduct = function (idx) {
+    const p = STORE_CATALOG.products[idx];
+    if (!p) return;
+    document.getElementById('p-edit-idx').value = String(idx);
+    document.getElementById('store-form-heading').textContent = 'Edit Store Product: ' + p.id;
+    document.getElementById('p-id').value = p.id || '';
+    document.getElementById('p-short').value = p.shortTitle || '';
+    document.getElementById('p-title').value = p.title || '';
+    document.getElementById('p-cat').value = p.category || 'soft-digital';
+    document.getElementById('p-price').value = p.priceInr || 0;
+    document.getElementById('p-mrp').value = p.mrpInr || 0;
+    document.getElementById('p-badge').value = p.badge || '';
+    document.getElementById('p-format').value = p.format || '';
+    document.getElementById('p-file').value = p.fileUrl || '';
+    document.getElementById('p-cover').value = p.cover || '/assets/icon-512.png';
+    document.getElementById('p-tier').value = p.includedInTier || '';
+    document.getElementById('p-ship').checked = Boolean(p.requiresShipping);
+    document.getElementById('p-brief').checked = Boolean(p.requiresBrief);
+    document.getElementById('p-summary').value = p.summary || '';
+    document.getElementById('p-highlights').value = (p.highlights || []).join('\n');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  window.clearStoreForm = function () {
+    document.getElementById('p-edit-idx').value = '-1';
+    document.getElementById('store-form-heading').textContent = 'Add / Edit Store Product';
+    ['p-id', 'p-short', 'p-title', 'p-badge', 'p-format', 'p-file', 'p-summary', 'p-highlights'].forEach(function (id) {
+      document.getElementById(id).value = '';
+    });
+    document.getElementById('p-price').value = '29';
+    document.getElementById('p-mrp').value = '79';
+    document.getElementById('p-cover').value = '/assets/icon-512.png';
+    document.getElementById('p-tier').value = '';
+    document.getElementById('p-ship').checked = false;
+    document.getElementById('p-brief').checked = false;
+  };
+
+  window.saveStoreProduct = function () {
+    const id = (document.getElementById('p-id').value || '').trim().toUpperCase();
+    const shortTitle = (document.getElementById('p-short').value || '').trim();
+    const title = (document.getElementById('p-title').value || '').trim() || shortTitle;
+    const cat = document.getElementById('p-cat').value;
+    const priceInr = Math.max(0, Number(document.getElementById('p-price').value) || 0);
+    const mrpInr = Math.max(0, Number(document.getElementById('p-mrp').value) || 0);
+
+    if (!id || !shortTitle) return window.showToast('Product ID and Short Title are required.', 'warning');
+
+    const obj = {
+      id: id,
+      title: title,
+      shortTitle: shortTitle,
+      category: cat,
+      categoryName: CAT_NAMES[cat] || cat,
+      priceInr: priceInr,
+      mrpInr: mrpInr,
+      discountPct: mrpInr > priceInr && priceInr > 0 ? Math.round(((mrpInr - priceInr) / mrpInr) * 100) : 0,
+      isFree: priceInr === 0,
+      badge: (document.getElementById('p-badge').value || '').trim(),
+      format: (document.getElementById('p-format').value || '').trim(),
+      fileUrl: (document.getElementById('p-file').value || '').trim() || null,
+      previewUrl: cat === 'soft-digital' ? '/notes/BLHQ-SAMPLE-PREVIEW.pdf' : null,
+      cover: (document.getElementById('p-cover').value || '/assets/icon-512.png').trim(),
+      includedInTier: document.getElementById('p-tier').value || null,
+      requiresShipping: document.getElementById('p-ship').checked || cat === 'hard-copy',
+      requiresBrief: document.getElementById('p-brief').checked || cat === 'misc-services',
+      summary: (document.getElementById('p-summary').value || '').trim(),
+      highlights: (document.getElementById('p-highlights').value || '').split('\n').map(function (l) { return l.trim(); }).filter(Boolean)
+    };
+
+    const editIdx = parseInt(document.getElementById('p-edit-idx').value, 10);
+    if (editIdx >= 0 && STORE_CATALOG.products[editIdx]) {
+      STORE_CATALOG.products[editIdx] = Object.assign({}, STORE_CATALOG.products[editIdx], obj);
+    } else {
+      STORE_CATALOG.products.unshift(obj);
+    }
+
+    localStorage.setItem(Sync.KEYS.CUSTOM_STORE, JSON.stringify(STORE_CATALOG));
+    renderStoreTable();
+    populateNoteSelector();
+    clearStoreForm();
+    window.showToast('Store product saved locally! Click "Export store_catalog.json" to publish.', 'success');
+  };
+
+  window.deleteStoreProduct = function (idx) {
+    if (!confirm('Remove this product from Store Catalog?')) return;
+    STORE_CATALOG.products.splice(idx, 1);
+    localStorage.setItem(Sync.KEYS.CUSTOM_STORE, JSON.stringify(STORE_CATALOG));
+    renderStoreTable();
+    populateNoteSelector();
+  };
+
+  window.resetStoreLocal = async function () {
+    localStorage.removeItem(Sync.KEYS.CUSTOM_STORE);
+    await loadStoreCatalog();
+    renderStoreTable();
+    populateNoteSelector();
+    window.showToast('Store catalog reset to live /data/store_catalog.json.', 'info');
+  };
+
+  window.exportStoreJson = function () {
+    STORE_CATALOG.store = Object.assign({}, STORE_CATALOG.store || {}, { lastUpdated: new Date().toISOString() });
+    downloadJson(STORE_CATALOG, 'store_catalog.json');
+  };
+
+  // -------------------------------------------------------------------------
+  // TAB 3: Razorpay Gateway Config (Public Key ID Only!)
+  // -------------------------------------------------------------------------
+  async function loadPaymentConfig() {
+    try {
+      const r = await fetch('/data/payment_config.json', { cache: 'no-cache' });
+      if (r.ok) PAYMENT_CONFIG = Object.assign({}, PAYMENT_CONFIG, await r.json());
+    } catch (e) {}
+  }
+
+  function renderRazorpayTab() {
+    const activeKey = Sync.getCustomRazorpayKey() || PAYMENT_CONFIG.razorpayKeyId || '';
+    document.getElementById('rzp-key-input').value = activeKey;
+    document.getElementById('rzp-merchant-input').value = PAYMENT_CONFIG.merchantName || 'BharatLens HQ Store';
+
+    const banner = document.getElementById('rzp-status-banner');
+    if (/^rzp_live_[A-Za-z0-9]{8,}$/.test(activeKey)) {
+      banner.className = 'bl-alert bl-alert--success';
+      banner.innerHTML = '<strong>✓ RAZORPAY LIVE MODE ACTIVE</strong> — Live public Key ID detected (<code>' + U.esc(activeKey.slice(0, 14)) + '...</code>). Checkout launches live Razorpay UPI & Card modal.';
+    } else if (/^rzp_test_[A-Za-z0-9]{8,}$/.test(activeKey)) {
+      banner.className = 'bl-alert bl-alert--warn';
+      banner.innerHTML = '<strong>🧪 RAZORPAY TEST MODE ACTIVE</strong> — Test public Key ID detected (<code>' + U.esc(activeKey.slice(0, 14)) + '...</code>). Safe for end-to-end test transactions.';
+    } else {
+      banner.className = 'bl-alert bl-alert--info';
+      banner.innerHTML = '<strong>⏳ KYC PENDING / SANDBOX MODE</strong> — No public Razorpay Key ID set yet. Store Checkout honestly shows "Razorpay KYC Activation In Progress" with Sandbox Preview & Direct Email Request.';
+    }
+  }
+
+  window.saveRazorpayConfig = function () {
+    const key = (document.getElementById('rzp-key-input').value || '').trim();
+    const merchant = (document.getElementById('rzp-merchant-input').value || 'BharatLens HQ Store').trim();
+
+    if (key && !/^rzp_(test|live)_[A-Za-z0-9]{8,}$/.test(key)) {
+      return window.showToast('Invalid Razorpay Public Key ID format. Must start with rzp_test_ or rzp_live_.', 'error');
+    }
+
+    Sync.setCustomRazorpayKey(key);
+    PAYMENT_CONFIG.razorpayKeyId = key;
+    PAYMENT_CONFIG.merchantName = merchant;
+    PAYMENT_CONFIG.mode = key ? (key.startsWith('rzp_live_') ? 'live' : 'test') : 'pending_setup';
+    renderRazorpayTab();
+    window.showToast('Razorpay public config saved locally!', 'success');
+  };
+
+  window.clearRazorpayKey = function () {
+    Sync.setCustomRazorpayKey('');
+    PAYMENT_CONFIG.razorpayKeyId = '';
+    PAYMENT_CONFIG.mode = 'pending_setup';
+    renderRazorpayTab();
+    window.showToast('Cleared Razorpay key — reverted to KYC Pending Sandbox Mode.', 'info');
+  };
+
+  window.exportPaymentConfigJson = function () {
+    const key = (document.getElementById('rzp-key-input').value || '').trim();
+    const out = Object.assign({}, PAYMENT_CONFIG, {
+      razorpayKeyId: key,
+      mode: key ? (key.startsWith('rzp_live_') ? 'live' : 'test') : 'pending_setup',
+      merchantName: (document.getElementById('rzp-merchant-input').value || 'BharatLens HQ Store').trim()
+    });
+    downloadJson(out, 'payment_config.json');
+  };
+
+  // -------------------------------------------------------------------------
+  // TAB 4: Orders & Funding Inquiries
+  // -------------------------------------------------------------------------
+  window.refreshOrdersTab = async function () {
+    const ordRes = await Sync.loadAllOrdersForAdmin();
+    const inqRes = await Sync.loadAllInquiriesForAdmin();
+    LAST_ORDERS = ordRes.orders || [];
+    LAST_INQUIRIES = inqRes.inquiries || [];
+
+    const totalRev = LAST_ORDERS.reduce(function (sum, o) {
+      return sum + (o.paymentStatus === 'paid' ? (Number(o.totalInr) || 0) : 0);
+    }, 0);
+    const hardCopies = LAST_ORDERS.filter(function (o) { return Boolean(o.shippingAddress); }).length;
+
+    document.getElementById('orders-kpi-row').innerHTML =
+      '<div class="kpi-tile"><div class="kpi-label">Total Orders Logged</div><div class="kpi-val">' + LAST_ORDERS.length + '</div></div>' +
+      '<div class="kpi-tile"><div class="kpi-label">Captured Revenue (INR)</div><div class="kpi-val">' + U.esc(U.formatINR(totalRev, '₹0')) + '</div></div>' +
+      '<div class="kpi-tile"><div class="kpi-label">Hard Copy Couriers</div><div class="kpi-val">' + hardCopies + '</div></div>' +
+      '<div class="kpi-tile"><div class="kpi-label">Funding / Support Inquiries</div><div class="kpi-val">' + LAST_INQUIRIES.length + '</div></div>';
+
+    document.getElementById('admin-orders-tbody').innerHTML = LAST_ORDERS.map(function (o) {
+      let extra = '<span style="color:#64748B;">Digital / Standard</span>';
+      if (o.shippingAddress && o.shippingAddress.line1) {
+        const s = o.shippingAddress;
+        extra = '<strong>Ship To:</strong> ' + U.esc(s.recipientName) + ' (+91' + U.esc(s.phone) + ')<br>' +
+          U.esc(s.line1 + ', ' + s.city + ', ' + s.state + ' – ' + s.pin) +
+          (s.landmark ? '<br>Near: ' + U.esc(s.landmark) : '');
+      } else if (o.serviceBrief && o.serviceBrief.brief) {
+        extra = '<strong>Brief:</strong> ' + U.esc(o.serviceBrief.brief) + (o.serviceBrief.url ? '<br>URL: ' + U.esc(o.serviceBrief.url) : '');
+      } else if (o.donorNote) {
+        extra = '<strong>Donor Note:</strong> ' + U.esc(o.donorNote);
+      }
+
+      return '<tr>' +
+        '<td><strong>' + U.esc(o.orderId) + '</strong><div style="font-size:11.5px;color:#64748B;">' + U.esc(U.formatDateTime(o.createdAt)) + '</div>' +
+          (o.paymentId ? '<div style="font-size:11px;font-family:monospace;">' + U.esc(o.paymentId) + '</div>' : '') + '</td>' +
+        '<td><strong>' + U.esc(o.customerName || 'Guest') + '</strong><div style="font-size:12px;color:#475569;">' + U.esc(o.customerEmail || '—') + '</div><div style="font-size:11.5px;color:#64748B;">' + U.esc(o.customerPhone || '') + '</div></td>' +
+        '<td><strong>' + U.esc(o.itemTitle) + '</strong><div><span class="bl-pill bl-pill--slate">' + U.esc(o.category || o.orderType) + '</span></div></td>' +
+        '<td style="font-weight:800;">' + U.esc(U.formatINR(o.totalInr, '₹0')) + '</td>' +
+        '<td><span class="bl-pill ' + (o.paymentStatus === 'paid' ? 'bl-pill--emerald' : 'bl-pill--gold') + '">' + U.esc(o.paymentStatus) + '</span></td>' +
+        '<td style="font-size:12px;">' + extra +
+          '<div style="margin-top:6px;"><select class="bl-select" style="padding:4px 8px;font-size:12px;" onchange="updateAdminOrderDelivery(\'' + U.esc(o.orderId) + '\', this.value)">' +
+            ['Instant Digital Delivery', 'Order Confirmed — Packaging for Courier Dispatch', 'Dispatched via India Post / Delhivery / DTDC', 'Delivered', 'Sandbox Preview — Sample Unlocked', 'Direct Email Request Submitted'].map(function (st) {
+              return '<option value="' + U.esc(st) + '"' + (o.deliveryStatus === st ? ' selected' : '') + '>' + U.esc(st) + '</option>';
+            }).join('') +
+          '</select></div>' +
+        '</td>' +
+      '</tr>';
+    }).join('') || '<tr><td colspan="6" style="color:#64748B;">No orders recorded yet.</td></tr>';
+
+    document.getElementById('admin-inquiries-tbody').innerHTML = LAST_INQUIRIES.map(function (q) {
+      const replyHref = 'mailto:' + encodeURIComponent(q.email || '') + '?subject=' + encodeURIComponent('Re: [' + q.id + '] ' + (q.partnershipType || 'BharatLens HQ Inquiry'));
+      return '<tr>' +
+        '<td><strong>' + U.esc(q.id) + '</strong><div style="font-size:11.5px;color:#64748B;">' + U.esc(U.formatDateTime(q.createdAt)) + '</div></td>' +
+        '<td><strong>' + U.esc(q.name) + '</strong><div style="font-size:12px;color:#0B5ED7;">' + U.esc(q.organization || 'Individual') + '</div><div style="font-size:12px;color:#475569;">' + U.esc(q.email) + (q.phone ? ' • ' + U.esc(q.phone) : '') + '</div></td>' +
+        '<td><span class="bl-pill bl-pill--navy">' + U.esc(q.partnershipType || 'Inquiry') + '</span><div style="font-size:12px;font-weight:700;margin-top:4px;">' + U.esc(q.budgetRange || '—') + '</div></td>' +
+        '<td style="font-size:12.5px;max-width:340px;">' + U.esc(q.proposalBrief || q.message || '') + '</td>' +
+        '<td><a class="bl-btn bl-btn--outline bl-btn--sm" href="' + replyHref + '">✉ Reply</a></td>' +
+      '</tr>';
+    }).join('') || '<tr><td colspan="5" style="color:#64748B;">No funding or support inquiries logged yet.</td></tr>';
+  };
+
+  window.updateAdminOrderDelivery = async function (orderId, status) {
+    await Sync.updateOrderStatus(orderId, { deliveryStatus: status });
+    window.showToast('Order ' + orderId + ' status updated to "' + status + '".', 'success');
+  };
+
+  window.exportOrdersJson = function () {
+    downloadJson({ exportedAt: new Date().toISOString(), orders: LAST_ORDERS, inquiries: LAST_INQUIRIES }, 'bharatlens-orders-inquiries.json');
+  };
+
+  // -------------------------------------------------------------------------
+  // TAB 5: Funnel Analytics & Email Leads (Upgrade 5)
+  // -------------------------------------------------------------------------
+  window.refreshAnalyticsTab = async function () {
+    if (!window.BLAnalytics) return;
+    const data = await window.BLAnalytics.loadAllAnalyticsForAdmin();
+    const s = data.summary;
+    const c = s.counts;
+    LAST_LEADS = data.leads || [];
+
+    document.getElementById('funnel-kpi-row').innerHTML =
+      '<div class="kpi-tile"><div class="kpi-label">Page Views</div><div class="kpi-val">' + c.page_view + '</div></div>' +
+      '<div class="kpi-tile"><div class="kpi-label">Previews / Demos</div><div class="kpi-val">' + c.preview_opened + '</div></div>' +
+      '<div class="kpi-tile"><div class="kpi-label">Checkout Started</div><div class="kpi-val">' + c.checkout_started + '</div></div>' +
+      '<div class="kpi-tile"><div class="kpi-label">Orders Completed</div><div class="kpi-val">' + c.order_completed + '</div></div>' +
+      '<div class="kpi-tile" style="border-top-color:#059669;"><div class="kpi-label">Checkout → Order %</div><div class="kpi-val" style="color:#059669;">' + U.esc(s.checkoutToOrderPct) + '%</div></div>' +
+      '<div class="kpi-tile" style="border-top-color:#D97706;"><div class="kpi-label">Email Leads</div><div class="kpi-val" style="color:#B45309;">' + LAST_LEADS.length + '</div></div>';
+
+    const funnelStages = [
+      { stage: '1. Page Views (SPA Navigation)', key: 'page_view', count: c.page_view, note: 'All portal views tracked' },
+      { stage: '2. Product Detail Views', key: 'product_view', count: c.product_view, note: c.page_view ? ((c.product_view / c.page_view) * 100).toFixed(1) + '% of page views' : '—' },
+      { stage: '3. Previews & Software Live Demos Opened', key: 'preview_opened', count: c.preview_opened, note: '2-page PDF previews + interactive demos' },
+      { stage: '4. Checkout Started', key: 'checkout_started', count: c.checkout_started, note: s.viewToCheckoutPct + '% of product views' },
+      { stage: '5. Completed Orders', key: 'order_completed', count: c.order_completed, note: s.checkoutToOrderPct + '% checkout conversion (' + s.overallConvPct + '% overall)' },
+      { stage: '6. Payment Drop-Offs / Gateway Issues', key: 'payment_issue', count: c.payment_issue, note: 'Gateway failures or dismissed checkouts' },
+      { stage: '7. Support Issue Reports Logged', key: 'support_issue', count: c.support_issue, note: 'Customer-submitted help tickets' },
+      { stage: '8. Email Leads Captured', key: 'lead_captured', count: c.lead_captured, note: 'Sample PDF subscribers' }
+    ];
+
+    document.getElementById('funnel-table-body').innerHTML = funnelStages.map(function (st) {
+      return '<tr>' +
+        '<td><strong>' + U.esc(st.stage) + '</strong></td>' +
+        '<td><code>' + U.esc(st.key) + '</code></td>' +
+        '<td style="font-weight:800;font-size:15px;">' + st.count + '</td>' +
+        '<td style="color:#475569;font-size:12.5px;">' + U.esc(st.note) + '</td>' +
+      '</tr>';
+    }).join('');
+
+    const issueEvents = (data.events || []).filter(function (ev) {
+      return ev.eventType === 'payment_issue' || ev.eventType === 'support_issue' || ev.eventType === 'checkout_started';
+    }).slice(0, 60);
+
+    document.getElementById('issues-table-body').innerHTML = issueEvents.map(function (ev) {
+      const badgeCls = ev.eventType === 'payment_issue' ? 'bl-pill--red' : (ev.eventType === 'support_issue' ? 'bl-pill--gold' : 'bl-pill--navy');
+      return '<tr>' +
+        '<td style="white-space:nowrap;font-size:12px;">' + U.esc(U.formatDateTime(ev.createdAt)) + '</td>' +
+        '<td><span class="bl-pill ' + badgeCls + '">' + U.esc(ev.eventType) + '</span></td>' +
+        '<td style="font-size:12.5px;">' + U.esc(ev.userEmail || ev.userName || 'Guest Visitor') + '</td>' +
+        '<td style="font-size:12.5px;">' + U.esc(ev.productTitle || ev.productId || ev.urlHash || '—') + (ev.amountInr !== null ? ' (' + U.esc(U.formatINR(ev.amountInr, '₹0')) + ')' : '') + '</td>' +
+        '<td style="font-size:12.5px;">' + (ev.errorCode ? '<code>' + U.esc(ev.errorCode) + '</code> ' : '') + U.esc(ev.message || 'Reached checkout modal') + '</td>' +
+      '</tr>';
+    }).join('') || '<tr><td colspan="5" style="color:#64748B;">No checkout drop-offs or customer issues logged yet.</td></tr>';
+
+    document.getElementById('leads-count').textContent = LAST_LEADS.length;
+    document.getElementById('leads-table-body').innerHTML = LAST_LEADS.map(function (l) {
+      return '<tr>' +
+        '<td><strong>' + U.esc(l.id) + '</strong><div style="font-size:11.5px;color:#64748B;">' + U.esc(U.formatDateTime(l.createdAt)) + '</div></td>' +
+        '<td><strong>' + U.esc(l.email) + '</strong></td>' +
+        '<td>' + U.esc(l.name || '—') + '</td>' +
+        '<td><span class="bl-pill bl-pill--navy">' + U.esc(l.topic || 'All Briefings') + '</span></td>' +
+        '<td style="font-size:12px;color:#475569;">' + U.esc(l.source || 'banner') + '</td>' +
+      '</tr>';
+    }).join('') || '<tr><td colspan="5" style="color:#64748B;">No email leads captured yet.</td></tr>';
+  };
+
+  window.exportAdminLeadsCSV = function () {
+    if (window.BLAnalytics) window.BLAnalytics.exportLeadsCSV(LAST_LEADS);
+  };
+
+  function downloadJson(obj, filename) {
+    const blob = new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    window.showToast('Exported ' + filename + '!', 'success');
   }
 })();
-
-async function sha256(str) {
-  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
-  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
-}
-
-async function unlock() {
-  const val = document.getElementById('pin-in').value;
-  if (!val || val.length < 6) return alert('Passcode must be at least 6 characters.');
-  const h = await sha256(val);
-  const saved = localStorage.getItem('bl_admin_pin_hash');
-  if (!saved) {
-    localStorage.setItem('bl_admin_pin_hash', h);
-    document.getElementById('gate').style.display = 'none';
-    document.getElementById('panel').style.display = 'block';
-    loadArticles();
-    return;
-  }
-  if (h === saved) {
-    document.getElementById('gate').style.display = 'none';
-    document.getElementById('panel').style.display = 'block';
-    loadArticles();
-  } else {
-    alert('Invalid passcode');
-  }
-}
-
-async function loadArticles() {
-  const ov = localStorage.getItem('bharatlens_custom_articles');
-  if (ov) { ARTICLES = JSON.parse(ov); }
-  else { const r = await fetch('/data/articles.json'); const d = await r.json(); ARTICLES = d.articles; }
-  renderList();
-}
-
-function renderList() {
-  document.getElementById('count').textContent = ARTICLES.length;
-  document.getElementById('list').innerHTML = ARTICLES.map((a, i) => `
-    <div class="item">
-      <div><strong>${a.title}</strong><div style="font-size:12px;color:#64748B;">${a.category} • ${a.date} ${a.featured ? '• ★ FEATURED HERO' : ''}</div></div>
-      <div style="display:flex;gap:8px;">
-        <button class="btn" style="padding:6px 10px;font-size:12px;" onclick="setHero(${i})">Set Hero</button>
-        <button class="btn btn-red" onclick="delArt(${i})">Delete</button>
-      </div>
-    </div>
-  `).join('');
-}
-
-function saveLocal() {
-  localStorage.setItem('bharatlens_custom_articles', JSON.stringify(ARTICLES));
-  renderList();
-}
-
-function addArticle() {
-  const title = document.getElementById('f-title').value.trim();
-  if (!title) return alert('Title required');
-  const id = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 48);
-  ARTICLES.unshift({
-    id, series: document.getElementById('f-series').value || 'Special Report', part: 'Analysis',
-    category: document.getElementById('f-cat').value, date: new Date().toISOString().slice(0,10),
-    readTime: '5 min read', featured: false, ytId: document.getElementById('f-yt').value.trim(),
-    title, titleHi: document.getElementById('f-title-hi').value.trim() || title,
-    summary: document.getElementById('f-sum').value.trim(),
-    keyStats: [{ label: 'Verified', value: 'Primary Data' }, { label: 'Platform', value: 'Bharat Lens' }],
-    sections: [{ heading: 'Deep-Dive Analysis', body: document.getElementById('f-body').value.trim() }],
-    sources: (document.getElementById('f-src').value || 'Bharat Lens Research').split(',').map(s => s.trim()),
-    poll: { question: 'इस विषय पर आपकी क्या राय है?', options: ['सहमत हूँ', 'असहमत हूँ'] }
-  });
-  saveLocal();
-  alert('Article published locally! Click "Export articles.json Backup" to sync to GitHub.');
-}
-
-function setHero(idx) {
-  ARTICLES.forEach((a, i) => a.featured = (i === idx));
-  saveLocal();
-}
-
-function delArt(idx) {
-  if (!confirm('Delete this article?')) return;
-  ARTICLES.splice(idx, 1);
-  saveLocal();
-}
-
-function exportJson() {
-  const blob = new Blob([JSON.stringify({ site: { brand: 'Bharat Lens', domain: 'https://bharatlenshq.com', lastUpdated: new Date().toISOString() }, articles: ARTICLES }, null, 2)], { type: 'application/json' });
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = 'articles.json';
-  a.click();
-}
 </script>
 </body>
 </html>

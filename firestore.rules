@@ -1,0 +1,486 @@
+rules_version = '2';
+
+// ===============================================================
+// BharatLens HQ (https://bharatlenshq.com)
+// Firebase Project: project-golden-star-2026
+// Cloud Firestore Security Rules
+// ===============================================================
+//
+// Assumed Data Model
+// ===============================================================
+//
+// Collection: users
+// Document ID: {userId} (must match Firebase Auth UID)
+// Access: Owner-only read/create/update; client delete denied.
+//         Server/Admin SDK manages privileged billing/role fields.
+// Fields:
+//   - uid: string (optional, must equal userId, immutable)
+//   - name: string (required, 1..120 chars) - display/profile name
+//   - email: string (required, valid email, 5..254 chars) - PII
+//   - phone: string | null (optional, empty or 7..25 phone chars) - PII
+//   - shippingAddress: map | string | null (optional, bounded map <= 12
+//       whitelisted keys or string <= 500 chars) - PII
+//   - tier: string (required, 1..40 chars; MUST be 'free' on client create;
+//       strictly immutable from client updates; Admin SDK upgrades paid tiers)
+//   - role: string (server-only, 1..40 chars; forbidden on client create;
+//       strictly immutable from client updates)
+//   - isAdmin: bool (server-only; forbidden on client create;
+//       strictly immutable from client updates)
+//   - unlockedProducts: list (server-managed, max 200 items; absent or
+//       empty [] on client create; strictly immutable from client updates)
+//   - createdAt: timestamp (required, recent on create, immutable on update)
+//   - updatedAt: timestamp (optional on create, recent when set/modified)
+//
+// Collection: orders
+// Document ID: {orderId} (auto-ID or custom order ID, 1..128 chars)
+// Access: Authenticated owner-only create & read (where uid == auth.uid);
+//         client update & delete strictly denied (tamper-proof ledger).
+// Note:   Client-created orders do NOT grant membership tiers or unlocked
+//         products. Server-side webhook/Admin SDK verification is required
+//         before mutating users/{uid}.tier or users/{uid}.unlockedProducts.
+// Fields:
+//   - uid: string (required, must equal request.auth.uid)
+//   - productId: string (required, 1..100 chars)
+//   - productTitle: string (required, 1..200 chars)
+//   - category: string (required, 1..60 chars)
+//   - amountInr: number (required, 0 <= amountInr <= 10000000;
+//       must be 0 when status == 'free_download')
+//   - currency: string (required, must equal 'INR')
+//   - status: string (required, enum: 'pending_payment',
+//       'razorpay_client_captured', 'sandbox_preview', 'free_download')
+//   - createdAt: timestamp (required, recent on create)
+//   - shippingAddress: map | null (optional, whitelisted keys <= 12,
+//       every field strictly string with length limits) - PII
+//   - quantity: int | null (optional, 1..100)
+//   - razorpayPaymentId: string | null (optional, 0..100 chars)
+//   - razorpayOrderId: string | null (optional, 0..100 chars)
+//   - paymentRef: string | null (optional, 0..100 chars)
+//   - buyerName: string | null (optional, 0..120 chars) - PII
+//   - buyerEmail: string | null (optional, valid email, 5..254 chars) - PII
+//
+// Collection: inquiries
+// Document ID: {inquiryId} (auto-ID or custom ID, 1..128 chars)
+// Access: Public or authenticated write-only create (contact/funding form);
+//         all client read, update, and delete strictly denied to protect
+//         investor, sponsor, and visitor privacy.
+// Fields:
+//   - name: string (required, 1..120 chars) - PII
+//   - email: string (required, valid email, 5..254 chars) - PII
+//   - type: string (required, 1..80 chars) - inquiry category/type
+//   - message: string (required, 1..3000 chars) - inquiry body
+//   - createdAt: timestamp (required, recent on create)
+//   - organization: string | null (optional, 0..150 chars)
+//   - phone: string | null (optional, empty or 7..25 phone chars) - PII
+//   - budget: string | null (optional, 0..80 chars)
+//   - uid: string | null (optional; if non-null, must match request.auth.uid)
+//
+// Collection: leads
+// Document ID: {leadId} (auto-ID or custom ID, 1..128 chars)
+// Access: Public or authenticated write-only create (free sample PDF &
+//         newsletter lead capture); all client read, update, and delete
+//         strictly denied to protect subscriber email privacy.
+// Fields:
+//   - email: string (required, valid email, 5..254 chars) - PII
+//   - source: string (required, 1..80 chars) - capture channel/origin
+//   - createdAt: timestamp (required, recent on create)
+//   - name: string | null (optional, 0..120 chars) - PII
+//   - interest: string | null (optional, 0..80 chars)
+//   - uid: string | null (optional; if non-null, must match request.auth.uid)
+//
+// Collection: funnel_events
+// Document ID: {eventId} (auto-ID or custom ID, 1..128 chars)
+// Access: Public or authenticated write-only create (conversion funnel &
+//         checkout issue analytics); all client read, update, and delete
+//         strictly denied.
+// Fields:
+//   - event: string (required, enum: 'page_view', 'product_view',
+//       'preview_opened', 'checkout_started', 'payment_issue',
+//       'order_completed', 'lead_captured', 'support_issue')
+//   - sessionId: string (required, 4..80 chars)
+//   - createdAt: timestamp (required, recent on create)
+//   - productId: string | null (optional, 0..100 chars)
+//   - category: string | null (optional, 0..60 chars)
+//   - amountInr: number | null (optional, 0 <= amountInr <= 10000000)
+//   - detail: string | null (optional, 0..500 chars)
+//   - email: string | null (optional, valid email, 5..254 chars) - PII
+//   - uid: string | null (optional; if non-null, must match request.auth.uid)
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the request is from an authenticated Firebase Auth user
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if the authenticated user owns the userId path parameter
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Check if the authenticated user owns an existing document via its uid field
+    function isDocOwner() {
+      return isAuthenticated() && request.auth.uid == resource.data.uid;
+    }
+
+    // Verify optional uid field matches the authenticated caller on create
+    function uidUnchanged() {
+      return !('uid' in request.resource.data) ||
+             request.resource.data.uid == request.auth.uid;
+    }
+
+    // Verify uid field is not modified on update
+    function uidNotModified() {
+      return !('uid' in request.resource.data) ||
+             ('uid' in resource.data && request.resource.data.uid == resource.data.uid);
+    }
+
+    // Validate that all required keys exist on the incoming document
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    // Validate that the incoming document contains ONLY whitelisted keys
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // Ensure none of the listed immutable fields were added, modified, or removed
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    // Validate non-null string length bounds
+    function isValidString(val, minLen, maxLen) {
+      return val is string &&
+             val.size() >= minLen &&
+             val.size() <= maxLen;
+    }
+
+    // Validate optional string field inside a map (absent, null, or bounded string)
+    function isValidOptionalString(data, field, minLen, maxLen) {
+      return !(field in data) ||
+             data[field] == null ||
+             isValidString(data[field], minLen, maxLen);
+    }
+
+    // Validate email format with RFC-aligned max length (prevents DoS)
+    function isValidEmail(email) {
+      return email is string &&
+             email.size() >= 5 &&
+             email.size() <= 254 &&
+             email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
+    }
+
+    // Validate optional phone field (absent, null, empty string, or 7..25 phone chars)
+    function isValidOptionalPhone(data, field) {
+      return !(field in data) ||
+             data[field] == null ||
+             (data[field] is string &&
+              (data[field].size() == 0 ||
+               (data[field].size() >= 7 &&
+                data[field].size() <= 25 &&
+                data[field].matches("^[+0-9\\s()-]+$"))));
+    }
+
+    // Validate timestamp recency (supports serverTimestamp() and minor client skew)
+    function isRecent(ts) {
+      return ts is timestamp &&
+             ts > request.time - duration.value(5, 'm') &&
+             ts <= request.time + duration.value(1, 'm');
+    }
+
+    // Validate structured shippingAddress map with strict key whitelist & size limits
+    function isValidShippingAddressMap(addr) {
+      let allowedAddressKeys = [
+        'fullName', 'name', 'phone',
+        'line1', 'line2', 'address', 'landmark',
+        'city', 'state', 'pincode', 'postalCode', 'country'
+      ];
+      return addr is map &&
+             addr.keys().size() <= 12 &&
+             addr.keys().hasOnly(allowedAddressKeys) &&
+             isValidOptionalString(addr, 'fullName', 0, 120) &&
+             isValidOptionalString(addr, 'name', 0, 120) &&
+             isValidOptionalPhone(addr, 'phone') &&
+             isValidOptionalString(addr, 'line1', 0, 250) &&
+             isValidOptionalString(addr, 'line2', 0, 200) &&
+             isValidOptionalString(addr, 'address', 0, 300) &&
+             isValidOptionalString(addr, 'landmark', 0, 150) &&
+             isValidOptionalString(addr, 'city', 0, 80) &&
+             isValidOptionalString(addr, 'state', 0, 80) &&
+             isValidOptionalString(addr, 'pincode', 0, 20) &&
+             isValidOptionalString(addr, 'postalCode', 0, 20) &&
+             isValidOptionalString(addr, 'country', 0, 80);
+    }
+
+    // ===============================================================
+    // Domain Validators (Invoked on BOTH create and update where applicable)
+    // ===============================================================
+
+    // Full schema & type validator for users/{userId}
+    function isValidUser(data, userId) {
+      let allowedKeys = [
+        'uid', 'name', 'email', 'phone', 'shippingAddress',
+        'tier', 'role', 'isAdmin', 'unlockedProducts',
+        'createdAt', 'updatedAt'
+      ];
+      return hasOnlyAllowedFields(allowedKeys) &&
+             hasRequiredFields(['name', 'email', 'tier', 'createdAt']) &&
+             (!('uid' in data) || (data.uid is string && data.uid == userId && data.uid.size() <= 128)) &&
+             isValidString(data.name, 1, 120) &&
+             isValidEmail(data.email) &&
+             isValidOptionalPhone(data, 'phone') &&
+             (!('shippingAddress' in data) ||
+              data.shippingAddress == null ||
+              isValidShippingAddressMap(data.shippingAddress) ||
+              isValidString(data.shippingAddress, 0, 500)) &&
+             isValidString(data.tier, 1, 40) &&
+             (!('role' in data) || isValidString(data.role, 1, 40)) &&
+             (!('isAdmin' in data) || data.isAdmin is bool) &&
+             (!('unlockedProducts' in data) ||
+              (data.unlockedProducts is list && data.unlockedProducts.size() <= 200)) &&
+             data.createdAt is timestamp &&
+             (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    // Full schema, business-logic & anti-DoS validator for orders/{orderId}
+    function isValidOrder(data) {
+      let allowedKeys = [
+        'uid', 'productId', 'productTitle', 'category',
+        'amountInr', 'currency', 'status', 'createdAt',
+        'shippingAddress', 'quantity',
+        'razorpayPaymentId', 'razorpayOrderId', 'paymentRef',
+        'buyerName', 'buyerEmail'
+      ];
+      let requiredKeys = [
+        'uid', 'productId', 'productTitle', 'category',
+        'amountInr', 'currency', 'status', 'createdAt'
+      ];
+      let allowedStatuses = [
+        'pending_payment',
+        'razorpay_client_captured',
+        'sandbox_preview',
+        'free_download'
+      ];
+      return hasOnlyAllowedFields(allowedKeys) &&
+             hasRequiredFields(requiredKeys) &&
+             data.uid is string &&
+             data.uid == request.auth.uid &&
+             data.uid.size() <= 128 &&
+             isValidString(data.productId, 1, 100) &&
+             isValidString(data.productTitle, 1, 200) &&
+             isValidString(data.category, 1, 60) &&
+             data.amountInr is number &&
+             data.amountInr >= 0 &&
+             data.amountInr <= 10000000 &&
+             data.currency is string &&
+             data.currency == 'INR' &&
+             data.status is string &&
+             data.status in allowedStatuses &&
+             (data.status != 'free_download' || data.amountInr == 0) &&
+             isRecent(data.createdAt) &&
+             (!('shippingAddress' in data) ||
+              data.shippingAddress == null ||
+              isValidShippingAddressMap(data.shippingAddress)) &&
+             (!('quantity' in data) ||
+              data.quantity == null ||
+              (data.quantity is int && data.quantity >= 1 && data.quantity <= 100)) &&
+             isValidOptionalString(data, 'razorpayPaymentId', 0, 100) &&
+             isValidOptionalString(data, 'razorpayOrderId', 0, 100) &&
+             isValidOptionalString(data, 'paymentRef', 0, 100) &&
+             isValidOptionalString(data, 'buyerName', 0, 120) &&
+             (!('buyerEmail' in data) ||
+              data.buyerEmail == null ||
+              isValidEmail(data.buyerEmail));
+    }
+
+    // Full schema & anti-DoS validator for inquiries/{inquiryId}
+    function isValidInquiry(data) {
+      let allowedKeys = [
+        'name', 'email', 'type', 'message', 'createdAt',
+        'organization', 'phone', 'budget', 'uid'
+      ];
+      let requiredKeys = [
+        'name', 'email', 'type', 'message', 'createdAt'
+      ];
+      return hasOnlyAllowedFields(allowedKeys) &&
+             hasRequiredFields(requiredKeys) &&
+             isValidString(data.name, 1, 120) &&
+             isValidEmail(data.email) &&
+             isValidString(data.type, 1, 80) &&
+             isValidString(data.message, 1, 3000) &&
+             isRecent(data.createdAt) &&
+             isValidOptionalString(data, 'organization', 0, 150) &&
+             isValidOptionalPhone(data, 'phone') &&
+             isValidOptionalString(data, 'budget', 0, 80) &&
+             (!('uid' in data) ||
+              data.uid == null ||
+              (isAuthenticated() && data.uid is string && data.uid == request.auth.uid));
+    }
+
+    // Full schema & anti-DoS validator for leads/{leadId}
+    function isValidLead(data) {
+      let allowedKeys = [
+        'email', 'source', 'createdAt',
+        'name', 'interest', 'uid'
+      ];
+      let requiredKeys = [
+        'email', 'source', 'createdAt'
+      ];
+      return hasOnlyAllowedFields(allowedKeys) &&
+             hasRequiredFields(requiredKeys) &&
+             isValidEmail(data.email) &&
+             isValidString(data.source, 1, 80) &&
+             isRecent(data.createdAt) &&
+             isValidOptionalString(data, 'name', 0, 120) &&
+             isValidOptionalString(data, 'interest', 0, 80) &&
+             (!('uid' in data) ||
+              data.uid == null ||
+              (isAuthenticated() && data.uid is string && data.uid == request.auth.uid));
+    }
+
+    // Full schema, enum & anti-DoS validator for funnel_events/{eventId}
+    function isValidFunnelEvent(data) {
+      let allowedKeys = [
+        'event', 'sessionId', 'createdAt',
+        'productId', 'category', 'amountInr',
+        'detail', 'email', 'uid'
+      ];
+      let requiredKeys = [
+        'event', 'sessionId', 'createdAt'
+      ];
+      let allowedEvents = [
+        'page_view',
+        'product_view',
+        'preview_opened',
+        'checkout_started',
+        'payment_issue',
+        'order_completed',
+        'lead_captured',
+        'support_issue'
+      ];
+      return hasOnlyAllowedFields(allowedKeys) &&
+             hasRequiredFields(requiredKeys) &&
+             data.event is string &&
+             data.event in allowedEvents &&
+             isValidString(data.sessionId, 4, 80) &&
+             isRecent(data.createdAt) &&
+             isValidOptionalString(data, 'productId', 0, 100) &&
+             isValidOptionalString(data, 'category', 0, 60) &&
+             (!('amountInr' in data) ||
+              data.amountInr == null ||
+              (data.amountInr is number &&
+               data.amountInr >= 0 &&
+               data.amountInr <= 10000000)) &&
+             isValidOptionalString(data, 'detail', 0, 500) &&
+             (!('email' in data) ||
+              data.email == null ||
+              isValidEmail(data.email)) &&
+             (!('uid' in data) ||
+              data.uid == null ||
+              (isAuthenticated() && data.uid is string && data.uid == request.auth.uid));
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // 1. User Profiles (PII-protected, owner-only, anti-privilege-escalation)
+    match /users/{userId} {
+      // Strictly owner-only read to prevent PII exposure (email, phone, shippingAddress)
+      allow read: if isOwner(userId);
+
+      // Owner can create their initial free-tier profile only; cannot self-grant
+      // paid tiers, admin flags, or unlocked products
+      allow create: if isOwner(userId) &&
+                       uidUnchanged() &&
+                       isValidUser(request.resource.data, userId) &&
+                       request.resource.data.tier == 'free' &&
+                       !('role' in request.resource.data) &&
+                       !('isAdmin' in request.resource.data) &&
+                       (!('unlockedProducts' in request.resource.data) ||
+                        request.resource.data.unlockedProducts.size() == 0) &&
+                       isRecent(request.resource.data.createdAt) &&
+                       (!('updatedAt' in request.resource.data) ||
+                        isRecent(request.resource.data.updatedAt));
+
+      // Owner can update safe profile fields only; privileged & immutable fields
+      // are strictly locked against client mutation (Admin SDK only)
+      allow update: if isOwner(userId) &&
+                       uidNotModified() &&
+                       isValidUser(request.resource.data, userId) &&
+                       request.resource.data.diff(resource.data).affectedKeys()
+                         .hasOnly(['name', 'email', 'phone', 'shippingAddress', 'updatedAt']) &&
+                       areImmutableFieldsUnchanged([
+                         'uid', 'tier', 'role', 'isAdmin', 'unlockedProducts', 'createdAt'
+                       ]) &&
+                       request.resource.data.createdAt == resource.data.createdAt &&
+                       request.resource.data.tier == resource.data.tier &&
+                       (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['updatedAt']) ||
+                        isRecent(request.resource.data.updatedAt));
+
+      // Deny client-side profile deletion
+      allow delete: if false;
+    }
+
+    // 2. Store Orders (Owner-scoped create & read; immutable from client)
+    match /orders/{orderId} {
+      // Users can read only their own orders (aligns with where('uid', '==', auth.uid))
+      allow read: if isDocOwner();
+
+      // Authenticated users can create validated orders strictly for themselves
+      allow create: if isAuthenticated() &&
+                       orderId.size() >= 1 &&
+                       orderId.size() <= 128 &&
+                       isValidOrder(request.resource.data);
+
+      // Orders are tamper-proof from client (prevents amount/status manipulation)
+      allow update, delete: if false;
+    }
+
+    // 3. Strategic Funding & Service Inquiries (Write-only from clients; PII hidden)
+    match /inquiries/{inquiryId} {
+      // Public or authenticated visitors can submit strictly validated inquiries
+      allow create: if inquiryId.size() >= 1 &&
+                       inquiryId.size() <= 128 &&
+                       isValidInquiry(request.resource.data);
+
+      // Deny all client reads, updates, and deletes to protect investor/sponsor privacy
+      allow read, update, delete: if false;
+    }
+
+    // 4. Email Lead Capture (Write-only for Free Sample PDF & Newsletter; PII hidden)
+    match /leads/{leadId} {
+      // Public or authenticated visitors can submit strictly validated lead entries
+      allow create: if leadId.size() >= 1 &&
+                       leadId.size() <= 128 &&
+                       isValidLead(request.resource.data);
+
+      // Deny all client reads, updates, and deletes to protect subscriber emails
+      allow read, update, delete: if false;
+    }
+
+    // 5. Conversion Funnel & Checkout Issue Analytics (Write-only telemetry)
+    match /funnel_events/{eventId} {
+      // Public or authenticated visitors can emit strictly validated funnel events
+      allow create: if eventId.size() >= 1 &&
+                       eventId.size() <= 128 &&
+                       isValidFunnelEvent(request.resource.data);
+
+      // Deny all client reads, updates, and deletes to protect analytics & PII
+      allow read, update, delete: if false;
+    }
+
+    // 6. Default Catch-All: Deny all access to any unspecified collections/subcollections
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

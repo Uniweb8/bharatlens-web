@@ -1,0 +1,14 @@
+{
+  "gateway": "razorpay",
+  "mode": "pending_setup",
+  "razorpayKeyId": "",
+  "merchantName": "BharatLens HQ Store",
+  "merchantDescription": "Official Digital Notes, Software, Hard Copy Prints & Memberships",
+  "currency": "INR",
+  "supportEmail": "contact@bharatlenshq.com",
+  "themeColor": "#0B2545",
+  "upiEnabled": true,
+  "cardsEnabled": true,
+  "netbankingEnabled": true,
+  "allowDemoCheckoutUntilLiveKey": true
+}

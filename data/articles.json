@@ -9,6 +9,7 @@
   "articles": [
     {
       "id": "brahmos-2-mach-8-hypersonic-missile",
+      "noteProductId": "BLHQ-NOTE-BRAHMOS2",
       "cover": "/assets/brahmos2.jpg",
       "series": "India Power",
       "part": "Part 2",
@@ -48,6 +49,7 @@
     },
     {
       "id": "india-amca-5th-gen-stealth-fighter",
+      "noteProductId": "BLHQ-NOTE-AMCA",
       "cover": "/assets/amca.jpg",
       "series": "India Power",
       "part": "Part 1",
@@ -87,6 +89,7 @@
     },
     {
       "id": "gaganyaan-4-indian-astronauts-8g-training",
+      "noteProductId": "BLHQ-NOTE-GAGANYAAN",
       "cover": "/assets/astronauts.jpg",
       "series": "Gaganyaan",
       "part": "Part 4",
@@ -126,6 +129,7 @@
     },
     {
       "id": "gaganyaan-1600c-reentry-heat-shield-parachutes",
+      "noteProductId": "BLHQ-NOTE-GAGANYAAN",
       "cover": "/assets/reentry.jpg",
       "series": "Gaganyaan",
       "part": "Part 3",
@@ -165,6 +169,7 @@
     },
     {
       "id": "isro-vyommitra-half-humanoid-robot-g1",
+      "noteProductId": "BLHQ-NOTE-GAGANYAAN",
       "cover": "/assets/vyommitra.jpg",
       "series": "Gaganyaan",
       "part": "Part 2",
@@ -200,6 +205,7 @@
     },
     {
       "id": "isro-gaganyaan-8000-tests-roadmap",
+      "noteProductId": "BLHQ-NOTE-GAGANYAAN",
       "cover": "/assets/gaganyaan.jpg",
       "series": "Gaganyaan",
       "part": "Part 1",
@@ -235,6 +241,7 @@
     },
     {
       "id": "india-mega-trade-deals-hat-trick-eu-uk-efta",
+      "noteProductId": "BLHQ-NOTE-TRADE",
       "cover": "/assets/trade.jpg",
       "series": "Economy & Trade",
       "part": "Special Report",
@@ -270,6 +277,7 @@
     },
     {
       "id": "india-9th-unsc-non-permanent-bid-reforms",
+      "noteProductId": "BLHQ-NOTE-UNSC",
       "cover": "/assets/unsc.jpg",
       "series": "Geopolitics",
       "part": "Special Report",

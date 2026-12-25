@@ -1,9 +1,17 @@
-const CACHE_NAME = 'bharat-lens-pwa-v1';
+const CACHE_NAME = 'bharat-lens-hq-pwa-v2';
 const CORE_ASSETS = [
   '/',
   '/index.html',
   '/manifest.json',
+  '/css/01-tokens.css?v=2.0',
+  '/css/02-layout-nav.css?v=2.0',
+  '/css/03-editorial.css?v=2.0',
+  '/css/04-store-commerce.css?v=2.0',
+  '/css/05-auth-membership.css?v=2.0',
+  '/css/06-policies-modals.css?v=2.0',
   '/data/articles.json',
+  '/data/store_catalog.json',
+  '/data/payment_config.json',
   '/assets/icon-192.png',
   '/assets/icon-512.png'
 ];
@@ -27,7 +35,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for HTML & articles JSON so readers always see latest reports immediately
+  // Network-first so latest reports, store products & payment configs always load fresh
   event.respondWith(
     fetch(event.request)
       .then((res) => {
