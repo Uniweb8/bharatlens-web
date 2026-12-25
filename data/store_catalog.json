@@ -60,6 +60,53 @@
   ],
   "products": [
     {
+      "id": "BLHQ-NOTE-BAS-SPACE",
+      "title": "Bharatiya Antariksh Station (BAS-2035) & NGLV 'Soorya' — Complete ISRO Analysis Report PDF",
+      "shortTitle": "BAS-2035 & NGLV Soorya Analysis Report PDF",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "study-note",
+      "priceInr": 29,
+      "mrpInr": 79,
+      "discountPct": 63,
+      "isFree": false,
+      "articleId": "bharatiya-antariksh-station-bas-2035-india-space-station",
+      "articleIds": [
+        "bharatiya-antariksh-station-bas-2035-india-space-station",
+        "isro-nglv-soorya-reusable-rocket-vs-spacex-falcon9"
+      ],
+      "fileUrl": "/notes/BLHQ-NOTE-BAS-SPACE.pdf",
+      "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
+      "cover": "/assets/bas2035.jpg",
+      "includedInTier": "insider",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "deliveryMode": "instant-download",
+      "deliveryLabel": "Instant PDF Download",
+      "format": "A4 Print-Ready PDF (Pure Light Editorial Table-Box)",
+      "pages": 3,
+      "fileSizeKb": 149,
+      "badge": "New ISRO Report",
+      "featured": true,
+      "rating": 4.9,
+      "reviewsCount": 19,
+      "summary": "Complete 3-page A4 UPSC GS-III Space dossier covering BAS-2035 vs. Tiangong vs. ISS comparison table, NGLV 'Soorya' 30T reusable LOX-Methane architecture, 2025–2040 ISRO timeline, Prelims MCQs & Mains prompts.",
+      "highlights": [
+        "BAS-2035 vs. China Tiangong vs. ISS full orbital comparison table",
+        "NGLV 'Soorya' ₹8,239.8 Cr reusable LOX-Methane rocket specs",
+        "Complete 2025–2040 ISRO human spaceflight & lunar timeline",
+        "3 UPSC Prelims MCQs with Answer Key + 2 GS-III Mains prompts"
+      ],
+      "tags": [
+        "ISRO",
+        "BAS-2035",
+        "Space Station",
+        "NGLV Soorya",
+        "UPSC GS-III",
+        "PDF Notes"
+      ]
+    },
+    {
       "id": "BLHQ-NOTE-UPI-DPI",
       "title": "India's UPI vs. Visa/Mastercard & DPI Revolution — Complete Economy & UPSC GS-III Study Notes PDF",
       "shortTitle": "UPI & India Stack DPI Study Notes PDF",
@@ -957,5 +1004,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-25T17:20:05+05:30"
+  "lastUpdated": "2026-12-25T17:45:48+05:30"
 }

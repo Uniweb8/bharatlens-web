@@ -4,9 +4,118 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-25T17:20:05+05:30"
+    "lastUpdated": "2026-12-25T17:45:48+05:30"
   },
   "articles": [
+    {
+      "id": "bharatiya-antariksh-station-bas-2035-india-space-station",
+      "cover": "/assets/bas2035.jpg",
+      "series": "Gaganyaan",
+      "part": "Next Era",
+      "category": "Space & ISRO",
+      "date": "2026-12-25",
+      "readTime": "6 min read",
+      "featured": true,
+      "ytId": "11uC84L9Zco",
+      "noteProductId": "BLHQ-NOTE-BAS-SPACE",
+      "title": "Bharatiya Antariksh Station (BAS-2035): Inside India's Cabinet-Approved 5-Module Orbital Space Station",
+      "titleHi": "400 km ऊपर भारत का अपना घर! भारतीय अंतरिक्ष स्टेशन (BAS-2035) से कैसे बदलेगा स्पेस का इतिहास?",
+      "summary": "Complete technical and geopolitical breakdown of ISRO's Cabinet-approved Bharatiya Antariksh Station: BAS-1 launch in 2028, 52-tonne 5-module complex by 2035, SpaDeX docking heritage, and post-ISS orbital diplomacy.",
+      "keyStats": [
+        {
+          "label": "BAS-1 Launch",
+          "value": "2028 (Approved)"
+        },
+        {
+          "label": "Full Station",
+          "value": "2035 • 5 Modules"
+        },
+        {
+          "label": "Total Mass",
+          "value": "~52 Tonnes LEO"
+        },
+        {
+          "label": "Orbit",
+          "value": "400–450 km (51.6°)"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. From Gaganyaan to Permanent Orbital Sovereignty",
+          "body": "With Union Cabinet approval for the first base module (BAS-1) targeted for 2028, India is building its own 5-module, ~52-tonne orbital space station at 400–450 km Low Earth Orbit by 2035. Operating at a 51.6° inclination, BAS will house 3–4 Indian astronauts continuously for microgravity life sciences, semiconductor crystal growth, and deep-space technology trials."
+        },
+        {
+          "heading": "2. Why BAS Matters After ISS De-Orbit (~2030)",
+          "body": "As the International Space Station approaches retirement around 2030, owning an operational space station places India inside an ultra-exclusive global league alongside China's Tiangong and future commercial stations—unlocking international research hosting and cementing India's 2040 human lunar landing roadmap."
+        }
+      ],
+      "sources": [
+        "Union Cabinet PIB Release (Dept. of Space)",
+        "ISRO Official BAS Roadmap",
+        "SpaDeX Mission Technical Brief"
+      ],
+      "poll": {
+        "question": "2035 के बाद भारत को स्पेस में अगला सबसे बड़ा लक्ष्य क्या रखना चाहिए?",
+        "options": [
+          "चाँद पर स्थायी भारतीय बेस (2040 लूनर मिशन)",
+          "मंगल ग्रह पर पहला भारतीय मानव मिशन"
+        ]
+      }
+    },
+    {
+      "id": "isro-nglv-soorya-reusable-rocket-vs-spacex-falcon9",
+      "cover": "/assets/soorya.jpg",
+      "series": "Gaganyaan",
+      "part": "Next Era",
+      "category": "Space & ISRO",
+      "date": "2026-12-25",
+      "readTime": "5 min read",
+      "featured": false,
+      "ytId": "11uC84L9Zco",
+      "noteProductId": "BLHQ-NOTE-BAS-SPACE",
+      "title": "ISRO's NGLV 'Soorya' Reusable Rocket: How India's 30-Tonne LOX-Methane Booster Challenges SpaceX Falcon 9",
+      "titleHi": "ISRO का नया 'सूर्या' रियूज़ेबल रॉकेट: 30 टन पेलोड के साथ क्या SpaceX Falcon 9 को मिलेगी सीधी टक्कर?",
+      "summary": "Inside the ₹8,239.8 Crore Union Cabinet-approved Next Generation Launch Vehicle (NGLV Soorya): green LOX-Methane propulsion, vertical booster recovery, and 3× the lift power of LVM3.",
+      "keyStats": [
+        {
+          "label": "LEO Payload",
+          "value": "30 Tonnes (3× LVM3)"
+        },
+        {
+          "label": "Propulsion",
+          "value": "Green LOX-Methane"
+        },
+        {
+          "label": "Budget",
+          "value": "₹8,239.8 Crore"
+        },
+        {
+          "label": "Architecture",
+          "value": "Reusable 1st Stage"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Three Times Stronger Than LVM3 — Built to Land Back",
+          "body": "Standing over 90 meters tall, NGLV 'Soorya' is engineered to loft up to 30 tonnes to Low Earth Orbit—three times the payload of India's current LVM3 rocket. Crucially, its first stage uses clean-burning Liquid Oxygen and Methane (LOX-Methane) engines capable of deep throttling and vertical landing recovery for rapid reuse."
+        },
+        {
+          "heading": "2. Capturing the Global Commercial Launch Economy",
+          "body": "With reusable first-stage recovery drastically lowering per-kilogram orbital launch costs, Soorya will not only assemble India's Bharatiya Antariksh Station and launch 2040 lunar missions, but also position NewSpace India Limited (NSIL) to compete head-to-head in the global mega-constellation launch market."
+        }
+      ],
+      "sources": [
+        "PIB Union Cabinet NGLV Approval",
+        "ISRO VSSC Propulsion Briefs"
+      ],
+      "poll": {
+        "question": "ISRO के NGLV 'सूर्या' रॉकेट की सबसे बड़ी ताक़त क्या है?",
+        "options": [
+          "रियूज़ेबल वर्टिकल लैंडिंग (सस्ता लॉन्च)",
+          "30 टन हेवी पेलोड (BAS और मून मिशन के लिए)"
+        ]
+      }
+    },
     {
       "id": "india-upi-vs-visa-mastercard-global-dominance",
       "cover": "/assets/upi.jpg",
@@ -15,7 +124,7 @@
       "category": "Economy",
       "date": "2026-12-25",
       "readTime": "6 min read",
-      "featured": true,
+      "featured": false,
       "ytId": "m-0UbW1s1Ro",
       "noteProductId": "BLHQ-NOTE-UPI-DPI",
       "title": "UPI vs. Visa & Mastercard: How India's Zero-Fee Payment Rail Captured 49% of Global Real-Time Transactions",
