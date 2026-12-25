@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bharat-lens-hq-pwa-v2.2';
+const CACHE_NAME = 'bharat-lens-hq-pwa-v2.3';
 const CORE_ASSETS = [
   '/',
   '/index.html',
