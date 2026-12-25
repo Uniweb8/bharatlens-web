@@ -4,9 +4,119 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-25T18:22:50+05:30"
+    "lastUpdated": "2026-12-25T18:47:47+05:30"
   },
   "articles": [
+    {
+      "id": "india-navy-ins-vikrant-ins-arighaat-indian-ocean-dominance",
+      "cover": "/assets/ins_vikrant.jpg",
+      "series": "India Navy",
+      "part": "Part 1",
+      "category": "Defense",
+      "date": "2026-12-25",
+      "readTime": "6 min read",
+      "featured": true,
+      "ytId": "NBwpEId0F1s",
+      "noteProductId": "BLHQ-NOTE-INDIAN-NAVY",
+      "title": "INS Vikrant, INS Arighaat & Dual Carrier Power: How the Indian Navy Controls the Indian Ocean Chokepoints",
+      "titleHi": "INS विक्रांत और परमाणु पनडुब्बी INS अरिघात: हिंद महासागर में भारत कैसे बना अजेय समुद्री महाशक्ति?",
+      "summary": "Strategic and technical breakdown of India's 45,000-tonne indigenous carrier INS Vikrant, nuclear SSBN INS Arighaat with 3,500 km K-4 missiles, 26 Rafale-M naval jets, and Malacca-to-Hormuz maritime supremacy.",
+      "keyStats": [
+        {
+          "label": "INS Vikrant Mass",
+          "value": "45,000 T (76% Indian)"
+        },
+        {
+          "label": "Carrier Fleet",
+          "value": "2 Strike Groups"
+        },
+        {
+          "label": "SSBN Missile",
+          "value": "K-4 (3,500 km)"
+        },
+        {
+          "label": "IOR Trade Share",
+          "value": "75% Global Maritime"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Dual Carrier Battle Groups Overlooking 75% of World Trade",
+          "body": "Built at Cochin Shipyard with 76% indigenous steel, propulsion integration, and combat systems, the 45,000-tonne INS Vikrant operates alongside INS Vikramaditya to project sustained blue-water air power across the Arabian Sea and Bay of Bengal—backed by India's acquisition of 26 carrier-capable Rafale-M fighters."
+        },
+        {
+          "heading": "2. INS Arighaat & Underwater Nuclear Deterrence",
+          "body": "The commissioning of INS Arighaat alongside INS Arihant solidifies India's continuous sea-based nuclear deterrent (SSBN), armed with K-15 Sagarika and 3,500 km K-4 submarine-launched ballistic missiles—ensuring an unbreakable second-strike umbrella across the Indo-Pacific."
+        }
+      ],
+      "sources": [
+        "Indian Navy Official Briefs",
+        "Ministry of Defence PIB",
+        "Cochin Shipyard Technical Data"
+      ],
+      "poll": {
+        "question": "भारतीय नौसेना को सबसे पहले किस क्षमता में सबसे बड़ा निवेश करना चाहिए?",
+        "options": [
+          "तीसरा एयरक्राफ़्ट कैरियर (IAC-2 • ब्लू-वॉटर पावर)",
+          "ज़्यादा परमाणु और AIP पनडुब्बियाँ (सी-डिनायल स्टेल्थ)"
+        ]
+      }
+    },
+    {
+      "id": "india-indigenous-warship-building-project-17a-kalvari-submarines",
+      "cover": "/assets/indian_warships.jpg",
+      "series": "India Navy",
+      "part": "Part 2",
+      "category": "Defense",
+      "date": "2026-12-25",
+      "readTime": "5 min read",
+      "featured": false,
+      "ytId": "NBwpEId0F1s",
+      "noteProductId": "BLHQ-NOTE-INDIAN-NAVY",
+      "title": "From Buyer's Navy to Builder's Navy: Inside India's 60+ Indigenous Warships, Nilgiri Stealth Frigates & Kalvari Fleet",
+      "titleHi": "60+ स्वदेशी जंगी जहाज़: नीलगिरि स्टेल्थ फ्रिगेट और कलवरी पनडुब्बियों से कैसे बदल रहा है भारतीय डिफ़ेंस?",
+      "summary": "How Mazagon Dock, GRSE, and Cochin Shipyard are constructing over 60 frontline destroyers, Project-17A stealth frigates, and submarines domestically to build a 175+ ship Blue-Water Indian Navy by 2035.",
+      "keyStats": [
+        {
+          "label": "Ships On Order",
+          "value": "60+ In Indian Yards"
+        },
+        {
+          "label": "2035 Fleet Target",
+          "value": "175+ Warships"
+        },
+        {
+          "label": "Stealth Destroyers",
+          "value": "P-15B Visakhapatnam"
+        },
+        {
+          "label": "Stealth Frigates",
+          "value": "P-17A Nilgiri Class"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Visakhapatnam Destroyers & Nilgiri-Class Stealth Frigates",
+          "body": "India's frontline surface combatants—the 7,400-tonne Visakhapatnam-class (Project 15B) destroyers and 6,670-tonne Nilgiri-class (Project 17A) stealth frigates—combine low radar-cross-section hulls with 16 supersonic BrahMos cruise missiles and long-range Barak-8 surface-to-air defense systems, already battle-tested during Red Sea anti-drone and anti-piracy operations."
+        },
+        {
+          "heading": "2. Subsurface Modernization & Defense Export Potential",
+          "body": "With all six Kalvari-class Scorpène submarines built at Mazagon Dock and Project-75I Air Independent Propulsion (AIP) boats advancing alongside indigenous nuclear attack submarines (SSNs), Indian shipyards are positioning themselves as a major Indo-Pacific naval export hub."
+        }
+      ],
+      "sources": [
+        "Ministry of Defence Atmanirbhar Report",
+        "Mazagon Dock & GRSE Briefs",
+        "PIB India"
+      ],
+      "poll": {
+        "question": "भारत की स्वदेशी वॉरशिप बिल्डिंग (60+ जहाज़) की सबसे बड़ी ताक़त क्या है?",
+        "options": [
+          "ब्रह्मोस और बराक-8 से लैस स्टेल्थ डिस्ट्रॉयर/फ्रिगेट",
+          "100% घरेलू शिपयार्ड से डिफ़ेंस एक्सपोर्ट और रोज़गार"
+        ]
+      }
+    },
     {
       "id": "india-mumbai-ahmedabad-bullet-train-undersea-tunnel-320kmh",
       "cover": "/assets/bullet_train.jpg",
@@ -15,7 +125,7 @@
       "category": "Economy",
       "date": "2026-12-25",
       "readTime": "6 min read",
-      "featured": true,
+      "featured": false,
       "ytId": "-v19mI3kPFY",
       "noteProductId": "BLHQ-NOTE-BULLET-RAIL",
       "title": "India's 320 km/h Bullet Train & 7 km Thane Creek Undersea Tunnel: Inside the 508 km Mumbai–Ahmedabad Corridor",

@@ -60,6 +60,53 @@
   ],
   "products": [
     {
+      "id": "BLHQ-NOTE-INDIAN-NAVY",
+      "title": "Indian Navy Blue-Water Power: INS Vikrant, INS Arighaat SSBN & 60+ Warships — Complete Analysis Report PDF",
+      "shortTitle": "Indian Navy & Indian Ocean Analysis Report PDF",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "study-note",
+      "priceInr": 29,
+      "mrpInr": 79,
+      "discountPct": 63,
+      "isFree": false,
+      "articleId": "india-navy-ins-vikrant-ins-arighaat-indian-ocean-dominance",
+      "articleIds": [
+        "india-navy-ins-vikrant-ins-arighaat-indian-ocean-dominance",
+        "india-indigenous-warship-building-project-17a-kalvari-submarines"
+      ],
+      "fileUrl": "/notes/BLHQ-NOTE-INDIAN-NAVY.pdf",
+      "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
+      "cover": "/assets/ins_vikrant.jpg",
+      "includedInTier": "insider",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "deliveryMode": "instant-download",
+      "deliveryLabel": "Instant PDF Download",
+      "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
+      "pages": 3,
+      "fileSizeKb": 148,
+      "badge": "New Defense Report",
+      "featured": true,
+      "rating": 4.9,
+      "reviewsCount": 27,
+      "summary": "Complete 3-page A4 UPSC GS-II/III Defense & IR Analysis Report covering INS Vikrant, INS Arighaat SSBN, Malacca-to-Hormuz chokepoints, 60+ indigenous warships (P-15B & P-17A), Prelims MCQs & Mains prompts.",
+      "highlights": [
+        "INS Vikrant, INS Arighaat, P-15B & P-17A full naval specs table",
+        "Malacca, Hormuz & Bab el-Mandeb chokepoint strategic map breakdown",
+        "3rd Aircraft Carrier vs. SSN Submarines balanced strategic debate",
+        "3 UPSC Prelims MCQs with Answer Key + 2 GS-II/III Mains prompts"
+      ],
+      "tags": [
+        "Indian Navy",
+        "INS Vikrant",
+        "INS Arighaat",
+        "Defense",
+        "UPSC GS-III",
+        "Analysis Report"
+      ]
+    },
+    {
       "id": "BLHQ-NOTE-BULLET-RAIL",
       "title": "India's 320 km/h Bullet Train (MAHSR), Undersea Tunnel & Kavach 4.0 — Complete Analysis Report PDF",
       "shortTitle": "Bullet Train & Rail Modernization Analysis Report PDF",
@@ -1098,5 +1145,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-25T18:22:50+05:30"
+  "lastUpdated": "2026-12-25T18:47:47+05:30"
 }
