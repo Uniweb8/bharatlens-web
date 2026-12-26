@@ -60,6 +60,37 @@
   ],
   "products": [
     {
+      "id": "note-d5l1-hydrogen-train-net-zero-rail-2026",
+      "title": "India's First Hydrogen Train & Green Rail Net-Zero 2030 — Complete Analysis Report (2026)",
+      "titleHi": "भारत की पहली हाइड्रोजन ट्रेन (2,400 kW) व ग्रीन रेलवे 2030 — संपूर्ण विश्लेषण रिपोर्ट",
+      "category": "Infrastructure & Clean Tech",
+      "type": "Soft Digital PDF",
+      "price": 29,
+      "mrp": 99,
+      "pages": "6 Pages • A4 Exam & Research Grade",
+      "file": "/notes/BharatLens_D5L1_India_Hydrogen_Train_Analysis_Report_2026.pdf",
+      "articleId": "india-first-hydrogen-train-jind-sonipat-2400kw-net-zero-rail",
+      "date": "2026-12-26",
+      "keywords": [
+        "hydrogen train",
+        "jind sonipat",
+        "indian railways",
+        "2400 kw",
+        "1200 hp",
+        "rdso",
+        "icf chennai",
+        "peso",
+        "green hydrogen",
+        "net zero 2030",
+        "kavach 4.0",
+        "12.2 lakh crore",
+        "capex",
+        "upsc gs3",
+        "infrastructure"
+      ],
+      "summary": "Complete PIB-verified technical & policy dossier covering India's 10-coach Hydrogen Trainset (Jind–Sonipat, 2,400 kW PEMFC, 110 km/h, 3,000 kg Jind H₂ plant), ₹12.2 Lakh Crore FY26–27 CapEx, 99.6% rail electrification, Kavach 4.0, and UPSC GS-III Mains frameworks."
+    },
+    {
       "id": "BLHQ-NOTE-CLEAN-ENERGY-318GW",
       "title": "India's 318 GW Clean Energy (#3 Globally), PM Surya Ghar & Electricity Bill 2026 — Analysis Report PDF",
       "shortTitle": "318 GW Clean Energy & Electricity Bill 2026 PDF",
@@ -1381,5 +1412,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-26T09:43:25+05:30"
+  "lastUpdated": "2026-12-26T18:35:39+05:30"
 }

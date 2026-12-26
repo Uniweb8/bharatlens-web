@@ -4,9 +4,117 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-26T09:43:25+05:30"
+    "lastUpdated": "2026-12-26T18:35:39+05:30"
   },
   "articles": [
+    {
+      "id": "india-first-hydrogen-train-jind-sonipat-2400kw-net-zero-rail",
+      "title": "India's First Hydrogen Train (2,400 kW, 110 km/h): Engineering, Jind H₂ Plant & Net-Zero 2030 Blueprint",
+      "titleHi": "भारत की पहली Hydrogen Train (2,400 kW): धुआँ नहीं, सिर्फ़ पानी छोड़ने वाली स्वदेशी ट्रेन का पूरा विश्लेषण",
+      "category": "Infrastructure & Clean Tech",
+      "series": "INDIA POWER • DAY 5",
+      "date": "2026-12-26",
+      "readTime": "6 min read",
+      "cover": "/assets/covers/d5l1_hydrogen_train_cover.jpg",
+      "summary": "Flagged off on July 17, 2026 on Haryana's Jind–Sonipat corridor, India's 10-coach indigenous Hydrogen Fuel Cell Trainset (2,400 kW total power, 110 km/h, 2,600 passenger capacity) places India in an elite global club of 5 nations operating green hydrogen rail.",
+      "keyStats": [
+        {
+          "value": "2,400 kW",
+          "label": "Combined Fuel-Cell Power (2×1,200 kW DPC)"
+        },
+        {
+          "value": "110 km/h",
+          "label": "Operational Top Speed (10 Coaches)"
+        },
+        {
+          "value": "2,600",
+          "label": "Passenger Capacity per Trainset"
+        },
+        {
+          "value": "3,000 kg",
+          "label": "Jind PESO-Certified H₂ Plant Storage"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Historic Flag-Off & Elite 5-Nation Global Club",
+          "body": "On July 17, 2026, Prime Minister Narendra Modi flagged off India's first indigenously developed Hydrogen-Powered Trainset on the Northern Railway's Jind–Sonipat section (via Gohana Junction) in Haryana. With this milestone, India joined an elite global group alongside Germany, Japan, China, and the United States operating hydrogen-propelled rail systems. Unlike conventional diesel multiple units (DMUs), the train produces zero carbon dioxide, zero particulate matter, and zero nitrogen oxides—emitting only pure water vapour and heat."
+        },
+        {
+          "heading": "2. Technical Architecture: 10 Coaches & 2,400 kW PEMFC Propulsion",
+          "body": "Designed under specifications formulated by the Research, Design & Standards Organisation (RDSO) with indigenous coach architecture inspired by ICF Chennai and Indian system integration partners, the trainset comprises 2 Hydrogen Driving Power Cars (DPCs) flanking 8 passenger trailer coaches. Each DPC houses a 1,200 kW (approx. 1,600 HP) Proton Exchange Membrane Fuel Cell (PEMFC) plant—delivering 2,400 kW combined traction power. Onboard fuel cells electrochemically combine stored green hydrogen with atmospheric oxygen to generate clean electricity directly for traction motors, reaching speeds up to 110 km/h while carrying ~2,600 commuters."
+        },
+        {
+          "heading": "3. Jind Dedicated Hydrogen Refuelling & PESO Safety Architecture",
+          "body": "Supporting the corridor is India's first dedicated railway green hydrogen storage and dispensing plant at Jind, Haryana. Licensed and certified by the Petroleum and Explosives Safety Organisation (PESO) under ISO and NFPA international benchmarks, the facility stores green hydrogen at pressures up to 500 bar with a total storage capacity of ~3,000 kg and dispenses at 350 bar. Multi-layered leak sensors, thermal detectors, and automated shut-off interlocks ensure passenger safety across extreme Indian summers."
+        },
+        {
+          "heading": "4. Strategic & UPSC GS-III Significance: Indian Railways Net-Zero 2030",
+          "body": "Indian Railways has already achieved ~99.6% broad-gauge electrification. However, heritage mountain lines, non-electrified feeder corridors, and remote tourist routes still rely on diesel traction. Under the 'Hydrogen for Heritage' vision and the National Green Hydrogen Mission, indigenous hydrogen trainsets bridge the final decarbonization gap while building high-value domestic IP in fuel cells, high-pressure composite cylinders, and electrolyzer logistics."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Ministry of Railways (2026)",
+        "Research, Design & Standards Organisation (RDSO), Indian Railways",
+        "Petroleum and Explosives Safety Organisation (PESO) Safety Certification"
+      ],
+      "noteId": "note-d5l1-hydrogen-train-net-zero-rail-2026",
+      "featured": true
+    },
+    {
+      "id": "national-green-hydrogen-mission-railways-kavach-4-capex-2026",
+      "title": "₹12.2 Lakh Crore CapEx & Green Mobility: How Hydrogen Rail, 99.6% Electrification & Kavach 4.0 Transform India",
+      "titleHi": "₹12.2 लाख करोड़ CapEx और ग्रीन मोबिलिटी: Hydrogen Train, 99.6% विद्युतीकरण और Kavach 4.0 का महा-अभियान",
+      "category": "Economy & Policy",
+      "series": "INDIA POWER • DAY 5",
+      "date": "2026-12-26",
+      "readTime": "5 min read",
+      "cover": "/assets/covers/d5l1_green_rail_capex_cover.jpg",
+      "summary": "Backed by FY 2026–27's record ₹12.2 lakh crore public capital expenditure, Indian Railways is combining 99.6% broad-gauge electrification, indigenous Kavach 4.0 safety, and green hydrogen traction to cut logistics costs and lead global sustainable transit.",
+      "keyStats": [
+        {
+          "value": "₹12.2L Cr",
+          "label": "FY 2026–27 Public Capital Expenditure"
+        },
+        {
+          "value": "99.6%",
+          "label": "Broad-Gauge Rail Electrification"
+        },
+        {
+          "value": "Kavach 4.0",
+          "label": "Indigenous Automatic Train Protection"
+        },
+        {
+          "value": "2030",
+          "label": "Indian Railways Net-Zero Carbon Target"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. The ₹12.2 Lakh Crore Infrastructure Multiplier",
+          "body": "India's FY 2026–27 Union Budget elevated public capital expenditure to a record ₹12.2 lakh crore, anchoring long-term economic growth on multi-modal logistics under PM GatiShakti. Railways remain the backbone of this transformation—simultaneously expanding high-speed corridors, dedicated freight tracks, and zero-emission passenger trainsets."
+        },
+        {
+          "heading": "2. Beyond Electrification: Why Green Hydrogen Matters",
+          "body": "With ~99.6% of broad-gauge routes electrified, Indian Railways has nearly eliminated mainline diesel dependency. Yet steep-gradient heritage tracks (Kalka–Shimla, Nilgiri, Darjeeling) and remote regional branches are economically and ecologically unsuited for overhead catenary wires. Hydrogen fuel-cell trains—proven at scale on the 10-coach Jind–Sonipat corridor—offer a self-powered, zero-emission alternative with rapid refuelling compared to heavy battery packs."
+        },
+        {
+          "heading": "3. Safety Meets Sustainability: Kavach Version 4.0 Rollout",
+          "body": "Parallel to green traction, Indian Railways accelerated the deployment of Kavach Version 4.0—India's indigenous SIL-4 Automatic Train Protection (ATP) system. By preventing signal passed at danger (SPAD), head-on collisions, and overspeeding across trunk corridors, Kavach 4.0 pairs world-class operational safety with next-generation Vande Bharat and Hydrogen fleets."
+        },
+        {
+          "heading": "4. Economic & Industrial Spillovers for Domestic Manufacturing",
+          "body": "Localizing 1,200 kW fuel-cell power cars, 500-bar storage plants, and green electrolyzers creates an entire domestic value chain across Haryana, Tamil Nadu, and Gujarat. As electrolyzer costs decline under the National Green Hydrogen Mission, India is positioned not just to decarbonize its own 68,000+ km rail network, but to export affordable broad-gauge green rail technology across Asia, Africa, and Latin America."
+        }
+      ],
+      "sources": [
+        "Union Budget FY 2026–27 & Ministry of Finance CapEx Data",
+        "PIB — Indian Railways Electrification & Kavach 4.0 Releases",
+        "National Green Hydrogen Mission — MNRE"
+      ],
+      "noteId": "note-d5l1-hydrogen-train-net-zero-rail-2026",
+      "featured": false
+    },
     {
       "id": "india-318-gw-non-fossil-energy-overtakes-brazil-rank-3-clean-power",
       "cover": "/assets/india_solar_318gw.jpg",
@@ -15,7 +123,7 @@
       "category": "Economy",
       "date": "2026-12-26",
       "readTime": "6 min read",
-      "featured": true,
+      "featured": false,
       "ytId": "FerR4ZpRA9Y",
       "noteProductId": "BLHQ-NOTE-CLEAN-ENERGY-318GW",
       "title": "India Crosses 318.48 GW Non-Fossil Energy (55.9% Share): Overtaking Brazil to Become World's #3 Clean Power Superpower",
