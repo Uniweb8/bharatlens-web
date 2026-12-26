@@ -4,9 +4,107 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-26T21:29:05+05:30"
+    "lastUpdated": "2026-12-26T22:27:34+05:30"
   },
   "articles": [
+    {
+      "id": "ganga-expressway-594km-iaf-fighter-jet-airstrip-36230-crore-2026",
+      "title": "594-km Ganga Expressway ($4.3B) & 3.5-km IAF Fighter Jet Runway: India's Dual-Use Infrastructure Revolution",
+      "titleHi": "हाईवे पर उतरेगा Fighter Jet! 594 km लंबा ₹36,230 Cr Ganga Expressway — मेरठ से प्रयागराज सिर्फ़ 6 घंटे में",
+      "category": "Infrastructure & Defense",
+      "series": "INDIA POWER • DAY 5",
+      "date": "2026-12-26",
+      "readTime": "6 min read",
+      "cover": "/assets/covers/d5l3_ganga_expressway_cover.jpg",
+      "summary": "Inaugurated on April 29, 2026 at a cost of ₹36,230 crore (~$4.3B), the 594-km Ganga Expressway slashes Meerut–Prayagraj travel from 12 hours to 6 hours while integrating a 3.5-km Indian Air Force Emergency Landing Facility in Shahjahanpur.",
+      "keyStats": [
+        {
+          "value": "594 km",
+          "label": "Access-Controlled Greenfield Length"
+        },
+        {
+          "value": "3.5 km",
+          "label": "IAF Fighter Jet Runway (Shahjahanpur)"
+        },
+        {
+          "value": "₹36,230 Cr",
+          "label": "Total Project Investment (~$4.3B)"
+        },
+        {
+          "value": "12h → 6h",
+          "label": "Meerut–Prayagraj Travel Time Cut"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Landmark April 2026 Inauguration & 12-District Economic Spine",
+          "body": "Officially inaugurated on April 29, 2026 in Hardoi by Prime Minister Narendra Modi and developed by the Uttar Pradesh Expressways Industrial Development Authority (UPEIDA), the 594-km Ganga Expressway links Bijauli village (Meerut) in western UP to Judapur Dandu (Prayagraj) in eastern UP. Traversing 12 districts—Meerut, Hapur, Bulandshahr, Amroha, Sambhal, Budaun, Shahjahanpur, Hardoi, Unnao, Rae Bareli, Pratapgarh, and Prayagraj—the 6-lane corridor (expandable to 8 lanes) halves transit time from 10–12 hours to ~6 hours."
+        },
+        {
+          "heading": "2. Civil-Military Convergence: 3.5-km IAF Emergency Landing Facility",
+          "body": "A standout strategic feature of the ₹36,230 crore corridor is its dedicated 3.5-km Emergency Landing Facility (ELF) in Shahjahanpur district. Engineered to heavy aviation pavement standards, the strip enables frontline Indian Air Force (IAF) fighter aircraft—including Rafale, Su-30MKI, and transport platforms—to execute emergency landings, rapid turnarounds, and dispersed wartime operations directly from the expressway."
+        },
+        {
+          "heading": "3. Industrial Corridors & Global Supply-Chain Multiplier",
+          "body": "Backed by India's FY 2026–27 record ₹12.2 lakh crore public CapEx, the Ganga Expressway unlocks industrial parks, agro-processing clusters, and logistics hubs across India's most populous state—integrating seamlessly with the Eastern Dedicated Freight Corridor (DFC) and Jewar's Noida International Airport to cut freight costs and accelerate regional GDP growth."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Ministry of Road Transport & Highways (2026)",
+        "Uttar Pradesh Expressways Industrial Development Authority (UPEIDA)"
+      ],
+      "noteId": "note-d5l3-ganga-expressway-biopharma-shakti-2026",
+      "featured": true
+    },
+    {
+      "id": "biopharma-shakti-10000-crore-india-global-biologics-hub-2026",
+      "title": "₹10,000 Crore ($1.2B) Biopharma SHAKTI: How India Plans to Capture the Global Biologics & Biosimilars Wave",
+      "titleHi": "₹10,000 करोड़ का Biopharma SHAKTI मिशन: जेनेरिक के बाद अब ग्लोबल बायोलॉजिक्स और कैंसर दवाओं का महाशक्ति बनेगा भारत",
+      "category": "Economy & Health Tech",
+      "series": "INDIA POWER • DAY 5",
+      "date": "2026-12-26",
+      "readTime": "5 min read",
+      "cover": "/assets/covers/d5l3_biopharma_shakti_cover.jpg",
+      "summary": "Announced in Union Budget 2026–27 with a ₹10,000 crore 5-year outlay, Biopharma SHAKTI establishes 3 new NIPERs, upgrades 7 existing NIPERs, builds 1,000+ clinical trial sites, and strengthens CDSCO to make India a global powerhouse in biologics and biosimilars.",
+      "keyStats": [
+        {
+          "value": "₹10,000 Cr",
+          "label": "5-Year Biopharma SHAKTI Outlay (~$1.2B)"
+        },
+        {
+          "value": "1,000+",
+          "label": "Accredited Clinical Trial Sites"
+        },
+        {
+          "value": "3 + 7",
+          "label": "New & Upgraded NIPER Institutes"
+        },
+        {
+          "value": "40%",
+          "label": "Projected Global Biologics Share by 2035"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. From Generic Pharmacy to High-Value Biologics Superpower",
+          "body": "Announced in the Union Budget 2026–27, Biopharma SHAKTI (Strategy for Healthcare Advancement through Knowledge, Technology and Innovation) commits ₹10,000 crore (~$1.2 billion) over five years to vault India beyond low-margin generic drugs into complex biologics and biosimilars—crucial for treating cancer, diabetes, and autoimmune disorders at affordable global prices."
+        },
+        {
+          "heading": "2. Capturing the 2030 Patent Cliff & 40% Global Biologics Shift",
+          "body": "Nearly 40% of global medicines are projected to be biologics by 2035, with a massive wave of blockbuster biologic patents expiring by 2030. To capture this multi-hundred-billion-dollar opportunity, Biopharma SHAKTI integrates 3 new National Institutes of Pharmaceutical Education and Research (NIPERs), upgrades 7 existing NIPERs, and creates a nationwide network of 1,000+ accredited clinical trial sites."
+        },
+        {
+          "heading": "3. CDSCO Scientific Cadre & Next-Gen 3D Bioprinting (NAMs)",
+          "body": "To eliminate regulatory bottlenecks, the mission strengthens the Central Drugs Standard Control Organisation (CDSCO) with a dedicated Scientific Review Cadre to fast-track biosimilar approvals, while promoting Non-Animal Methodologies (NAMs) including organoids, organ-on-a-chip, and 3D bioprinting to lower R&D costs and align with FDA/EMA global benchmarks."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Union Budget 2026–27 & Ministry of Chemicals & Fertilizers",
+        "Central Drugs Standard Control Organisation (CDSCO) Policy Briefings"
+      ],
+      "noteId": "note-d5l3-ganga-expressway-biopharma-shakti-2026",
+      "featured": false
+    },
     {
       "id": "indiaai-mission-38000-gpus-65-rupees-sovereign-ai-models-2026",
       "title": "IndiaAI Mission (₹10,300+ Cr): 38,000+ GPUs at ₹65/Hr, EKA-1 & Dhīr Indigenous AI Models",
@@ -59,7 +157,7 @@
         "Guinness World Records — India AI Impact Summit AI Responsibility Campaign"
       ],
       "noteId": "note-d5l2-indiaai-mission-38000-gpus-sovereign-ai-2026",
-      "featured": true
+      "featured": false
     },
     {
       "id": "vadhavan-deep-water-mega-port-76220-crore-top-10-world-ports",

@@ -60,6 +60,36 @@
   ],
   "products": [
     {
+      "id": "note-d5l3-ganga-expressway-biopharma-shakti-2026",
+      "title": "Ganga Expressway ($4.3B / IAF Runway) & Biopharma SHAKTI ($1.2B) — Global Intelligence Dossier #06",
+      "titleHi": "594 km गंगा एक्सप्रेसवे (IAF रनवे) व ₹10,000 Cr Biopharma SHAKTI — ग्लोबल इंटेलिजेंस डोसियर",
+      "category": "Infrastructure & Defense",
+      "type": "Soft Digital PDF",
+      "price": 29,
+      "mrp": 99,
+      "pages": "6 Pages • Global Research Dossier",
+      "file": "/notes/BharatLens_D5L3_Ganga_Expressway_Biopharma_SHAKTI_2026.pdf",
+      "articleId": "ganga-expressway-594km-iaf-fighter-jet-airstrip-36230-crore-2026",
+      "date": "2026-12-26",
+      "keywords": [
+        "ganga expressway",
+        "594 km",
+        "iaf airstrip",
+        "shahjahanpur",
+        "36230 crore",
+        "upeida",
+        "meerut prayagraj",
+        "biopharma shakti",
+        "10000 crore",
+        "biologics",
+        "biosimilars",
+        "niper",
+        "cdsco",
+        "india infrastructure 2026"
+      ],
+      "summary": "6-page Economist/McKinsey-grade global research dossier analyzing India's 594-km ₹36,230 Cr ($4.3B) Ganga Expressway with 3.5-km IAF fighter jet runway and ₹10,000 Cr ($1.2B) Biopharma SHAKTI biologics hub, complete with inline SVG charts, risk radar, 2030 ROI forecast & 12 boardroom metrics."
+    },
+    {
       "id": "note-d5l2-indiaai-mission-38000-gpus-sovereign-ai-2026",
       "title": "IndiaAI Mission (38,000+ GPUs @ ₹65/hr) & Vadhavan ₹76,220 Cr Mega Port — Analysis Report (2026)",
       "titleHi": "IndiaAI Mission (₹65/hr GPU) व Vadhavan ₹76,220 Cr मेगा पोर्ट — संपूर्ण विश्लेषण रिपोर्ट",
@@ -1443,5 +1473,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-26T21:29:05+05:30"
+  "lastUpdated": "2026-12-26T22:27:34+05:30"
 }
