@@ -60,6 +60,53 @@
   ],
   "products": [
     {
+      "id": "BLHQ-NOTE-CHANDRAYAAN-4",
+      "title": "ISRO Chandrayaan-4 Sample Return & India–Japan LUPEX — Complete Analysis Report PDF",
+      "shortTitle": "Chandrayaan-4 & LUPEX Analysis Report PDF",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "study-note",
+      "priceInr": 29,
+      "mrpInr": 79,
+      "discountPct": 63,
+      "isFree": false,
+      "articleId": "isro-chandrayaan-4-moon-sample-return-mission-5-modules-cabinet",
+      "articleIds": [
+        "isro-chandrayaan-4-moon-sample-return-mission-5-modules-cabinet",
+        "india-japan-lupex-lunar-polar-exploration-water-ice-mission"
+      ],
+      "fileUrl": "/notes/BLHQ-NOTE-CHANDRAYAAN-4.pdf",
+      "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
+      "cover": "/assets/chandrayaan4.jpg",
+      "includedInTier": "insider",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "deliveryMode": "instant-download",
+      "deliveryLabel": "Instant PDF Download",
+      "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
+      "pages": 3,
+      "fileSizeKb": 148,
+      "badge": "New ISRO Report",
+      "featured": true,
+      "rating": 4.9,
+      "reviewsCount": 31,
+      "summary": "Complete 3-page A4 UPSC GS-III Space Analysis Report covering ISRO's ₹2,104 Cr Chandrayaan-4 5-module sample return, dual LVM3 orbital docking, India–Japan LUPEX water-ice mission, Prelims MCQs & Mains prompts.",
+      "highlights": [
+        "All 5 Chandrayaan-4 modules & dual-LVM3 launch architecture table",
+        "Chandrayaan-4 vs. LUPEX (ISRO–JAXA) vs. Chang'e-6 comparison",
+        "Lunar polar water-ice ISRU & 2040 Indian Moon landing roadmap",
+        "3 UPSC Prelims MCQs with Answer Key + 2 GS-III Mains prompts"
+      ],
+      "tags": [
+        "ISRO",
+        "Chandrayaan-4",
+        "LUPEX",
+        "Moon Mission",
+        "UPSC GS-III",
+        "Analysis Report"
+      ]
+    },
+    {
       "id": "BLHQ-NOTE-PROJECT-KUSHA",
       "title": "DRDO Project Kusha (350 km ER-SAM) & India's 5-Layer Sky Shield — Complete Analysis Report PDF",
       "shortTitle": "Project Kusha & Air Defense Analysis Report PDF",
@@ -1192,5 +1239,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-26T08:22:52+05:30"
+  "lastUpdated": "2026-12-26T08:38:03+05:30"
 }

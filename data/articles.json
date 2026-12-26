@@ -4,9 +4,117 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-26T08:22:52+05:30"
+    "lastUpdated": "2026-12-26T08:38:03+05:30"
   },
   "articles": [
+    {
+      "id": "isro-chandrayaan-4-moon-sample-return-mission-5-modules-cabinet",
+      "cover": "/assets/chandrayaan4.jpg",
+      "series": "ISRO Space",
+      "part": "Moon Return",
+      "category": "Space & ISRO",
+      "date": "2026-12-26",
+      "readTime": "6 min read",
+      "featured": true,
+      "ytId": "dRhYzxK5V3g",
+      "noteProductId": "BLHQ-NOTE-CHANDRAYAAN-4",
+      "title": "ISRO Chandrayaan-4 Sample Return Mission: Inside India's ₹2,104 Crore Dual-Rocket, 5-Module Return From the Moon",
+      "titleHi": "चाँद की मिट्टी धरती पर लाएगा ISRO! ₹2,104 करोड़ के चंद्रयान-4 मिशन के 5 मॉड्यूल कैसे रचेंगे इतिहास?",
+      "summary": "Complete engineering breakdown of the Union Cabinet-approved Chandrayaan-4 lunar sample return mission: 2 LVM3 launches, 5 specialized modules, autonomous lunar-orbit docking, and 2040 human Moon landing validation.",
+      "keyStats": [
+        {
+          "label": "Cabinet Budget",
+          "value": "₹2,104.06 Cr"
+        },
+        {
+          "label": "Launch Stack",
+          "value": "2 × LVM3 Rockets"
+        },
+        {
+          "label": "Architecture",
+          "value": "5 Modules + Docking"
+        },
+        {
+          "label": "Sample Return",
+          "value": "2–3 kg Moon Soil"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Why Two Rockets & Five Modules Make Chandrayaan-4 Historic",
+          "body": "Cleared by the Union Cabinet for ₹2,104.06 Crore over 36 months, Chandrayaan-4 overcomes single-launcher mass limits by launching five modules across two LVM3 flights and assembling them via autonomous orbital docking. After touching down near the lunar south pole, the Descender drills 2–3 kg of regolith, hands it to the Ascender, which blasts off from the Moon, docks with the Transfer Module in lunar orbit, and sends the heat-shielded Re-Entry Module safely home to Earth."
+        },
+        {
+          "heading": "2. Joining an Exclusive 4-Nation Deep-Space League",
+          "body": "Only the United States, the former Soviet Union, and China have ever brought lunar soil back to Earth. Mastering lunar lift-off, deep-space rendezvous, and 11 km/s re-entry directly de-risks India's 2040 crewed Moon mission."
+        }
+      ],
+      "sources": [
+        "Union Cabinet PIB Approval (Dept. of Space)",
+        "ISRO Official Chandrayaan-4 Brief"
+      ],
+      "poll": {
+        "question": "क्या ISRO 2040 से पहले ही चाँद पर भारतीय एस्ट्रोनॉट उतार देगा?",
+        "options": [
+          "हाँ — चंद्रयान-4 और BAS-2035 के बाद यह 100% संभव है",
+          "2040–2042 के बीच सुरक्षित रूप से मिशन पूरा होगा"
+        ]
+      }
+    },
+    {
+      "id": "india-japan-lupex-lunar-polar-exploration-water-ice-mission",
+      "cover": "/assets/lupex_moon.jpg",
+      "series": "ISRO Space",
+      "part": "Moon Return",
+      "category": "Space & ISRO",
+      "date": "2026-12-26",
+      "readTime": "5 min read",
+      "featured": false,
+      "ytId": "dRhYzxK5V3g",
+      "noteProductId": "BLHQ-NOTE-CHANDRAYAAN-4",
+      "title": "India–Japan LUPEX (Chandrayaan-5): Drilling the Moon's South Pole for Water Ice & Rocket Fuel",
+      "titleHi": "भारत–जापान LUPEX (चंद्रयान-5): चाँद के अंधेरे क्रेटर्स में पानी और रॉकेट ईंधन की खोज!",
+      "summary": "How ISRO's precision lander and Japan's JAXA 350 kg drill-equipped rover will prospect permanently shadowed lunar craters for water ice—unlocking In-Situ Resource Utilization (ISRU) for permanent Moon bases.",
+      "keyStats": [
+        {
+          "label": "Partnership",
+          "value": "ISRO + JAXA (Japan)"
+        },
+        {
+          "label": "JAXA Rover Mass",
+          "value": "~350 kg Heavy Rover"
+        },
+        {
+          "label": "Launch Vehicle",
+          "value": "Japan H3 Rocket"
+        },
+        {
+          "label": "Target Resource",
+          "value": "Lunar Polar Water Ice"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Precision Indian Landing Meets Heavy Japanese Drilling",
+          "body": "Following Chandrayaan-3's historic southern landing, ISRO is building a next-generation high-accuracy lander for LUPEX (Chandrayaan-5), while Japan's JAXA provides the H3 heavy launcher and a ~350 kg rover carrying deep drills, mass spectrometers, and water-analysis instruments capable of probing permanently shadowed craters."
+        },
+        {
+          "heading": "2. Why Water Ice Turns the Moon into a Deep-Space Gas Station",
+          "body": "Confirming extractable water ice allows future lunar bases to synthesize drinking water, breathable oxygen, and liquid hydrogen/oxygen rocket propellant right on the Moon—positioning India and Japan at the core of the 21st-century cislunar economy."
+        }
+      ],
+      "sources": [
+        "ISRO–JAXA Joint LUPEX Fact Sheet",
+        "Department of Space Annual Report"
+      ],
+      "poll": {
+        "question": "भारत–जापान LUPEX मिशन का सबसे बड़ा रणनीतिक फ़ायदा क्या है?",
+        "options": [
+          "चाँद पर पानी और रॉकेट ईंधन (ISRU) की खोज",
+          "इंडो-पैसिफ़िक में भारत–जापान हाई-टेक स्पेस गठबंधन"
+        ]
+      }
+    },
     {
       "id": "india-project-kusha-indigenous-s400-iron-dome-350km-air-defense",
       "cover": "/assets/project_kusha.jpg",
@@ -15,7 +123,7 @@
       "category": "Defense",
       "date": "2026-12-26",
       "readTime": "6 min read",
-      "featured": true,
+      "featured": false,
       "ytId": "K2Ax5z0mKa8",
       "noteProductId": "BLHQ-NOTE-PROJECT-KUSHA",
       "title": "DRDO Project Kusha (ER-SAM): Inside India's ₹21,700 Crore Indigenous 350 km Air Defense Shield",
