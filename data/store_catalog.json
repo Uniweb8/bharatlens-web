@@ -60,6 +60,53 @@
   ],
   "products": [
     {
+      "id": "BLHQ-NOTE-PROJECT-KUSHA",
+      "title": "DRDO Project Kusha (350 km ER-SAM) & India's 5-Layer Sky Shield — Complete Analysis Report PDF",
+      "shortTitle": "Project Kusha & Air Defense Analysis Report PDF",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "study-note",
+      "priceInr": 29,
+      "mrpInr": 79,
+      "discountPct": 63,
+      "isFree": false,
+      "articleId": "india-project-kusha-indigenous-s400-iron-dome-350km-air-defense",
+      "articleIds": [
+        "india-project-kusha-indigenous-s400-iron-dome-350km-air-defense",
+        "india-multi-layered-air-defense-akash-ng-s400-bmd-shield-2027"
+      ],
+      "fileUrl": "/notes/BLHQ-NOTE-PROJECT-KUSHA.pdf",
+      "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
+      "cover": "/assets/project_kusha.jpg",
+      "includedInTier": "insider",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "deliveryMode": "instant-download",
+      "deliveryLabel": "Instant PDF Download",
+      "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
+      "pages": 3,
+      "fileSizeKb": 148,
+      "badge": "New Defense Report",
+      "featured": true,
+      "rating": 4.9,
+      "reviewsCount": 29,
+      "summary": "Complete 3-page A4 UPSC GS-III Defense Analysis Report covering DRDO Project Kusha M1/M2/M3 (150–350 km), S-400 comparison, India's 5-layer Sky Shield (VSHORADS to BMD Phase-II), IACCS fusion, Prelims MCQs & Mains prompts.",
+      "highlights": [
+        "Project Kusha M1/M2/M3 vs. S-400 technical comparison table",
+        "Complete 5-layer Indian Air & Missile Defense architecture chart",
+        "IAF IACCS sensor-fusion & wartime supply-chain autonomy analysis",
+        "3 UPSC Prelims MCQs with Answer Key + 2 GS-III Mains prompts"
+      ],
+      "tags": [
+        "DRDO",
+        "Project Kusha",
+        "S-400",
+        "Air Defense",
+        "UPSC GS-III",
+        "Analysis Report"
+      ]
+    },
+    {
       "id": "BLHQ-NOTE-INDIAN-NAVY",
       "title": "Indian Navy Blue-Water Power: INS Vikrant, INS Arighaat SSBN & 60+ Warships — Complete Analysis Report PDF",
       "shortTitle": "Indian Navy & Indian Ocean Analysis Report PDF",
@@ -1145,5 +1192,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-25T18:47:47+05:30"
+  "lastUpdated": "2026-12-26T08:22:52+05:30"
 }

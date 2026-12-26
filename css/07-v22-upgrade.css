@@ -546,3 +546,10 @@ h1, h2, h3, h4,
   .editorial-hero-grid { grid-template-columns: 1.2fr 1fr !important; padding: 14px !important; }
   .articles-grid, .fk-store-grid { grid-template-columns: repeat(2, 1fr) !important; }
 }
+
+/* 7. Core Web Vitals Zero-CLS Layout Stability Guard (Fixes 0.47 CLS on home cards & hero image) */
+.hero-cover-frame { aspect-ratio: 16 / 9; min-height: 210px; background: #E2E8F0; }
+.article-card-media, .fk-img-stage { aspect-ratio: 16 / 9; background: #E2E8F0; }
+#home-view .editorial-hero { min-height: 310px; contain: layout style; }
+#home-view .articles-grid { min-height: 760px; contain: layout style; }
+#editorial-standards { min-height: 160px; contain: layout style; }

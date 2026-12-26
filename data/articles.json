@@ -4,9 +4,118 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-25T18:47:47+05:30"
+    "lastUpdated": "2026-12-26T08:22:52+05:30"
   },
   "articles": [
+    {
+      "id": "india-project-kusha-indigenous-s400-iron-dome-350km-air-defense",
+      "cover": "/assets/project_kusha.jpg",
+      "series": "India Defense",
+      "part": "Sky Shield",
+      "category": "Defense",
+      "date": "2026-12-26",
+      "readTime": "6 min read",
+      "featured": true,
+      "ytId": "K2Ax5z0mKa8",
+      "noteProductId": "BLHQ-NOTE-PROJECT-KUSHA",
+      "title": "DRDO Project Kusha (ER-SAM): Inside India's ₹21,700 Crore Indigenous 350 km Air Defense Shield",
+      "titleHi": "भारत का अपना S-400! DRDO का ₹21,700 करोड़ 'प्रोजेक्ट कुशा' 350 KM दूर से दुश्मन मिसाइलें कैसे रोकेगा?",
+      "summary": "Complete technical breakdown of DRDO's three-tier Project Kusha (M1 150 km, M2 250 km, M3 350 km) long-range SAM system approved for 5 IAF squadrons, IACCS fusion, and strategic autonomy beyond imported S-400s.",
+      "keyStats": [
+        {
+          "label": "Max M3 Range",
+          "value": "350 km ER-SAM"
+        },
+        {
+          "label": "MoD Approval",
+          "value": "₹21,700 Cr (5 Sqn)"
+        },
+        {
+          "label": "Kill Probability",
+          "value": "80%–90%+ SSKP"
+        },
+        {
+          "label": "Target Induction",
+          "value": "2028–2029"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Three Interceptors Designed to Seal India's Airspace",
+          "body": "Cleared by the Defence Acquisition Council for five Indian Air Force squadrons at an estimated ₹21,700 Crore, DRDO's Project Kusha introduces three indigenous interceptor tiers—M1 (150 km), M2 (250 km), and M3 (350 km)—engineered to neutralize stealth fighters, cruise missiles, AWACS, and high-speed tactical threats with 80–90% single-shot kill probability."
+        },
+        {
+          "heading": "2. Sovereign Production Without Sanctions or Replenishment Delays",
+          "body": "Co-developed with Bharat Electronics Limited (BEL) and Indian private defense partners, Kusha integrates directly into IAF's IACCS battle grid—ensuring wartime interceptor replenishment, custom radar upgrades, and zero external veto over India's skies."
+        }
+      ],
+      "sources": [
+        "DRDO Official Releases",
+        "Ministry of Defence AoN / PIB India",
+        "IAF IACCS Architecture Briefs"
+      ],
+      "poll": {
+        "question": "भविष्य के एयर डिफ़ेंस में भारत के लिए सबसे बड़ी ताक़त क्या है?",
+        "options": [
+          "स्वदेशी DRDO प्रोजेक्ट कुशा (100% आत्मनिर्भर)",
+          "रूसी S-400 और कुशा की संयुक्त मल्टी-लेयर शील्ड"
+        ]
+      }
+    },
+    {
+      "id": "india-multi-layered-air-defense-akash-ng-s400-bmd-shield-2027",
+      "cover": "/assets/india_air_shield.jpg",
+      "series": "India Defense",
+      "part": "Sky Shield",
+      "category": "Defense",
+      "date": "2026-12-26",
+      "readTime": "5 min read",
+      "featured": false,
+      "ytId": "K2Ax5z0mKa8",
+      "noteProductId": "BLHQ-NOTE-PROJECT-KUSHA",
+      "title": "From VSHORADS to BMD Phase-II: Inside India's 5-Layer Integrated Sky Dome & IACCS Network",
+      "titleHi": "आकाश-NG से BMD फ़ेज़-2 तक: कैसे 5-लेयर एयर डिफ़ेंस शील्ड भारत के शहरों को बना रही है अभेद्य?",
+      "summary": "How Indian Air Force's IACCS fuses VSHORADS, QRSAM, Akash-NG, MRSAM Barak-8, S-400, Project Kusha, and DRDO's 5,000 km-class Ballistic Missile Defense Phase-II into a seamless anti-drone and anti-missile dome.",
+      "keyStats": [
+        {
+          "label": "Defense Layers",
+          "value": "5 Overlapping Tiers"
+        },
+        {
+          "label": "BMD Phase-II",
+          "value": "5,000 km Threat Class"
+        },
+        {
+          "label": "Command Grid",
+          "value": "IAF IACCS Fusion"
+        },
+        {
+          "label": "Drone Shield",
+          "value": "D4 Laser + VSHORADS"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Overlapping Tiers from 500 Meters to Outer Atmosphere",
+          "body": "Modern warfare combines cheap swarm drones with Mach 5+ ballistic missiles. India's answer is five tightly overlapped layers: DRDO D4 anti-drone lasers and VSHORADS at close range, QRSAM and Akash-NG in the short-to-medium belt, MRSAM/Barak-8 at 70–100 km, S-400 plus Project Kusha out to 350–400 km, and DRDO's exo-atmospheric BMD Phase-II interceptor at the top."
+        },
+        {
+          "heading": "2. Why Networked Radars Matter More Than Individual Launchers",
+          "body": "Through IACCS digital sensor fusion, a threat spotted by an airborne Netra AEW&C radar or naval destroyer can instantaneously cue the nearest ground battery—maximizing kill probability while conserving expensive long-range interceptors."
+        }
+      ],
+      "sources": [
+        "DRDO BMD Phase-II Flight Trial PIB",
+        "Ministry of Defence Year-End Review"
+      ],
+      "poll": {
+        "question": "आधुनिक युद्ध में भारत को किस एयर डिफ़ेंस लेयर पर सबसे तेज़ी से स्केल करना चाहिए?",
+        "options": [
+          "सस्ते एंटी-ड्रोन लेज़र और आकाश-NG सिस्टम",
+          "लॉन्ग-रेंज प्रोजेक्ट कुशा और BMD फ़ेज़-2"
+        ]
+      }
+    },
     {
       "id": "india-navy-ins-vikrant-ins-arighaat-indian-ocean-dominance",
       "cover": "/assets/ins_vikrant.jpg",
@@ -15,7 +124,7 @@
       "category": "Defense",
       "date": "2026-12-25",
       "readTime": "6 min read",
-      "featured": true,
+      "featured": false,
       "ytId": "NBwpEId0F1s",
       "noteProductId": "BLHQ-NOTE-INDIAN-NAVY",
       "title": "INS Vikrant, INS Arighaat & Dual Carrier Power: How the Indian Navy Controls the Indian Ocean Chokepoints",
