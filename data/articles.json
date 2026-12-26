@@ -4,9 +4,117 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-26T09:25:37+05:30"
+    "lastUpdated": "2026-12-26T09:43:25+05:30"
   },
   "articles": [
+    {
+      "id": "india-318-gw-non-fossil-energy-overtakes-brazil-rank-3-clean-power",
+      "cover": "/assets/india_solar_318gw.jpg",
+      "series": "Clean Energy",
+      "part": "Green Grid",
+      "category": "Economy",
+      "date": "2026-12-26",
+      "readTime": "6 min read",
+      "featured": true,
+      "ytId": "FerR4ZpRA9Y",
+      "noteProductId": "BLHQ-NOTE-CLEAN-ENERGY-318GW",
+      "title": "India Crosses 318.48 GW Non-Fossil Energy (55.9% Share): Overtaking Brazil to Become World's #3 Clean Power Superpower",
+      "titleHi": "318.48 GW पार! ब्राज़ील को पछाड़कर भारत बना दुनिया का #3 ग्रीन एनर्जी सुपरपावर!",
+      "summary": "Verified December 2026 MNRE & Ministry of Power Year-End analysis: 318.48 GW non-fossil capacity, 225 GW domestic solar manufacturing, 4 lakh MTPA Green Hydrogen, and 271 GW peak demand met with just 0.2% deficit.",
+      "keyStats": [
+        {
+          "label": "Non-Fossil Grid",
+          "value": "318.48 GW (55.9%)"
+        },
+        {
+          "label": "Global Rank",
+          "value": "#3 (Past Brazil)"
+        },
+        {
+          "label": "Solar Mfg.",
+          "value": "~225 GW Capacity"
+        },
+        {
+          "label": "Peak Demand",
+          "value": "271 GW (0.2% Gap)"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Crossing 55.9% Non-Fossil Capacity Years Ahead of Paris NDC",
+          "body": "According to MNRE's December 2026 Year-End Review, India's non-fossil installed capacity surged to 318.48 GW—accounting for 55.9% of total power capacity and lifting India past Brazil into the world's top-3 renewable energy league."
+        },
+        {
+          "heading": "2. From Imported Panels to 225 GW Domestic Solar & Green Hydrogen",
+          "body": "Backed by ₹1.40 Lakh Crore+ in new Inter-State Transmission Systems (ISTS), pumped storage hydro approvals, and 4 lakh+ MTPA Green Hydrogen offtake commitments, India is pairing grid-scale decarbonization with energy independence."
+        }
+      ],
+      "sources": [
+        "MNRE Year-End Review (PIB Dec 2026)",
+        "Ministry of Power Year-End Review (PIB Dec 2026)"
+      ],
+      "poll": {
+        "question": "भारत की ग्रीन एनर्जी क्रांति में सबसे बड़ा गेम-चेंजर कौन सा है?",
+        "options": [
+          "PM सूर्य घर (75 लाख+ घरों पर रूफ़टॉप सोलर)",
+          "318 GW ग्रिड + ग्रीन हाइड्रोजन + बैटरी स्टोरेज"
+        ]
+      }
+    },
+    {
+      "id": "pm-surya-ghar-75-lakh-homes-electricity-amendment-bill-2026",
+      "cover": "/assets/pm_surya_ghar_homes.jpg",
+      "series": "Governance",
+      "part": "Energy Reform",
+      "category": "Economy",
+      "date": "2026-12-26",
+      "readTime": "5 min read",
+      "featured": false,
+      "ytId": "FerR4ZpRA9Y",
+      "noteProductId": "BLHQ-NOTE-CLEAN-ENERGY-318GW",
+      "title": "PM Surya Ghar (75 Lakh+ Homes) & Electricity (Amendment) Bill 2026: How Rooftop Solar and Policy Reforms Deliver Zero-Bill Homes",
+      "titleHi": "PM सूर्य घर (75 लाख+ घर) और इलेक्ट्रिसिटी अमेंडमेंट बिल 2026: ज़ीरो बिजली बिल और पावर सेक्टर सुधार!",
+      "summary": "Inside India's twin power-sector transformation: decentralized citizen-owned rooftop solar under PM Surya Ghar alongside the Electricity (Amendment) Bill 2026 protecting farm subsidies while unlocking cheaper industrial green power.",
+      "keyStats": [
+        {
+          "label": "Rooftop Solar",
+          "value": "75 Lakh+ Homes"
+        },
+        {
+          "label": "Consumer Impact",
+          "value": "₹0 Monthly Bills"
+        },
+        {
+          "label": "Legislative Push",
+          "value": "Electricity Bill 2026"
+        },
+        {
+          "label": "Transport Norm",
+          "value": "CAFE 2027 Notified"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Turning 75 Lakh+ Citizens Into Clean Energy Prosumers",
+          "body": "PM Surya Ghar: Muft Bijli Yojana has scaled beyond 72–75 lakh households by late 2026, slashing monthly household electricity bills to zero while feeding surplus afternoon power back into local distribution grids."
+        },
+        {
+          "heading": "2. Electricity (Amendment) Bill 2026 & CAFE 2027 Norms",
+          "body": "Simultaneously, the Electricity (Amendment) Bill 2026 streamlines cross-subsidies and industrial green procurement while legally shielding agricultural tariffs—complemented by newly notified CAFE 2027 vehicle efficiency norms."
+        }
+      ],
+      "sources": [
+        "PIB India PM Surya Ghar Update (Dec 2026)",
+        "Ministry of Power Legislative Brief"
+      ],
+      "poll": {
+        "question": "क्या आप अपने घर की छत पर सोलर पैनल लगवाना चाहेंगे?",
+        "options": [
+          "हाँ — ज़ीरो बिजली बिल और क्लीन एनर्जी के लिए",
+          "हाँ — अगर सब्सिडी और नेट-मीटरिंग तेज़ी से मिले"
+        ]
+      }
+    },
     {
       "id": "india-brics-2026-chairship-handover-jaipur-china-2027-geopolitics",
       "cover": "/assets/india_brics_multialignment.jpg",
@@ -15,7 +123,7 @@
       "category": "Geopolitics",
       "date": "2026-12-26",
       "readTime": "6 min read",
-      "featured": true,
+      "featured": false,
       "ytId": "7iGv4F4n854",
       "noteProductId": "BLHQ-NOTE-BRICS-MULTIALIGNMENT",
       "title": "India Wraps Up Historic 2026 BRICS Chairship in Jaipur: What China's 2027 Takeover Means for Global Geopolitics",

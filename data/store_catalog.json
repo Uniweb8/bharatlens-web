@@ -60,6 +60,54 @@
   ],
   "products": [
     {
+      "id": "BLHQ-NOTE-CLEAN-ENERGY-318GW",
+      "title": "India's 318 GW Clean Energy (#3 Globally), PM Surya Ghar & Electricity Bill 2026 — Analysis Report PDF",
+      "shortTitle": "318 GW Clean Energy & Electricity Bill 2026 PDF",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "study-note",
+      "priceInr": 29,
+      "mrpInr": 79,
+      "discountPct": 63,
+      "isFree": false,
+      "articleId": "india-318-gw-non-fossil-energy-overtakes-brazil-rank-3-clean-power",
+      "articleIds": [
+        "india-318-gw-non-fossil-energy-overtakes-brazil-rank-3-clean-power",
+        "pm-surya-ghar-75-lakh-homes-electricity-amendment-bill-2026"
+      ],
+      "fileUrl": "/notes/BLHQ-NOTE-CLEAN-ENERGY-318GW.pdf",
+      "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
+      "cover": "/assets/india_solar_318gw.jpg",
+      "includedInTier": "insider",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "deliveryMode": "instant-download",
+      "deliveryLabel": "Instant PDF Download",
+      "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
+      "pages": 3,
+      "fileSizeKb": 146,
+      "badge": "New Energy & Governance Report",
+      "featured": true,
+      "rating": 4.9,
+      "reviewsCount": 24,
+      "summary": "Complete 3-page A4 UPSC GS-III Environment, Energy & Governance Analysis Report covering India's 318.48 GW non-fossil milestone (#3 globally), PM Surya Ghar (75 lakh+ homes), Electricity (Amendment) Bill 2026, Prelims MCQs & Mains prompts.",
+      "highlights": [
+        "Dec 2026 PIB Clean Energy Scorecard (318.48 GW, 55.9% share, 225 GW solar mfg)",
+        "PM Surya Ghar rooftop solar & 271 GW peak grid reliability analysis",
+        "Electricity (Amendment) Bill 2026 & CAFE 2027 decarbonization brief",
+        "3 UPSC Prelims MCQs with Answer Key + 2 GS-III Mains prompts"
+      ],
+      "tags": [
+        "Clean Energy",
+        "Solar",
+        "PM Surya Ghar",
+        "Environment",
+        "Governance",
+        "Electricity Bill 2026",
+        "UPSC GS-III"
+      ]
+    },
+    {
       "id": "BLHQ-NOTE-BRICS-MULTIALIGNMENT",
       "title": "India's 2026 BRICS Chairship Handover & Multi-Alignment Diplomacy — Complete Analysis Report PDF",
       "shortTitle": "BRICS 2026 & Multi-Alignment Analysis Report PDF",
@@ -1333,5 +1381,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-26T09:25:37+05:30"
+  "lastUpdated": "2026-12-26T09:43:25+05:30"
 }
