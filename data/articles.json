@@ -4,9 +4,118 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-26T08:38:03+05:30"
+    "lastUpdated": "2026-12-26T09:00:51+05:30"
   },
   "articles": [
+    {
+      "id": "india-500-billion-electronics-smartphone-export-pli-boom",
+      "cover": "/assets/india_electronics_fab.jpg",
+      "series": "India Economy",
+      "part": "Make in India",
+      "category": "Economy",
+      "date": "2026-12-26",
+      "readTime": "6 min read",
+      "featured": true,
+      "ytId": "emYt1r6Xj9E",
+      "noteProductId": "BLHQ-NOTE-ELECTRONICS-PLI",
+      "title": "India's $500B Electronics Revolution: How PLI Turned a Mobile Importer Into the World's #2 Smartphone Hub",
+      "titleHi": "99.2% मेड-इन-इंडिया! कैसे ₹1.5 लाख करोड़ स्मार्टफोन एक्सपोर्ट ने भारत को बनाया दुनिया का #2 मोबाइल हब?",
+      "summary": "Data-backed deep dive into India's decade-long electronics surge—from 2 factories in 2014 to 200+ units, 99.2% local mobile share, ₹1.5 Lakh Crore+ exports, and NITI Aayog's $500B 2030 roadmap.",
+      "keyStats": [
+        {
+          "label": "Local Mobile Share",
+          "value": "99.2% Made in India"
+        },
+        {
+          "label": "Annual Exports",
+          "value": "₹1.5 Lakh Cr+"
+        },
+        {
+          "label": "2030 Target",
+          "value": "$500 Billion"
+        },
+        {
+          "label": "Global Rank",
+          "value": "#2 Mobile Producer"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. From 78% Import Dependence to 99.2% Domestic Production",
+          "body": "In 2014–15, India had just two mobile phone assembly units and imported nearly four-fifths of its handsets. By 2026, over 200 manufacturing and component units across Tamil Nadu, Karnataka, and Uttar Pradesh produce 99.2% of phones sold domestically while shipping over ₹1.5 Lakh Crore worth of flagship smartphones globally."
+        },
+        {
+          "heading": "2. Why PLI Succeeded Where Old Subsidies Failed",
+          "body": "By tying 4%–6% fiscal incentives strictly to incremental net sales, the Production Linked Incentive scheme attracted Apple's core ecosystem—Foxconn, Tata Electronics, and Pegatron—creating over 12 lakh direct and indirect high-tech jobs and positioning India as the premier China+1 manufacturing destination."
+        }
+      ],
+      "sources": [
+        "MeitY Official Data",
+        "PIB India PLI Brief",
+        "NITI Aayog Electronics Report"
+      ],
+      "poll": {
+        "question": "क्या 2030 तक भारत चीन को पीछे छोड़कर दुनिया का #1 इलेक्ट्रॉनिक्स मैन्युफैक्चरिंग हब बनेगा?",
+        "options": [
+          "हाँ — PLI और सेमीकंडक्टर फ़ैब्स से यह 100% संभव है",
+          "टॉप-2 में मज़बूती से रहेगा, पर कॉम्पोनेंट लोकलाइज़ेशन ज़रूरी है"
+        ]
+      }
+    },
+    {
+      "id": "tata-electronics-foxconn-india-china-plus-one-supply-chain",
+      "cover": "/assets/india_electronics_export.jpg",
+      "series": "India Economy",
+      "part": "Make in India",
+      "category": "Economy",
+      "date": "2026-12-26",
+      "readTime": "5 min read",
+      "featured": false,
+      "ytId": "emYt1r6Xj9E",
+      "noteProductId": "BLHQ-NOTE-ELECTRONICS-PLI",
+      "title": "Inside Tata Electronics & Foxconn India: How Precision Supply Chains Are Moving to Tamil Nadu & Karnataka",
+      "titleHi": "टाटा इलेक्ट्रॉनिक्स और फॉक्सकॉन इंडिया: कैसे तमिलनाडु-कर्नाटक बन रहे हैं एशिया की नई टेक सप्लाई चेन?",
+      "summary": "An industrial geography breakdown of India's southern electronics corridors—from Hosur precision enclosures and Sriperumbudur mega-lines to Devanahalli export hubs and component backward integration.",
+      "keyStats": [
+        {
+          "label": "Anchor Hubs",
+          "value": "TN & Karnataka"
+        },
+        {
+          "label": "Key Champions",
+          "value": "Tata • Foxconn"
+        },
+        {
+          "label": "Next Frontier",
+          "value": "PCBs & Displays"
+        },
+        {
+          "label": "Export Markets",
+          "value": "US, EU & Middle East"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Building Precision Enclosures & Final Assembly at Scale",
+          "body": "India's electronics story is no longer just screwdriver assembly. Tata Electronics' Hosur facility manufactures ultra-precision smartphone enclosures, while Foxconn's Sriperumbudur and Devanahalli mega-campuses integrate high-speed automated lines exporting directly to North America and Europe."
+        },
+        {
+          "heading": "2. Linking Electronics Corridors With Semiconductor ATMP Fabs",
+          "body": "With Tata's Dholera wafer fab and Assam OSAT plant coming online alongside Micron's Sanand facility, India is closing the final loop between finished smartphone assembly and indigenous chip packaging."
+        }
+      ],
+      "sources": [
+        "Ministry of Commerce Export Data",
+        "ICEA Industry Reports"
+      ],
+      "poll": {
+        "question": "भारत के इलेक्ट्रॉनिक्स बूम में सबसे अगला बड़ा कदम क्या होना चाहिए?",
+        "options": [
+          "डिस्प्ले, बैटरी और PCB कॉम्पोनेंट्स का 100% स्वदेशी निर्माण",
+          "एयर-कार्गो और पोर्ट लॉजिस्टिक्स को और तेज़ करना"
+        ]
+      }
+    },
     {
       "id": "isro-chandrayaan-4-moon-sample-return-mission-5-modules-cabinet",
       "cover": "/assets/chandrayaan4.jpg",
@@ -15,7 +124,7 @@
       "category": "Space & ISRO",
       "date": "2026-12-26",
       "readTime": "6 min read",
-      "featured": true,
+      "featured": false,
       "ytId": "dRhYzxK5V3g",
       "noteProductId": "BLHQ-NOTE-CHANDRAYAAN-4",
       "title": "ISRO Chandrayaan-4 Sample Return Mission: Inside India's ₹2,104 Crore Dual-Rocket, 5-Module Return From the Moon",

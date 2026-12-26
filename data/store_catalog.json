@@ -60,6 +60,53 @@
   ],
   "products": [
     {
+      "id": "BLHQ-NOTE-ELECTRONICS-PLI",
+      "title": "India's $500B Electronics & Smartphone Export Revolution (PLI) — Complete Analysis Report PDF",
+      "shortTitle": "$500B Electronics & PLI Analysis Report PDF",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "study-note",
+      "priceInr": 29,
+      "mrpInr": 79,
+      "discountPct": 63,
+      "isFree": false,
+      "articleId": "india-500-billion-electronics-smartphone-export-pli-boom",
+      "articleIds": [
+        "india-500-billion-electronics-smartphone-export-pli-boom",
+        "tata-electronics-foxconn-india-china-plus-one-supply-chain"
+      ],
+      "fileUrl": "/notes/BLHQ-NOTE-ELECTRONICS-PLI.pdf",
+      "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
+      "cover": "/assets/india_electronics_fab.jpg",
+      "includedInTier": "insider",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "deliveryMode": "instant-download",
+      "deliveryLabel": "Instant PDF Download",
+      "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
+      "pages": 3,
+      "fileSizeKb": 145,
+      "badge": "New Economy Report",
+      "featured": true,
+      "rating": 4.9,
+      "reviewsCount": 27,
+      "summary": "Complete 3-page A4 UPSC GS-III Economy Analysis Report covering India's 99.2% Made-in-India mobile shift, ₹1.5 Lakh Cr+ smartphone exports, PLI mechanics, TN/Karnataka hubs, Prelims MCQs & Mains prompts.",
+      "highlights": [
+        "2014 vs. 2026 Electronics & Mobile Manufacturing comparison table",
+        "How PLI outcome-linked incentives attracted Apple, Foxconn & Tata",
+        "Tamil Nadu, Karnataka, UP & Gujarat semiconductor-electronics map",
+        "3 UPSC Prelims MCQs with Answer Key + 2 GS-III Mains prompts"
+      ],
+      "tags": [
+        "Economy",
+        "Make in India",
+        "PLI Scheme",
+        "Electronics",
+        "UPSC GS-III",
+        "Analysis Report"
+      ]
+    },
+    {
       "id": "BLHQ-NOTE-CHANDRAYAAN-4",
       "title": "ISRO Chandrayaan-4 Sample Return & India–Japan LUPEX — Complete Analysis Report PDF",
       "shortTitle": "Chandrayaan-4 & LUPEX Analysis Report PDF",
@@ -1239,5 +1286,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-26T08:38:03+05:30"
+  "lastUpdated": "2026-12-26T09:00:51+05:30"
 }
