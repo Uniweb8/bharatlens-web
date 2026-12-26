@@ -4,9 +4,112 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-26T18:35:39+05:30"
+    "lastUpdated": "2026-12-26T21:29:05+05:30"
   },
   "articles": [
+    {
+      "id": "indiaai-mission-38000-gpus-65-rupees-sovereign-ai-models-2026",
+      "title": "IndiaAI Mission (₹10,300+ Cr): 38,000+ GPUs at ₹65/Hr, EKA-1 & Dhīr Indigenous AI Models",
+      "titleHi": "₹65 घंटे में Supercomputer GPU! भारत के ₹10,300+ करोड़ IndiaAI Mission और स्वदेशी AI मॉडल्स का पूरा विश्लेषण",
+      "category": "Science & Deep Tech",
+      "series": "INDIA POWER • DAY 5",
+      "date": "2026-12-26",
+      "readTime": "6 min read",
+      "cover": "/assets/covers/d5l2_indiaai_gpu_cover.jpg",
+      "summary": "With over 38,000+ high-end GPUs subsidized to just ₹65/hour, indigenous foundation models like EKA-1 and Dhīr, and a Guinness World Record of 2,50,946 AI pledges in 24 hours, India is building the world's most inclusive Sovereign AI stack.",
+      "keyStats": [
+        {
+          "value": "₹65/hr",
+          "label": "Subsidized GPU Compute Cost"
+        },
+        {
+          "value": "38,000+",
+          "label": "High-End GPUs Onboarded (MeitY)"
+        },
+        {
+          "value": "₹10,300+ Cr",
+          "label": "IndiaAI Mission Outlay"
+        },
+        {
+          "value": "2,50,946",
+          "label": "Guinness World Record AI Pledges (24h)"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Democratizing AI Compute: 38,000+ GPUs at ₹65 Per Hour",
+          "body": "Under the Ministry of Electronics and Information Technology (MeitY), the ₹10,300+ crore IndiaAI Mission has fundamentally broken the global hardware monopoly in artificial intelligence. Through the IndiaAI Compute Portal, startups, academic researchers, MSMEs, and college students can rent high-end AI GPUs at a heavily subsidized average rate of ~₹65 per GPU hour—a fraction of global hyperscaler rates—enabling grassroots innovators to train sovereign models at scale."
+        },
+        {
+          "heading": "2. Indigenous Foundation Models: EKA-1, Dhīr, AIKosh & BHASHINI",
+          "body": "Moving beyond foreign API dependency, IndiaAI Innovation Centre has backed homegrown Large Multimodal and Small Language Models engineered specifically for Indian languages and governance. Notable milestones include EKA-1 (Soket Labs) trained heavily on scheduled Indian languages alongside reasoning and code, and Dhīr 2B / 5B (ZenteiQ) designed for secure, offline, on-premise national deployments. Supporting them are AIKosh (a unified national repository of datasets and models) and BHASHINI for real-time voice-and-text translation across Indian tongues."
+        },
+        {
+          "heading": "3. Guinness World Record: 2,50,946 AI Responsibility Pledges in 24 Hours",
+          "body": "During the India AI Impact Summit, India entered the Guinness World Records for the 'Most pledges received for an AI responsibility campaign in 24 hours'—logging 2,50,946 verified citizen pledges against an initial goal of 5,000 (a 50× surge). Conducted via aipledge.indiaai.gov.in with Intel India, the campaign cemented India's leadership in ethical, safe, inclusive, and human-centric AI governance."
+        },
+        {
+          "heading": "4. Strategic & UPSC GS-III Significance: Sovereign Digital Public Infrastructure",
+          "body": "Just as UPI and Aadhaar revolutionized digital payments and identity, IndiaAI applies the Digital Public Infrastructure (DPI) philosophy to artificial intelligence—combining affordable public-private compute, open national datasets (AIKosh), multilingual voice bridges (BHASHINI), and safe AI standards to position India as the Global South's premier AI powerhouse."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Ministry of Electronics & IT (MeitY) 2026",
+        "IndiaAI Mission Official Compute Portal (indiaai.gov.in)",
+        "Guinness World Records — India AI Impact Summit AI Responsibility Campaign"
+      ],
+      "noteId": "note-d5l2-indiaai-mission-38000-gpus-sovereign-ai-2026",
+      "featured": true
+    },
+    {
+      "id": "vadhavan-deep-water-mega-port-76220-crore-top-10-world-ports",
+      "title": "₹76,220 Crore Vadhavan Mega Port: How Maharashtra's 20m Deep-Draft Hub Enters the World's Top 10",
+      "titleHi": "₹76,220 करोड़ का Vadhavan Mega Port: दुनिया के टॉप-10 बंदरगाहों में भारत की धमाकेदार एंट्री",
+      "category": "Economy & Geopolitics",
+      "series": "INDIA POWER • DAY 5",
+      "date": "2026-12-26",
+      "readTime": "5 min read",
+      "cover": "/assets/covers/d5l2_vadhavan_port_cover.jpg",
+      "summary": "With a 20-meter natural deep draft, 23.2 million TEU container capacity, and direct integration into IMEC and INSTC corridors, the ₹76,220 crore Vadhavan Port in Palghar, Maharashtra is engineered to vault India into the world's Top 10 container ports.",
+      "keyStats": [
+        {
+          "value": "₹76,220 Cr",
+          "label": "Total Approved Project Cost"
+        },
+        {
+          "value": "23.2M TEU",
+          "label": "Annual Container Capacity"
+        },
+        {
+          "value": "298 MMT",
+          "label": "Total Annual Cargo Capacity"
+        },
+        {
+          "value": "Top 10",
+          "label": "Projected Global Port Ranking"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. All-Weather 20-Meter Natural Draft for Ultra-Large Vessels",
+          "body": "Located near Dahanu in Maharashtra's Palghar district and executed by Vadhavan Port Project Limited (VPPL—a 74:26 joint venture of JNPA and Maharashtra Maritime Board), Vadhavan Port boasts a rare ~20-meter natural sea draft. This allows the world's largest mainline container mother ships to dock directly in India without transshipment delays at foreign hubs like Colombo or Singapore."
+        },
+        {
+          "heading": "2. Scale of Engineering: 9 Terminals & 10.14 km Offshore Breakwater",
+          "body": "Engineered for 298 million metric tonnes (MMT) of annual cargo and 23.2 million TEUs of container throughput, Vadhavan will feature 9 dedicated 1,000-meter container terminals, 4 multipurpose berths, 4 liquid cargo berths, a Ro-Ro berth, and a dedicated Coast Guard berth—reclaiming ~1,448 hectares from the sea protected by a 10.14 km offshore breakwater."
+        },
+        {
+          "heading": "3. Geopolitical Force Multiplier: IMEC & INSTC Gateway",
+          "body": "Strategically positioned on India's western seaboard with seamless rail and highway connectivity to the Dedicated Freight Corridor (DFC), Vadhavan will anchor India's trade flows along both the India–Middle East–Europe Economic Corridor (IMEC) and the International North-South Transport Corridor (INSTC), cutting EXIM logistics costs and propelling India's maritime economy."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Ministry of Ports, Shipping & Waterways",
+        "Jawaharlal Nehru Port Authority (JNPA) / Vadhavan Port Project Limited (VPPL)"
+      ],
+      "noteId": "note-d5l2-indiaai-mission-38000-gpus-sovereign-ai-2026",
+      "featured": false
+    },
     {
       "id": "india-first-hydrogen-train-jind-sonipat-2400kw-net-zero-rail",
       "title": "India's First Hydrogen Train (2,400 kW, 110 km/h): Engineering, Jind H₂ Plant & Net-Zero 2030 Blueprint",
@@ -59,7 +162,7 @@
         "Petroleum and Explosives Safety Organisation (PESO) Safety Certification"
       ],
       "noteId": "note-d5l1-hydrogen-train-net-zero-rail-2026",
-      "featured": true
+      "featured": false
     },
     {
       "id": "national-green-hydrogen-mission-railways-kavach-4-capex-2026",

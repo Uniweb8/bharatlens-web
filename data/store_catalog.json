@@ -60,6 +60,37 @@
   ],
   "products": [
     {
+      "id": "note-d5l2-indiaai-mission-38000-gpus-sovereign-ai-2026",
+      "title": "IndiaAI Mission (38,000+ GPUs @ ₹65/hr) & Vadhavan ₹76,220 Cr Mega Port — Analysis Report (2026)",
+      "titleHi": "IndiaAI Mission (₹65/hr GPU) व Vadhavan ₹76,220 Cr मेगा पोर्ट — संपूर्ण विश्लेषण रिपोर्ट",
+      "category": "Science & Deep Tech",
+      "type": "Soft Digital PDF",
+      "price": 29,
+      "mrp": 99,
+      "pages": "6 Pages • A4 Exam & Research Grade",
+      "file": "/notes/BharatLens_D5L2_IndiaAI_Mission_Vadhavan_Port_Report_2026.pdf",
+      "articleId": "indiaai-mission-38000-gpus-65-rupees-sovereign-ai-models-2026",
+      "date": "2026-12-26",
+      "keywords": [
+        "indiaai mission",
+        "gpu 65 rupees",
+        "38000 gpus",
+        "eka-1",
+        "dhir ai",
+        "aikosh",
+        "bhashini",
+        "guinness world record ai",
+        "meity",
+        "sovereign ai",
+        "vadhavan port",
+        "76220 crore",
+        "imec",
+        "instc",
+        "upsc gs3"
+      ],
+      "summary": "PIB-verified 2026 strategic dossier covering IndiaAI Mission's ₹10,300+ Cr outlay, 38,000+ GPUs at ₹65/hr, indigenous AI models (EKA-1, Dhīr, AIKosh, BHASHINI), 2,50,946 Guinness World Record AI pledges, plus Maharashtra's ₹76,220 Cr Vadhavan Deep-Water Mega Port."
+    },
+    {
       "id": "note-d5l1-hydrogen-train-net-zero-rail-2026",
       "title": "India's First Hydrogen Train & Green Rail Net-Zero 2030 — Complete Analysis Report (2026)",
       "titleHi": "भारत की पहली हाइड्रोजन ट्रेन (2,400 kW) व ग्रीन रेलवे 2030 — संपूर्ण विश्लेषण रिपोर्ट",
@@ -1412,5 +1443,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-26T18:35:39+05:30"
+  "lastUpdated": "2026-12-26T21:29:05+05:30"
 }
