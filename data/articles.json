@@ -4,9 +4,118 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-26T09:00:51+05:30"
+    "lastUpdated": "2026-12-26T09:25:37+05:30"
   },
   "articles": [
+    {
+      "id": "india-brics-2026-chairship-handover-jaipur-china-2027-geopolitics",
+      "cover": "/assets/india_brics_multialignment.jpg",
+      "series": "Geopolitics",
+      "part": "Global Diplomacy",
+      "category": "Geopolitics",
+      "date": "2026-12-26",
+      "readTime": "6 min read",
+      "featured": true,
+      "ytId": "7iGv4F4n854",
+      "noteProductId": "BLHQ-NOTE-BRICS-MULTIALIGNMENT",
+      "title": "India Wraps Up Historic 2026 BRICS Chairship in Jaipur: What China's 2027 Takeover Means for Global Geopolitics",
+      "titleHi": "जयपुर में भारत की ऐतिहासिक BRICS 2026 अध्यक्षता पूरी — अब 2027 में चीन की कमान और भारत की कूटनीति!",
+      "summary": "Complete GS-II International Relations analysis of India's December 19–20, 2026 Jaipur BRICS Sherpas Meet, its Global South resilience agenda, and how New Delhi balances BRICS with QUAD and IMEC.",
+      "keyStats": [
+        {
+          "label": "Jaipur Meet",
+          "value": "19–20 Dec 2026"
+        },
+        {
+          "label": "2027 Chair",
+          "value": "Handover to China"
+        },
+        {
+          "label": "Core Focus",
+          "value": "Food & Energy Security"
+        },
+        {
+          "label": "Doctrine",
+          "value": "Multi-Alignment"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. From New Delhi Summit to Jaipur Handover",
+          "body": "Hosting the Fourth Meeting of BRICS Sherpas and Sous-Sherpas in Jaipur on 19–20 December 2026, India formally concluded its 2026 BRICS Chairship under the theme 'Building for Resilience, Innovation, Cooperation and Sustainability' and passed the gavel to China for 2027."
+        },
+        {
+          "heading": "2. Keeping BRICS Balanced & Global-South Focused",
+          "body": "Throughout 2026, India steered BRICS away from rigid anti-Western confrontation toward practical priorities—food security, energy affordability, and resilient supply chains—cementing its unique stature as the bridge between the Global South and Western economies."
+        }
+      ],
+      "sources": [
+        "MEA India Official Release (Dec 2026)",
+        "The Hindu Diplomatic Desk",
+        "PIB India"
+      ],
+      "poll": {
+        "question": "भारत की विदेश नीति के लिए सबसे कारगर रणनीति कौन सी है?",
+        "options": [
+          "BRICS और QUAD दोनों के साथ स्मार्ट मल्टी-अलाइनमेंट",
+          "किसी एक रणनीतिक ब्लॉक पर ज़्यादा फ़ोकस"
+        ]
+      }
+    },
+    {
+      "id": "india-multi-alignment-quad-brics-imec-russia-80-years-2027",
+      "cover": "/assets/india_quad_imec_bridge.jpg",
+      "series": "Geopolitics",
+      "part": "Global Diplomacy",
+      "category": "Geopolitics",
+      "date": "2026-12-26",
+      "readTime": "5 min read",
+      "featured": false,
+      "ytId": "7iGv4F4n854",
+      "noteProductId": "BLHQ-NOTE-BRICS-MULTIALIGNMENT",
+      "title": "QUAD, BRICS, IMEC & 80 Years of India–Russia Ties: Inside New Delhi's 2027 Multi-Alignment Playbook",
+      "titleHi": "QUAD, BRICS, IMEC और भारत–रूस के 80 साल: 2027 में कैसे नई विश्व व्यवस्था तय करेगा भारत?",
+      "summary": "Why India's Strategic Autonomy lets New Delhi co-lead Indo-Pacific security with US/Japan/Australia, deepen 80-year energy & B2B ties with Russia, and scale the India–Middle East–Europe Economic Corridor.",
+      "keyStats": [
+        {
+          "label": "Indo-Pacific",
+          "value": "QUAD Security"
+        },
+        {
+          "label": "Trade Corridor",
+          "value": "IMEC & FTAs"
+        },
+        {
+          "label": "India–Russia",
+          "value": "80 Years (2027)"
+        },
+        {
+          "label": "Global Role",
+          "value": "Diplomatic Bridge"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "1. Active Multi-Alignment Over Passive Neutrality",
+          "body": "Modern Indian diplomacy does not sit on the sidelines. In late December 2026, New Delhi simultaneously wrapped up BRICS leadership, advanced preparations for 80 years of India–Russia diplomatic ties in 2027, and accelerated trade and technology corridors with Europe, West Asia, and QUAD partners."
+        },
+        {
+          "heading": "2. Why Global Capitals Need India's Balancing Pole",
+          "body": "With resilient merchandise exports, strong RBI external buffers, and independent strategic decision-making, India enters 2027 as the pivotal swing power shaping global trade, energy, and digital governance."
+        }
+      ],
+      "sources": [
+        "MEA & RBI External Sector Briefs (Dec 2026)",
+        "Global Technology Summit Analysis"
+      ],
+      "poll": {
+        "question": "2027 में भारत की सबसे बड़ी कूटनीतिक प्राथमिकता क्या होनी चाहिए?",
+        "options": [
+          "IMEC ट्रेड कॉरिडोर और यूरोप-US-रूस के साथ आर्थिक विस्तार",
+          "ग्लोबल साउथ नेतृत्व और UNSC सुधार मुहिम तेज़ करना"
+        ]
+      }
+    },
     {
       "id": "india-500-billion-electronics-smartphone-export-pli-boom",
       "cover": "/assets/india_electronics_fab.jpg",
@@ -15,7 +124,7 @@
       "category": "Economy",
       "date": "2026-12-26",
       "readTime": "6 min read",
-      "featured": true,
+      "featured": false,
       "ytId": "emYt1r6Xj9E",
       "noteProductId": "BLHQ-NOTE-ELECTRONICS-PLI",
       "title": "India's $500B Electronics Revolution: How PLI Turned a Mobile Importer Into the World's #2 Smartphone Hub",

@@ -60,6 +60,53 @@
   ],
   "products": [
     {
+      "id": "BLHQ-NOTE-BRICS-MULTIALIGNMENT",
+      "title": "India's 2026 BRICS Chairship Handover & Multi-Alignment Diplomacy — Complete Analysis Report PDF",
+      "shortTitle": "BRICS 2026 & Multi-Alignment Analysis Report PDF",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "study-note",
+      "priceInr": 29,
+      "mrpInr": 79,
+      "discountPct": 63,
+      "isFree": false,
+      "articleId": "india-brics-2026-chairship-handover-jaipur-china-2027-geopolitics",
+      "articleIds": [
+        "india-brics-2026-chairship-handover-jaipur-china-2027-geopolitics",
+        "india-multi-alignment-quad-brics-imec-russia-80-years-2027"
+      ],
+      "fileUrl": "/notes/BLHQ-NOTE-BRICS-MULTIALIGNMENT.pdf",
+      "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
+      "cover": "/assets/india_brics_multialignment.jpg",
+      "includedInTier": "insider",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "deliveryMode": "instant-download",
+      "deliveryLabel": "Instant PDF Download",
+      "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
+      "pages": 3,
+      "fileSizeKb": 146,
+      "badge": "New Geopolitics Report",
+      "featured": true,
+      "rating": 4.9,
+      "reviewsCount": 26,
+      "summary": "Complete 3-page A4 UPSC GS-II International Relations Analysis Report covering India's Dec 2026 Jaipur BRICS handover to China, Multi-Alignment (BRICS + QUAD + IMEC), 80 years of India–Russia ties, Prelims MCQs & Mains prompts.",
+      "highlights": [
+        "Jaipur Dec 2026 BRICS Sherpa Meet & 2027 China handover briefing table",
+        "Multi-Alignment vs. Non-Alignment conceptual framework for UPSC GS-II",
+        "4-Pillar Global Architecture: BRICS, QUAD, IMEC & India–Russia 80 Years",
+        "3 UPSC Prelims MCQs with Answer Key + 2 GS-II Mains prompts"
+      ],
+      "tags": [
+        "Geopolitics",
+        "BRICS 2026",
+        "QUAD",
+        "Multi-Alignment",
+        "UPSC GS-II",
+        "Analysis Report"
+      ]
+    },
+    {
       "id": "BLHQ-NOTE-ELECTRONICS-PLI",
       "title": "India's $500B Electronics & Smartphone Export Revolution (PLI) — Complete Analysis Report PDF",
       "shortTitle": "$500B Electronics & PLI Analysis Report PDF",
@@ -1286,5 +1333,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-26T09:00:51+05:30"
+  "lastUpdated": "2026-12-26T09:25:37+05:30"
 }

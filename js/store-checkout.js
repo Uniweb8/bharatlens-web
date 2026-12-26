@@ -350,13 +350,21 @@
         '</div>' +
 
         '<div class="fk-search-bar">' +
-          '<input id="store-search-input" type="search" value="' + U.esc(state.searchQuery) + '" placeholder="Search for Analysis Reports, Software Kits, Printed Dossiers, Web Services..." oninput="BLStore.setSearch(this.value)" />' +
+          '<input id="store-search-input" type="search" value="' + U.esc(state.searchQuery) + '" placeholder="Search Notes & Reports by keyword (e.g. BRICS, ISRO, DRDO, UPI, Economy, UPSC, GS-II, GS-III)..." oninput="BLStore.setSearch(this.value)" />' +
           '<select id="store-sort-select" class="store-sort-select" onchange="BLStore.setSort(this.value)" style="padding:10px 12px;border-radius:4px;">' +
             '<option value="featured"' + (state.sortBy === 'featured' ? ' selected' : '') + '>Sort: Featured</option>' +
             '<option value="price-asc"' + (state.sortBy === 'price-asc' ? ' selected' : '') + '>Price: Low to High</option>' +
             '<option value="price-desc"' + (state.sortBy === 'price-desc' ? ' selected' : '') + '>Price: High to Low</option>' +
           '</select>' +
           '<button type="button" class="fk-btn-prev" onclick="BLStore.openProductPreview(\'BLHQ-FREE-SAMPLE\')">👁 2-Page Free Sample</button>' +
+        '</div>' +
+        '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center;">' +
+          '<span style="font-size:12px;font-weight:700;color:#64748B;margin-right:4px;">Quick Topics:</span>' +
+          ['All', 'Geopolitics', 'Economy', 'ISRO', 'DRDO', 'UPSC', 'PLI', 'Free'].map(function (kw) {
+            var qv = kw === 'All' ? '' : kw;
+            var isAct = (state.searchQuery || '').toLowerCase() === qv.toLowerCase();
+            return '<button type="button" style="padding:4px 10px;border-radius:99px;font-size:12px;font-weight:700;cursor:pointer;border:1px solid ' + (isAct ? '#0B5ED7' : '#CBD5E1') + ';background:' + (isAct ? '#0B5ED7' : '#F8FAFC') + ';color:' + (isAct ? '#fff' : '#334155') + ';" onclick="var inp=document.getElementById(\'store-search-input\');if(inp)inp.value=\'' + qv + '\';BLStore.setSearch(\'' + qv + '\');">' + kw + '</button>';
+          }).join('') +
         '</div>' +
       '</section>' +
 
@@ -379,10 +387,18 @@
     if (!grid) return;
 
     const q = state.searchQuery.toLowerCase().trim();
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
     let list = state.products.filter(function (p) {
       const catOk = state.activeCategory === 'all' || p.category === state.activeCategory;
-      const qOk = !q || (p.title + ' ' + p.summary + ' ' + p.categoryName + ' ' + p.format + ' ' + p.tags.join(' ')).toLowerCase().includes(q);
-      return catOk && qOk;
+      if (!tokens.length) return catOk;
+      const hay = (
+        (p.id || '') + ' ' + (p.title || '') + ' ' + (p.shortTitle || '') + ' ' +
+        (p.summary || '') + ' ' + (p.categoryName || '') + ' ' + (p.format || '') + ' ' +
+        (p.badge || '') + ' ' + (p.tags || []).join(' ') + ' ' + (p.highlights || []).join(' ') + ' ' +
+        (Array.isArray(p.articleIds) ? p.articleIds.join(' ') : (p.articleId || '')) + ' ' +
+        (p.isFree ? 'free sample' : '')
+      ).toLowerCase();
+      return catOk && tokens.every(function (t) { return hay.includes(t); });
     });
 
     if (state.sortBy === 'price-asc') {
