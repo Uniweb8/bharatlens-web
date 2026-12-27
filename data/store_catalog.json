@@ -9,7 +9,7 @@
     "currencySymbol": "₹",
     "supportEmail": "contact@bharatlenshq.com",
     "copyrightNotice": "© 2026 BharatLens HQ (https://bharatlenshq.com) — Protected under Indian Copyright Act, 1957",
-    "lastUpdated": "2026-12-25T14:00:00+05:30"
+    "lastUpdated": "2026-12-27T08:15:00+05:30"
   },
   "shippingPolicy": {
     "appliesToCategory": "hard-copy",
@@ -59,6 +59,37 @@
     }
   ],
   "products": [
+    {
+      "id": "note-starter-india-2026-quick-sheet-inr5",
+      "title": "India 2026 Strategic Quick-Sheet — 1-Page Executive Cheat-Sheet (Starter Edition)",
+      "titleHi": "भारत 2026 स्ट्रैटेजिक क्विक-शीट — 1-पेज एग्जीक्यूटिव चीट-शीट (₹5 स्टार्टर एडिशन)",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "Soft Digital PDF",
+      "price": 5,
+      "priceInr": 5,
+      "mrp": 29,
+      "mrpInr": 29,
+      "badge": "₹5 Starter Offer",
+      "pages": "1 Page • A4 Executive Cheat-Sheet",
+      "file": "/notes/BharatLens_India_2026_Executive_Quick_Sheet_INR5.pdf",
+      "fileUrl": "/notes/BharatLens_India_2026_Executive_Quick_Sheet_INR5.pdf",
+      "cover": "/assets/covers/d5l3_ganga_expressway_cover.jpg",
+      "date": "2026-12-27",
+      "keywords": [
+        "india 2026",
+        "quick sheet",
+        "cheat sheet",
+        "5 rupees",
+        "starter",
+        "ganga expressway",
+        "indiaai",
+        "bullet train",
+        "kusha",
+        "bas 2035"
+      ],
+      "summary": "Crisp 1-page Economist-style executive cheat-sheet summarizing India's top 8 flagship 2026 programs (Ganga Expressway, IndiaAI GPUs, Biopharma SHAKTI, Vadhavan Port, Bullet Train, Project Kusha, Hydrogen Train & BAS-2035) with dual INR/USD data."
+    },
     {
       "id": "note-d5l3-ganga-expressway-biopharma-shakti-2026",
       "title": "Ganga Expressway ($4.3B / IAF Runway) & Biopharma SHAKTI ($1.2B) — Global Intelligence Dossier #06",
