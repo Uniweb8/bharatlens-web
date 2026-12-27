@@ -61,6 +61,36 @@
   ],
   "products": [
     {
+      "id": "note-d6l3-jewar-airport-bharat-6g-vision-2026",
+      "title": "Jewar $3.5B 6-Runway Mega Airport & Bharat 6G Patent Push — Global Intelligence Dossier #09",
+      "titleHi": "जेवर ₹29,560 Cr मेगा एयरपोर्ट व Bharat 6G विज़न — ग्लोबल डोसियर #09",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "Soft Digital PDF",
+      "price": 19,
+      "priceInr": 19,
+      "mrp": 99,
+      "mrpInr": 99,
+      "badge": "🔥 35% OFF Launch Offer",
+      "pages": "6 Pages • Global Research Dossier",
+      "file": "/notes/BharatLens_D6L3_Jewar_Airport_Bharat_6G_Vision_2026.pdf",
+      "fileUrl": "/notes/BharatLens_D6L3_Jewar_Airport_Bharat_6G_Vision_2026.pdf",
+      "cover": "/assets/covers/d6l3_jewar_airport_cover.jpg",
+      "articleId": "noida-international-airport-jewar-29560-crore-6-runways-mega-hub-2026",
+      "date": "2026-12-27",
+      "keywords": [
+        "jewar airport",
+        "noida international airport",
+        "29560 crore",
+        "6 runways",
+        "70 million passengers",
+        "bharat 6g vision",
+        "6g patents india",
+        "satellite internet ntn"
+      ],
+      "summary": "6-page Economist/McKinsey-grade international research dossier analyzing Noida International Airport (Jewar) 6-runway hub and India's Bharat 6G Vision targeting 10% global 6G patents & satellite NTN."
+    },
+    {
       "id": "bl-starter-trial-inr1",
       "category": "soft-digital",
       "badge": "₹1 READER TRIAL • INSTANT PDF",
@@ -1684,5 +1714,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-27T10:44:38+05:30"
+  "lastUpdated": "2026-12-27T11:27:35+05:30"
 }

@@ -4,9 +4,97 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-27T10:44:38+05:30"
+    "lastUpdated": "2026-12-27T11:27:35+05:30"
   },
   "articles": [
+    {
+      "id": "noida-international-airport-jewar-29560-crore-6-runways-mega-hub-2026",
+      "title": "Noida International Airport (Jewar) ₹29,560 Cr ($3.5B) Mega Hub: Inside India's 6-Runway, 70M-Passenger Aviation Gateway",
+      "titleHi": "Noida International Airport (Jewar) — Global Aviation Hub Analysis",
+      "category": "Infrastructure & Aviation",
+      "series": "India Infrastructure Intelligence",
+      "date": "2026-12-27",
+      "readTime": "6 min read",
+      "cover": "/assets/covers/d6l3_jewar_airport_cover.jpg",
+      "summary": "Inaugurated on March 28, 2026 with commercial flights launching June 15, 2026, Noida International Airport (Jewar) debuts with 12M passenger capacity and scales to 6 runways and 70M+ passengers/year.",
+      "keyStats": [
+        {
+          "value": "₹29,560 Cr",
+          "label": "~$3.5B Master Plan"
+        },
+        {
+          "value": "6 Runways",
+          "label": "Multi-Hub Design"
+        },
+        {
+          "value": "70M+ Pax",
+          "label": "Ultimate Capacity/Yr"
+        },
+        {
+          "value": "June 2026",
+          "label": "Commercial Launch"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Transforming Delhi NCR Into a Dual-Airport Global Hub",
+          "body": "With India's airlines holding over 1,000 aircraft on order, Jewar relieves slot congestion at Delhi's IGI Airport and positions North India to capture Europe–Asia long-haul transit traffic."
+        },
+        {
+          "heading": "Multi-Modal Cargo & Industrial Corridor Integration",
+          "body": "Directly linked to the Yamuna Expressway and planned high-speed rail corridors, Jewar's integrated air-cargo and MRO hub accelerates electronics, pharmaceutical, and manufacturing exports across Uttar Pradesh."
+        }
+      ],
+      "sources": [
+        "PIB India (2026)",
+        "Ministry of Civil Aviation (MoCA)"
+      ],
+      "featured": true
+    },
+    {
+      "id": "bharat-6g-vision-india-10-percent-global-patents-satellite-ntn-2026",
+      "title": "Bharat 6G Vision: How India Is Targeting 10% of Global 6G Patents, Terahertz Testbeds & Satellite Internet by 2030",
+      "titleHi": "Bharat 6G Vision — Global Telecom Standards & Satellite NTN Analysis",
+      "category": "Science & Deep Tech",
+      "series": "Global Tech Intelligence",
+      "date": "2026-12-27",
+      "readTime": "5 min read",
+      "cover": "/assets/covers/d6l3_bharat_6g_vision_cover.jpg",
+      "summary": "Led by the Department of Telecommunications and the Bharat 6G Alliance, India is advancing Terahertz (THz) testbeds, ITU/3GPP standard submissions, and hybrid satellite-terrestrial Non-Terrestrial Networks (NTN).",
+      "keyStats": [
+        {
+          "value": "10%+",
+          "label": "Global 6G Patent Goal"
+        },
+        {
+          "value": "THz Band",
+          "label": "Indigenous Testbeds"
+        },
+        {
+          "value": "NTN Sat",
+          "label": "Ubiquitous Coverage"
+        },
+        {
+          "value": "2030",
+          "label": "Target Commercial Rollout"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "From Telecom Adopter to Global Standard-Setter",
+          "body": "Funded through the Telecom Technology Development Fund (TTDF) and driven by IITs and domestic startups within the Bharat 6G Alliance, India is actively contributing Ubiquitous Connectivity frameworks to ITU and 3GPP."
+        },
+        {
+          "heading": "Fusing Terrestrial Networks With Satellite Constellations",
+          "body": "Hybrid 5G/6G Non-Terrestrial Networks (NTN) bridge rural, mountainous, and maritime dead zones where traditional fiber and tower rollouts remain uneconomical."
+        }
+      ],
+      "sources": [
+        "Department of Telecommunications (DoT)",
+        "Bharat 6G Alliance / PIB (2026)"
+      ],
+      "featured": false
+    },
     {
       "id": "india-34300-crore-national-critical-mineral-mission-lithium-rare-earths-2026",
       "title": "India's ₹34,300 Cr ($4.1B) National Critical Mineral Mission: Breaking China's 85% Battery & Rare-Earth Monopoly",
@@ -49,7 +137,7 @@
         "PIB India (2025–2026)",
         "Ministry of Mines, Government of India"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "india-green-hydrogen-export-hubs-kandla-paradip-tuticorin-5mmt-2026",
