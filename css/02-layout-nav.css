@@ -212,33 +212,26 @@
 }
 
 .brand-mark {
-  width: 38px;
-  height: 38px;
+  width: 40px;
+  height: 40px;
   border-radius: 10px;
-  background: var(--navy);
-  color: #FFFFFF;
-  font-family: var(--font-sans);
-  font-size: 0.96rem;
-  font-weight: 800;
-  letter-spacing: 0.03em;
+  background: #FFFFFF;
   display: flex;
   align-items: center;
   justify-content: center;
   position: relative;
-  border: 1px solid rgba(11, 37, 69, 0.15);
-  box-shadow: 0 2px 8px rgba(11, 37, 69, 0.16);
+  overflow: hidden;
+  padding: 2px;
+  border: 1px solid rgba(11, 37, 69, 0.12);
+  box-shadow: 0 2px 8px rgba(11, 37, 69, 0.10);
   flex-shrink: 0;
 }
 
-.brand-mark::after {
-  content: '';
-  position: absolute;
-  bottom: 4px;
-  right: 4px;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--gold-bright);
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .brand-text {

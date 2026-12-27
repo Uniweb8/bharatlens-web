@@ -1462,7 +1462,7 @@
       currency: 'INR',
       name: state.paymentConfig.merchantName || 'BharatLens HQ Store',
       description: ctx.item.shortTitle || ctx.item.title,
-      image: 'https://bharatlenshq.com/assets/icon-192.png',
+      image: 'https://bharatlenshq.com/assets/icon-512.png?v=6',
       prefill: {
         name: ctx.customerName || 'BharatLens Reader',
         email: ctx.customerEmail || 'reader@bharatlenshq.com',

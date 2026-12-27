@@ -1,26 +1,35 @@
 {
-  "name": "Bharat Lens — India Deep Analysis",
-  "short_name": "Bharat Lens",
-  "description": "Verified deep-dive analytical reports on India's Space (ISRO), Defense (DRDO), Economy & Geopolitics.",
+  "name": "BharatLens HQ — International News & Strategic Intelligence",
+  "short_name": "BharatLens HQ",
+  "description": "Independent international news, India geopolitics, defense, aerospace, global economy & BharatLens HQ Store.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#070D19",
-  "theme_color": "#070D19",
-  "categories": ["news", "education"],
+  "background_color": "#FFFFFF",
+  "theme_color": "#0B2545",
+  "categories": [
+    "news",
+    "education"
+  ],
   "icons": [
     {
-      "src": "/assets/icon-192.png",
+      "src": "/assets/icon-192.png?v=6",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "/assets/icon-512.png",
+      "src": "/assets/icon-512.png?v=6",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-maskable-512.png?v=6",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

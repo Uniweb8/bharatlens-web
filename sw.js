@@ -1,10 +1,10 @@
-const CACHE_NAME = 'bharat-lens-hq-pwa-v2.3';
+const CACHE_NAME = 'bharat-lens-hq-pwa-v3.0';
 const CORE_ASSETS = [
   '/',
   '/index.html',
   '/manifest.json',
   '/css/01-tokens.css?v=2.0',
-  '/css/02-layout-nav.css?v=2.0',
+  '/css/02-layout-nav.css?v=2.3',
   '/css/03-editorial.css?v=2.0',
   '/css/04-store-commerce.css?v=2.0',
   '/css/05-auth-membership.css?v=2.0',
@@ -13,7 +13,11 @@ const CORE_ASSETS = [
   '/data/store_catalog.json',
   '/data/payment_config.json',
   '/assets/icon-192.png',
-  '/assets/icon-512.png'
+  '/assets/icon-512.png',
+  '/assets/icon-maskable-512.png',
+  '/assets/apple-touch-icon.png',
+  '/assets/favicon-48.png',
+  '/favicon.ico'
 ];
 
 self.addEventListener('install', (event) => {
