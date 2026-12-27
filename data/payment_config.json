@@ -1,9 +1,9 @@
 {
   "gateway": "razorpay",
-  "mode": "test",
-  "razorpayKeyId": "rzp_test_UGFCjG8xJFXZZT",
+  "mode": "live",
+  "razorpayKeyId": "rzp_live_UGujZ0eg5rS85P",
   "merchantName": "BharatLens HQ Store",
-  "merchantDescription": "Official Digital Notes, Software, Hard Copy Prints & Memberships",
+  "merchantDescription": "Official Digital Intelligence Reports, Cheat-Sheets & Memberships",
   "currency": "INR",
   "supportEmail": "contact@bharatlenshq.com",
   "themeColor": "#0B2545",

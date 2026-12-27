@@ -938,8 +938,22 @@
       return;
     }
 
-    // Paid Store items & Memberships enforce Seamless Auth Gate (Donations allow guest OR logged-in)
-    if (orderType !== 'donation' && window.BLAuth && typeof window.BLAuth.requireAuthForCheckout === 'function') {
+    // 1-CLICK ZERO-FRICTION DIGITAL CHECKOUT (27 Dec 2026):
+    // Digital PDFs & Software NEVER block buyers with a forced Sign-In wall or extra modal!
+    // If logged in, we silently attach their account; if guest, instant Razorpay UPI -> instant PDF download!
+    const isInstantDigital = orderType === 'store' && !item.requiresShipping && !item.requiresBrief;
+    if (isInstantDigital) {
+      const rzpStatus = getRazorpayKeyStatus();
+      if (rzpStatus.ready && typeof window.Razorpay === 'function') {
+        launchInstantDigitalRazorpay(item, orderType);
+        return;
+      }
+      renderCheckoutModal(item, orderType);
+      return;
+    }
+
+    // Memberships enforce Seamless Auth Gate so tier unlocks persist across devices
+    if (orderType === 'membership' && window.BLAuth && typeof window.BLAuth.requireAuthForCheckout === 'function') {
       const ok = window.BLAuth.requireAuthForCheckout(function () {
         renderCheckoutModal(item, orderType);
       });
@@ -948,6 +962,39 @@
     }
 
     renderCheckoutModal(item, orderType);
+  }
+
+  function launchInstantDigitalRazorpay(item, orderType) {
+    const authUser = window.BLAuth && window.BLAuth.getUser ? window.BLAuth.getUser() : null;
+    const authProfile = window.BLAuth && window.BLAuth.getProfile ? window.BLAuth.getProfile() : null;
+    const subtotal = Number(item.priceInr !== undefined ? item.priceInr : (item.price || 0)) || 0;
+    const discountPct = orderType === 'store' ? getMemberDiscountPct(item) : 0;
+    const discountInr = Math.round((subtotal * discountPct) / 100);
+    const totalInr = Math.max(1, subtotal - discountInr);
+    const custName = (authProfile && authProfile.name) || (authUser && authUser.displayName) || 'BharatLens Reader';
+    const custEmail = (authUser && authUser.email) || '';
+    const custPhone10 = (authProfile && authProfile.phone10) || '';
+
+    state.activeCheckoutContext = {
+      item: item,
+      orderType: orderType,
+      subtotalInr: subtotal,
+      discountPct: discountPct,
+      discountInr: discountInr,
+      shippingInr: 0,
+      totalInr: totalInr,
+      customerName: custName,
+      customerEmail: custEmail,
+      customerPhone10: custPhone10
+    };
+    track('checkout_started', {
+      productId: item.id,
+      productTitle: item.shortTitle || item.title,
+      category: item.categoryName || orderType,
+      amountInr: totalInr,
+      email: custEmail
+    });
+    executeRazorpayPayment(true);
   }
 
   async function completeFreeOrder(item) {
@@ -1238,8 +1285,8 @@
   // ---------------------------------------------------------------------------
   // Payment Execution A: Real Razorpay Checkout SDK
   // ---------------------------------------------------------------------------
-  function executeRazorpayPayment() {
-    const validated = validateCheckoutInputs();
+  function executeRazorpayPayment(skipModalValidation) {
+    const validated = skipModalValidation ? { shippingAddress: null, serviceBrief: null } : validateCheckoutInputs();
     if (!validated) return;
 
     const ctx = state.activeCheckoutContext;
@@ -1260,6 +1307,7 @@
 
     const pendingOrderId = U.generateId('BLHQ');
     const phonePrefill = (validated.shippingAddress && validated.shippingAddress.phone) || ctx.customerPhone10 || '';
+    const isDigital = !ctx.item.requiresShipping && !ctx.item.requiresBrief;
 
     const options = {
       key: rzpStatus.key,
@@ -1269,10 +1317,19 @@
       description: ctx.item.shortTitle || ctx.item.title,
       image: 'https://bharatlenshq.com/assets/icon-192.png',
       prefill: {
-        name: ctx.customerName,
-        email: ctx.customerEmail,
+        name: ctx.customerName || 'BharatLens Reader',
+        email: ctx.customerEmail || 'reader@bharatlenshq.com',
         contact: phonePrefill ? ('+91' + phonePrefill) : ''
       },
+      // Skip mobile/email prompt screen for digital products -> jump STRAIGHT to UPI QR / Cards!
+      hidden: {
+        contact: isDigital,
+        email: isDigital || Boolean(ctx.customerEmail)
+      },
+      readonly: {
+        email: Boolean(ctx.customerEmail)
+      },
+      remember_customer: true,
       notes: {
         order_ref: pendingOrderId,
         product_id: ctx.item.id,
