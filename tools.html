@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free India Macro &amp; Budget Converter (₹ Crore ⇄ $ USD Billion) | BharatLens HQ Tools</title>
+  <meta name="description" content="Free interactive India infrastructure &amp; defense budget converter: instantly convert INR Crore &amp; Lakh Crore to USD Million/Billion, India GDP share, and per-capita cost." />
+  <link rel="canonical" href="https://bharatlenshq.com/tools.html" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png?v=6" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=6" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:'Plus Jakarta Sans',sans-serif;background:#F8FAFC;color:#0F172A;line-height:1.6;}
+    header{background:#0B2545;color:#fff;padding:15px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+    header a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;}
+    .brand{font-family:'Outfit',sans-serif;font-size:20px;font-weight:900;color:#FACC15;display:inline-flex;align-items:center;gap:10px;}
+    nav{display:flex;gap:18px;flex-wrap:wrap;}
+    main{max-width:880px;margin:28px auto 52px;padding:0 16px;}
+    .card{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:30px;box-shadow:0 8px 28px rgba(11,37,69,0.06);margin-bottom:22px;}
+    .kicker{display:inline-block;background:#ECFDF5;color:#047857;border:1px solid #A7F3D0;padding:4px 12px;border-radius:99px;font-size:12px;font-weight:800;margin-bottom:10px;}
+    h1{font-family:'Outfit',sans-serif;font-size:30px;color:#0B2545;margin-bottom:8px;line-height:1.2;}
+    .sub{font-size:15px;color:#475569;margin-bottom:22px;}
+    .row{display:grid;grid-template-columns:1.2fr 1fr 0.8fr;gap:12px;margin-bottom:18px;}
+    @media(max-width:680px){.row{grid-template-columns:1fr;}}
+    label{display:block;font-size:12.5px;font-weight:800;color:#334155;margin-bottom:5px;text-transform:uppercase;letter-spacing:.4px;}
+    input,select{width:100%;padding:12px 14px;border:1.5px solid #CBD5E1;border-radius:10px;font-size:16px;font-weight:700;color:#0B2545;background:#fff;}
+    input:focus,select:focus{outline:none;border-color:#0B5ED7;box-shadow:0 0 0 3px rgba(11,94,215,0.12);}
+    .presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;}
+    .chip{background:#EFF6FF;color:#1D4ED8;border:1px solid #BFDBFE;padding:6px 12px;border-radius:99px;font-size:12.5px;font-weight:700;cursor:pointer;}
+    .chip:hover{background:#1D4ED8;color:#fff;}
+    .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:14px;}
+    .stat{background:#0B2545;color:#fff;border-radius:12px;padding:18px;border-top:4px solid #FACC15;}
+    .stat .lbl{font-size:12px;color:#CBD5E1;font-weight:700;text-transform:uppercase;letter-spacing:.5px;}
+    .stat .val{font-family:'Outfit',sans-serif;font-size:25px;font-weight:900;color:#FACC15;margin-top:6px;}
+    .stat .note{font-size:12px;color:#94A3B8;margin-top:4px;}
+    footer{text-align:center;font-size:13px;color:#64748B;padding:20px;}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/"><img src="/assets/icon-192.png?v=6" alt="BharatLens HQ" width="34" height="34" style="border-radius:8px;background:#fff;padding:2px;" /><span>BHARAT LENS HQ</span></a>
+    <nav>
+      <a href="/">Reports</a>
+      <a href="/#store">HQ Store</a>
+      <a href="/about.html">About Us</a>
+      <a href="/grievance.html">Grievance</a>
+    </nav>
+  </header>
+  <main>
+    <section class="card">
+      <span class="kicker">FREE GLOBAL ANALYST UTILITY • ZERO LOGIN REQUIRED</span>
+      <h1>India Megaproject &amp; Macro Budget Converter</h1>
+      <p class="sub">Decode Indian defense, aerospace, and infrastructure budgets instantly into global USD scale, share of India's ~$4.2 Trillion GDP, and per-capita cost across 1.44 Billion citizens.</p>
+
+      <div class="presets">
+        <button class="chip" onclick="setPreset(72000,'inr_cr')">Great Nicobar Port (₹72,000 Cr)</button>
+        <button class="chip" onclick="setPreset(29560,'inr_cr')">Jewar Noida Airport (₹29,560 Cr)</button>
+        <button class="chip" onclick="setPreset(34300,'inr_cr')">Critical Minerals Mission (₹34,300 Cr)</button>
+        <button class="chip" onclick="setPreset(700,'usd_bn')">RBI Forex Reserves ($700B)</button>
+        <button class="chip" onclick="setPreset(11.11,'inr_lcr')">Union Capex (₹11.11 Lakh Cr)</button>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="amt">Amount</label>
+          <input id="amt" type="number" step="any" value="72000" oninput="calc()" />
+        </div>
+        <div>
+          <label for="unit">Input Unit</label>
+          <select id="unit" onchange="calc()">
+            <option value="inr_cr">INR Crore (₹ Cr)</option>
+            <option value="inr_lcr">INR Lakh Crore (₹ Lakh Cr)</option>
+            <option value="usd_mn">USD Million ($M)</option>
+            <option value="usd_bn">USD Billion ($B)</option>
+          </select>
+        </div>
+        <div>
+          <label for="fx">USD/INR Rate</label>
+          <input id="fx" type="number" step="0.1" value="84.5" oninput="calc()" />
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="lbl">INR Crore</div><div class="val" id="out-cr">₹72,000 Cr</div><div class="note" id="out-lcr">₹0.72 Lakh Cr</div></div>
+        <div class="stat"><div class="lbl">US Dollars (Global)</div><div class="val" id="out-usd">$8.52 B</div><div class="note" id="out-usd-m">$8,521 Million</div></div>
+        <div class="stat"><div class="lbl">% of India GDP (~$4.2T)</div><div class="val" id="out-gdp">0.203%</div><div class="note">Macroeconomic Weight</div></div>
+        <div class="stat"><div class="lbl">Per Citizen Cost (1.44B)</div><div class="val" id="out-pc">₹500</div><div class="note" id="out-pc-usd">$5.92 per citizen</div></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    &copy; 2026 BharatLens HQ • <a href="/" style="color:#475569;">Latest Reports</a> • <a href="/#store" style="color:#475569;">Free &amp; Premium PDFs</a> • <a href="/about.html" style="color:#475569;">About Us</a>
+  </footer>
+  <script>
+    function setPreset(v, u){ document.getElementById('amt').value = v; document.getElementById('unit').value = u; calc(); }
+    function calc(){
+      const v = parseFloat(document.getElementById('amt').value) || 0;
+      const u = document.getElementById('unit').value;
+      const fx = Math.max(1, parseFloat(document.getElementById('fx').value) || 84.5);
+      let inrCr = 0;
+      if(u==='inr_cr') inrCr = v;
+      else if(u==='inr_lcr') inrCr = v * 100000;
+      else if(u==='usd_mn') inrCr = (v * 1e6 * fx) / 1e7;
+      else if(u==='usd_bn') inrCr = (v * 1e9 * fx) / 1e7;
+      const usdMn = (inrCr * 1e7 / fx) / 1e6;
+      const usdBn = usdMn / 1000;
+      const gdpPct = (usdBn / 4200) * 100;
+      const perCapInr = (inrCr * 1e7) / 1.44e9;
+      const perCapUsd = perCapInr / fx;
+      document.getElementById('out-cr').textContent = '₹' + inrCr.toLocaleString('en-IN',{maximumFractionDigits:2}) + ' Cr';
+      document.getElementById('out-lcr').textContent = '₹' + (inrCr/100000).toFixed(2) + ' Lakh Crore';
+      document.getElementById('out-usd').textContent = usdBn >= 1 ? ('$' + usdBn.toFixed(2) + ' B') : ('$' + usdMn.toFixed(1) + ' M');
+      document.getElementById('out-usd-m').textContent = '$' + usdMn.toLocaleString('en-US',{maximumFractionDigits:1}) + ' Million';
+      document.getElementById('out-gdp').textContent = gdpPct.toFixed(3) + '%';
+      document.getElementById('out-pc').textContent = '₹' + perCapInr.toLocaleString('en-IN',{maximumFractionDigits:2});
+      document.getElementById('out-pc-usd').textContent = '$' + perCapUsd.toFixed(2) + ' per citizen';
+    }
+    calc();
+  </script>
+  <script src="/js/support-chatbot.js" defer></script>
+</body>
+</html>

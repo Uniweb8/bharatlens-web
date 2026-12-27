@@ -61,6 +61,29 @@
   ],
   "products": [
     {
+      "id": "bl-starter-trial-inr1",
+      "category": "soft-digital",
+      "badge": "₹1 READER TRIAL • INSTANT PDF",
+      "title": "India 2026 Top 10 Megaprojects — ₹1 Reader Trial Cheat-Sheet (PDF)",
+      "shortTitle": "India 2026 Top 10 Megaprojects (₹1 Trial PDF)",
+      "priceInr": 1,
+      "mrpInr": 29,
+      "format": "PDF Cheat-Sheet • Instant Auto-Download (0 Registration Needed)",
+      "description": "Special ₹1 reader trial token! Experience BharatLens HQ's instant zero-login Very Quick Checkout and download our verified 2026 India Megaprojects Data Sheet (Dual INR/USD metrics, PIB/ISRO/RBI verified).",
+      "cover": "/assets/icon-512.png",
+      "fileUrl": "/assets/pdfs/BharatLens_India_2026_Executive_Quick_Sheet_INR5.pdf",
+      "previewUrl": "/assets/pdfs/BharatLens_India_2026_Executive_Quick_Sheet_INR5.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Trial",
+        "Megaprojects",
+        "India 2026",
+        "Quick-Sheet"
+      ]
+    },
+    {
       "id": "note-d6l2-critical-minerals-green-hydrogen-hubs-2026",
       "title": "India's $4.1B Critical Mineral Mission & 5 MMT Green Hydrogen Hubs — Global Intelligence Dossier #08",
       "titleHi": "₹34,300 Cr क्रिटिकल मिनरल मिशन व 5 MMT ग्रीन हाइड्रोजन हब्स — ग्लोबल डोसियर #08",
