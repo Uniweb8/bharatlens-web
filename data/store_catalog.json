@@ -61,6 +61,37 @@
   ],
   "products": [
     {
+      "id": "note-d6l1-great-nicobar-port-rbi-forex-shield-2026",
+      "title": "Great Nicobar $8.6B Mega Port & RBI $700B+ Forex Shield — Global Intelligence Dossier #07",
+      "titleHi": "ग्रेट निकोबार ₹72,000 Cr मेगा पोर्ट व RBI $700B+ फॉरेक्स शील्ड — ग्लोबल डोसियर #07",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "Soft Digital PDF",
+      "price": 19,
+      "priceInr": 19,
+      "mrp": 99,
+      "mrpInr": 99,
+      "badge": "🔥 35% OFF Launch Offer",
+      "pages": "6 Pages • Global Research Dossier",
+      "file": "/notes/BharatLens_D6L1_Great_Nicobar_Port_RBI_Forex_Shield_2026.pdf",
+      "fileUrl": "/notes/BharatLens_D6L1_Great_Nicobar_Port_RBI_Forex_Shield_2026.pdf",
+      "cover": "/assets/covers/d6l1_great_nicobar_port_cover.jpg",
+      "articleId": "great-nicobar-72000-crore-mega-transshipment-port-malacca-strait-2026",
+      "date": "2026-12-27",
+      "keywords": [
+        "great nicobar port",
+        "galathea bay",
+        "72000 crore",
+        "malacca strait",
+        "16m teu",
+        "rbi forex reserves",
+        "700 billion",
+        "gold repatriation",
+        "india maritime 2026"
+      ],
+      "summary": "6-page Economist/McKinsey-grade global research dossier on India's ₹72,000 Cr ($8.6B) Great Nicobar Transshipment Port & RBI's $700B+ Forex/Gold Repatriation shield — complete with 3 inline SVGs, Risk Radar, 2030 Forecast & 12 boardroom KPIs."
+    },
+    {
       "id": "note-starter-india-2026-quick-sheet-inr5",
       "title": "India 2026 Strategic Quick-Sheet — 1-Page Executive Cheat-Sheet (Starter Edition)",
       "titleHi": "भारत 2026 स्ट्रैटेजिक क्विक-शीट — 1-पेज एग्जीक्यूटिव चीट-शीट (₹5 स्टार्टर एडिशन)",
@@ -1598,5 +1629,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-26T22:27:34+05:30"
+  "lastUpdated": "2026-12-27T10:01:13+05:30"
 }
