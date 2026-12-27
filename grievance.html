@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grievance Redressal Portal | BharatLens HQ</title>
+  <meta name="description" content="Official Grievance Redressal & Customer Support Portal for BharatLens HQ (bharatlenshq.com). Submit payment, PDF download, or order queries with instant Reference ID." />
+  <link rel="icon" type="image/png" href="/assets/icon-192.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:'Plus Jakarta Sans',sans-serif;background:#F8FAFC;color:#0F172A;line-height:1.6;}
+    header{background:#0B2545;color:#fff;padding:15px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+    header a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;}
+    .brand{font-family:'Outfit',sans-serif;font-size:20px;font-weight:900;color:#FACC15;letter-spacing:.5px;}
+    nav{display:flex;gap:18px;flex-wrap:wrap;}
+    main{max-width:760px;margin:28px auto 48px;padding:0 16px;}
+    .card{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:28px;box-shadow:0 6px 24px rgba(11,37,69,0.06);}
+    .badge{display:inline-block;background:#EFF6FF;color:#1D4ED8;border:1px solid #BFDBFE;padding:4px 12px;border-radius:99px;font-size:12px;font-weight:800;margin-bottom:10px;}
+    h1{font-family:'Outfit',sans-serif;font-size:28px;color:#0B2545;margin-bottom:6px;}
+    .sub{font-size:14.5px;color:#475569;margin-bottom:20px;}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+    @media(max-width:620px){.grid{grid-template-columns:1fr;}}
+    .field{margin-bottom:14px;}
+    label{display:block;font-size:13px;font-weight:800;color:#1E293B;margin-bottom:5px;}
+    input,select,textarea{width:100%;padding:11px 13px;border:1.5px solid #CBD5E1;border-radius:8px;font-family:inherit;font-size:14px;color:#0F172A;background:#fff;}
+    input:focus,select:focus,textarea:focus{outline:none;border-color:#0B5ED7;box-shadow:0 0 0 3px rgba(11,94,215,0.12);}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#0B2545;color:#fff;border:none;padding:13px 22px;border-radius:9px;font-weight:800;font-size:15px;cursor:pointer;width:100%;}
+    .btn:hover{background:#163B6B;}
+    .btn:disabled{opacity:0.6;cursor:not-allowed;}
+    .sla{background:#F8FAFC;border:1px solid #CBD5E1;border-left:4px solid #D97706;border-radius:8px;padding:12px 14px;font-size:13px;color:#334155;margin-bottom:18px;}
+    .err{background:#FEF2F2;border:1px solid #FECACA;color:#B91C1C;padding:11px 14px;border-radius:8px;font-size:13.5px;font-weight:700;margin-bottom:14px;display:none;}
+    .ok-box{display:none;background:#ECFDF5;border:2px solid #10B981;border-radius:12px;padding:22px;text-align:center;}
+    .ref-id{font-family:'Outfit',sans-serif;font-size:24px;font-weight:900;color:#0B2545;background:#fff;border:1.5px dashed #059669;padding:10px 16px;border-radius:8px;display:inline-block;margin:12px 0;letter-spacing:1px;}
+    .copy-btn{background:#059669;color:#fff;border:none;padding:9px 18px;border-radius:8px;font-weight:800;font-size:13.5px;cursor:pointer;margin-left:8px;}
+    footer{text-align:center;font-size:12.5px;color:#64748B;padding:20px;}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">BHARAT LENS HQ</a>
+    <nav>
+      <a href="/">Reports</a>
+      <a href="/#store">HQ Store</a>
+      <a href="/refund-policy.html">Refund Policy</a>
+      <a href="/privacy-policy.html">Privacy</a>
+    </nav>
+  </header>
+  <main>
+    <div class="card">
+      <span class="badge">OFFICIAL GRIEVANCE REDRESSAL MECHANISM • BHARATLENSHQ.COM</span>
+      <h1>Grievance &amp; Support Portal</h1>
+      <p class="sub">Facing an issue with a Razorpay payment, PDF download, order receipt, or report? Submit your grievance below to receive an instant trackable <strong>Reference ID</strong> and automatic email confirmation.</p>
+
+      <div class="sla">
+        <strong>Service Hours &amp; Resolution SLA:</strong> Mon–Sat, 9:00 AM – 6:00 PM IST • Standard digital/order tickets resolved within <strong>24–48 business hours</strong>. Official Desk: <a href="mailto:contact@bharatlenshq.com" style="color:#0B5ED7;font-weight:700;">contact@bharatlenshq.com</a>
+      </div>
+
+      <div id="grv-error" class="err"></div>
+
+      <form id="grv-form">
+        <div class="grid">
+          <div class="field">
+            <label for="grv-name">Full Name *</label>
+            <input id="grv-name" type="text" required placeholder="Enter your full name" />
+          </div>
+          <div class="field">
+            <label for="grv-email">Email Address *</label>
+            <input id="grv-email" type="email" required placeholder="you@example.com" />
+          </div>
+        </div>
+
+        <div class="grid">
+          <div class="field">
+            <label for="grv-contact">Contact / WhatsApp Number (Optional)</label>
+            <input id="grv-contact" type="tel" placeholder="Optional 10-digit mobile" />
+          </div>
+          <div class="field">
+            <label for="grv-order">Order ID / Razorpay Payment ID (Optional)</label>
+            <input id="grv-order" type="text" placeholder="e.g. BLHQ-... or pay_..." />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="grv-cat">Grievance Category *</label>
+          <select id="grv-cat" required>
+            <option value="Payment / Refund Issue">Payment / Refund Issue</option>
+            <option value="PDF Download / Email Link Not Received">PDF Download / Email Link Not Received</option>
+            <option value="Account / Login / Dashboard Issue">Account / Login / Dashboard Issue</option>
+            <option value="Hard Copy / Shipping / Software Service">Hard Copy / Shipping / Software Service</option>
+            <option value="Editorial Correction / General Query">Editorial Correction / General Query</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="grv-msg">Detailed Query / Complaint *</label>
+          <textarea id="grv-msg" rows="4" required minlength="10" placeholder="Describe your issue clearly (date, amount paid, product name, or error shown)..."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="grv-file">Attach Screenshot / Proof (Optional — PNG/JPG, max 1 MB)</label>
+          <input id="grv-file" type="file" accept="image/png,image/jpeg,image/webp" />
+        </div>
+
+        <button id="grv-submit" type="submit" class="btn">Submit Grievance &amp; Generate Reference ID →</button>
+      </form>
+
+      <div id="grv-success" class="ok-box">
+        <div style="font-size:34px;">✅</div>
+        <h2 style="color:#065F46;font-family:'Outfit',sans-serif;margin:6px 0;">Grievance Ticket Registered!</h2>
+        <p style="font-size:14px;color:#064E3B;">Please save or copy your official Reference ID below. A confirmation copy has also been emailed to your inbox.</p>
+        <div>
+          <span id="grv-ref-val" class="ref-id">BLHQ-GRV-...</span>
+          <button type="button" class="copy-btn" onclick="copyRefId()">📋 Copy ID</button>
+        </div>
+        <div id="grv-copy-msg" style="font-size:12.5px;color:#059669;font-weight:700;height:18px;margin-top:4px;"></div>
+        <div style="margin-top:14px;"><a href="/" style="color:#0B2545;font-weight:800;text-decoration:underline;">← Return to BharatLens HQ</a></div>
+      </div>
+    </div>
+  </main>
+  <footer>© 2026 BharatLens HQ (https://bharatlenshq.com) • Independent Digital Research &amp; Intelligence Platform</footer>
+
+  <script>
+    let screenshotDataUrl = '';
+    let screenshotName = 'None';
+
+    document.getElementById('grv-file').addEventListener('change', function (e) {
+      const f = e.target.files && e.target.files[0];
+      if (!f) { screenshotDataUrl = ''; screenshotName = 'None'; return; }
+      if (f.size > 1024 * 1024) {
+        alert('Please choose a screenshot under 1 MB.');
+        e.target.value = '';
+        return;
+      }
+      screenshotName = f.name;
+      const r = new FileReader();
+      r.onload = function () { screenshotDataUrl = String(r.result || ''); };
+      r.readAsDataURL(f);
+    });
+
+    function copyRefId() {
+      const val = document.getElementById('grv-ref-val').textContent;
+      navigator.clipboard.writeText(val).then(function () {
+        document.getElementById('grv-copy-msg').textContent = '✓ Reference ID copied to clipboard!';
+      });
+    }
+
+    document.getElementById('grv-form').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const errEl = document.getElementById('grv-error');
+      const btn = document.getElementById('grv-submit');
+      errEl.style.display = 'none';
+      btn.disabled = true;
+      btn.textContent = 'Submitting Ticket...';
+
+      try {
+        const res = await fetch('https://bharatlenshq.com/api/submit-grievance', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: document.getElementById('grv-name').value.trim(),
+            email: document.getElementById('grv-email').value.trim(),
+            contact: document.getElementById('grv-contact').value.trim(),
+            orderId: document.getElementById('grv-order').value.trim(),
+            category: document.getElementById('grv-cat').value,
+            message: document.getElementById('grv-msg').value.trim(),
+            screenshotName: screenshotName,
+            screenshotDataUrl: screenshotDataUrl
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error(data.error || 'Submission failed');
+        document.getElementById('grv-form').style.display = 'none';
+        document.getElementById('grv-ref-val').textContent = data.referenceId;
+        document.getElementById('grv-success').style.display = 'block';
+      } catch (err) {
+        errEl.textContent = err.message || 'Could not submit grievance. Please email contact@bharatlenshq.com.';
+        errEl.style.display = 'block';
+        btn.disabled = false;
+        btn.textContent = 'Submit Grievance & Generate Reference ID →';
+      }
+    });
+  </script>
+</body>
+</html>
