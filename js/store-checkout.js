@@ -1776,9 +1776,6 @@
                   '<button type="button" class="bl-btn bl-btn--navy bl-btn--sm" onclick="BLStore.resendOrderEmail(\'' + U.esc(order.orderId) + '\',\'' + U.esc(order.paymentId) + '\',\'' + U.esc(order.itemTitle).replace(/'/g, '') + '\',' + Number(order.totalInr || 0) + ',\'' + U.esc((item && (item.fileUrl || item.file)) || '') + '\')">📧 Send PDF to Email</button>' +
                 '</div>'
               : '') +
-                '<div style="font-size:13px;font-weight:700;color:#0B2545;margin-top:4px;">Print Receipt PDF or copy via ' + SUPPORT_EMAIL + '.</div>' +
-              '</div>' +
-            '</div>' +
 
             '<div class="bl-table-box">' +
               '<table class="bl-table">' +
