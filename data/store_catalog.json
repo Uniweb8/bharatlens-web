@@ -61,6 +61,29 @@
   ],
   "products": [
     {
+      "id": "note-d6l5-bharat-smr-100gw-nuclear-dfc-freight-2026",
+      "category": "soft-digital",
+      "badge": "GLOBAL DOSSIER #11 • 35% OFF",
+      "title": "Bharat SMR 100 GW Nuclear Mission & 2,843 km Dedicated Freight Corridors — 6-Page Global Dossier (PDF)",
+      "shortTitle": "Bharat SMR Nuclear & DFC Freight Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "mrpInr": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD Metrics • Primary-Source Verified",
+      "description": "Complete 6-page global energy & logistics intelligence dossier covering India's ₹20,000 Cr ($2.4B) Bharat SMR 100 GW Nuclear roadmap and ₹1.24 Lakh Cr ($14.7B) WDFC + EDFC double-stack electric freight revolution.",
+      "cover": "/assets/covers/d6l5_bharat_smr_nuclear_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D6L5_Bharat_SMR_100GW_Nuclear_DFC_Freight_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D6L5_Bharat_SMR_100GW_Nuclear_DFC_Freight_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Bharat SMR",
+        "100 GW Nuclear",
+        "DFC",
+        "Indian Economy"
+      ]
+    },
+    {
       "id": "note-d6l4-chenab-bridge-zojila-himalayan-corridor-2026",
       "category": "soft-digital",
       "badge": "GLOBAL DOSSIER #10 • 35% OFF",
@@ -1737,5 +1760,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-27T12:01:40+05:30"
+  "lastUpdated": "2026-12-27T12:17:05+05:30"
 }

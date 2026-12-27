@@ -4,9 +4,51 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-27T12:01:40+05:30"
+    "lastUpdated": "2026-12-27T12:17:05+05:30"
   },
   "articles": [
+    {
+      "id": "india-20000-crore-bharat-smr-nuclear-energy-mission-100gw-2047",
+      "title": "India's ₹20,000 Cr ($2.4B) Bharat SMR Nuclear Mission: Inside the 12× Leap from 8.1 GW to 100 GW by 2047",
+      "category": "Energy & Clean Tech",
+      "date": "2026-12-27",
+      "readTime": "6 min read",
+      "cover": "/assets/covers/d6l5_bharat_smr_nuclear_cover.jpg",
+      "excerpt": "With 5 indigenous Small Modular Reactors targeted by 2033 and 100 GW nuclear capacity by 2047, India is building 24/7 zero-carbon baseload power for AI data centers and heavy industry.",
+      "content": [
+        "India has launched one of the world's most ambitious clean baseload transformations: a ₹20,000 Crore ($2.4 Billion) Nuclear Energy Mission for Research & Development of Small Modular Reactors (SMRs), designed to scale national nuclear capacity more than 12-fold — from 8.1 GW today to 100 GW by 2047.",
+        "Under the roadmap led by the Department of Atomic Energy (DAE) and BARC, at least five indigenously designed and manufactured SMRs are slated to become operational by 2033. Compact, factory-fabricated, and passively safe, these 55–220 MWe reactors can repower retiring coal-fired power stations using existing transmission grids.",
+        "While India's solar and wind capacity has surged past 318 GW, energy-intensive steel plants, green hydrogen electrolyzers, and hyperscale AI data centers demand uninterrupted 24/7 zero-carbon power. Bharat Small Reactors (BSRs) directly fill this strategic baseload gap.",
+        "Coupled with legislative reforms opening private-sector participation under strict AERB regulatory oversight, India's four-decade domestic PHWR supply chain provides a 35–45% capital-cost advantage over Western reactor builds."
+      ],
+      "sources": [
+        "Department of Atomic Energy (DAE)",
+        "Union Budget / PIB Nuclear Energy Mission",
+        "Bhabha Atomic Research Centre (BARC)"
+      ],
+      "featured": true
+    },
+    {
+      "id": "india-2843km-dedicated-freight-corridors-wdfc-edfc-logistics-cost-2026",
+      "title": "2,843 km Dedicated Freight Corridors (₹1.24 Lakh Cr / $14.7B): How Double-Stack Electric Trains Cut Logistics Costs to 8% of GDP",
+      "category": "Infrastructure & Economy",
+      "date": "2026-12-27",
+      "readTime": "5 min read",
+      "cover": "/assets/covers/d6l5_dedicated_freight_corridor_cover.jpg",
+      "excerpt": "Running 1.5-km double-stack electric freight trains at 100 km/h, India's WDFC and EDFC super-highways slash port-to-NCR transit from 72 hours to under 24 hours.",
+      "content": [
+        "Constructed at a capital outlay of ₹1.24 Lakh Crore ($14.7 Billion), India's 2,843-km Dedicated Freight Corridor network — combining the 1,506-km Western DFC (Dadri to JNPT Mumbai) and 1,337-km Eastern DFC (Ludhiana to Sonnagar) — has fundamentally re-engineered Indian supply chains.",
+        "By separating heavy cargo from congested passenger rail lines, DFCCIL operates 1.5-km-long, 13,000-tonne double-stack electric container trains at maximum speeds of 100 km/h, more than doubling average freight speeds from 25 km/h to 55–65 km/h.",
+        "Transit times between India's largest container port (JNPT) and Delhi NCR have dropped from 60–72 hours to under 24 hours, directly advancing the National Logistics Policy target of lowering India's logistics cost from 13% of GDP toward the global 8% benchmark.",
+        "Fully electrified from day one, the DFC network is projected to eliminate over 450 million tonnes of CO₂ emissions over 30 years while supercharging India's China+1 manufacturing export competitiveness."
+      ],
+      "sources": [
+        "DFCCIL Official Operations Data",
+        "Ministry of Railways (PIB)",
+        "DPIIT National Logistics Policy"
+      ],
+      "featured": false
+    },
     {
       "id": "chenab-rail-bridge-359m-usbrl-kashmir-kanyakumari-rail-link-2026",
       "title": "359m Chenab Rail Bridge & ₹43,780 Cr ($5.2B) USBRL: How India Built the World's Highest Railway Arch",
@@ -26,7 +68,7 @@
         "Konkan Railway Corporation Ltd.",
         "Northern Railway USBRL Engineering Brief"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "zojila-tunnel-14km-ladakh-all-weather-himalayan-corridor-2026",
