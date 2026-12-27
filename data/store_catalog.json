@@ -61,6 +61,38 @@
   ],
   "products": [
     {
+      "id": "note-d6l2-critical-minerals-green-hydrogen-hubs-2026",
+      "title": "India's $4.1B Critical Mineral Mission & 5 MMT Green Hydrogen Hubs — Global Intelligence Dossier #08",
+      "titleHi": "₹34,300 Cr क्रिटिकल मिनरल मिशन व 5 MMT ग्रीन हाइड्रोजन हब्स — ग्लोबल डोसियर #08",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "type": "Soft Digital PDF",
+      "price": 19,
+      "priceInr": 19,
+      "mrp": 99,
+      "mrpInr": 99,
+      "badge": "🔥 35% OFF Launch Offer",
+      "pages": "6 Pages • Global Research Dossier",
+      "file": "/notes/BharatLens_D6L2_Critical_Minerals_Green_Hydrogen_Hubs_2026.pdf",
+      "fileUrl": "/notes/BharatLens_D6L2_Critical_Minerals_Green_Hydrogen_Hubs_2026.pdf",
+      "cover": "/assets/covers/d6l2_critical_minerals_cover.jpg",
+      "articleId": "india-34300-crore-national-critical-mineral-mission-lithium-rare-earths-2026",
+      "date": "2026-12-27",
+      "keywords": [
+        "critical minerals",
+        "34300 crore",
+        "lithium india",
+        "rare earth",
+        "battery recycling",
+        "green hydrogen",
+        "kandla",
+        "paradip",
+        "tuticorin",
+        "5 mmt 2030"
+      ],
+      "summary": "6-page Economist/McKinsey-grade international research dossier analyzing India's ₹34,300 Cr ($4.1B) National Critical Mineral Mission and Kandla/Paradip/Tuticorin 5 MMT Green Hydrogen export hubs."
+    },
+    {
       "id": "note-d6l1-great-nicobar-port-rbi-forex-shield-2026",
       "title": "Great Nicobar $8.6B Mega Port & RBI $700B+ Forex Shield — Global Intelligence Dossier #07",
       "titleHi": "ग्रेट निकोबार ₹72,000 Cr मेगा पोर्ट व RBI $700B+ फॉरेक्स शील्ड — ग्लोबल डोसियर #07",
@@ -1629,5 +1661,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-27T10:01:13+05:30"
+  "lastUpdated": "2026-12-27T10:44:38+05:30"
 }

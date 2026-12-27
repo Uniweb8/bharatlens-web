@@ -4,9 +4,97 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-27T10:01:13+05:30"
+    "lastUpdated": "2026-12-27T10:44:38+05:30"
   },
   "articles": [
+    {
+      "id": "india-34300-crore-national-critical-mineral-mission-lithium-rare-earths-2026",
+      "title": "India's ₹34,300 Cr ($4.1B) National Critical Mineral Mission: Breaking China's 85% Battery & Rare-Earth Monopoly",
+      "titleHi": "₹34,300 Cr National Critical Mineral Mission — Global Supply Chain Analysis",
+      "category": "Energy & Critical Minerals",
+      "series": "Global Supply Chain Intelligence",
+      "date": "2026-12-27",
+      "readTime": "6 min read",
+      "cover": "/assets/covers/d6l2_critical_minerals_cover.jpg",
+      "summary": "Spanning FY 2024–25 to FY 2030–31, India's ₹34,300 Cr ($4.1B) National Critical Mineral Mission combines domestic exploration, ₹2,814 Cr processing parks, ₹1,500 Cr battery recycling, and overseas mine acquisitions.",
+      "keyStats": [
+        {
+          "value": "₹34,300 Cr",
+          "label": "~$4.1B 7-Year Outlay"
+        },
+        {
+          "value": "₹16,300 Cr",
+          "label": "Direct Govt Spend"
+        },
+        {
+          "value": "₹2,814 Cr",
+          "label": "Processing Parks"
+        },
+        {
+          "value": "₹1,500 Cr",
+          "label": "Battery Recycling"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Targeting the Midstream Refining Bottleneck",
+          "body": "While mining ore is globally distributed, chemical refining of battery-grade lithium, cobalt, nickel, and rare earth elements remains heavily concentrated. India's ₹2,814 Cr Capex Support Scheme directly subsidizes domestic processing parks to secure EV gigafactory and defense supply chains."
+        },
+        {
+          "heading": "Urban Mining & Strategic Stockpiling",
+          "body": "To bridge the 5–7 year gestation period of greenfield mines, NCMM deploys ₹1,500 Cr for e-waste and spent EV battery recycling alongside KABIL's overseas acquisitions in Argentina and Australia and a national strategic mineral reserve."
+        }
+      ],
+      "sources": [
+        "PIB India (2025–2026)",
+        "Ministry of Mines, Government of India"
+      ],
+      "featured": true
+    },
+    {
+      "id": "india-green-hydrogen-export-hubs-kandla-paradip-tuticorin-5mmt-2026",
+      "title": "Kandla, Paradip & Tuticorin: How India's 3 Coastal Green Hydrogen Hubs Are Targeting 5 MMT Exports by 2030",
+      "titleHi": "India's 5 MMT Green Hydrogen Export Hubs — Kandla, Paradip & Tuticorin",
+      "category": "Energy & Climate",
+      "series": "Clean Energy Geopolitics",
+      "date": "2026-12-27",
+      "readTime": "5 min read",
+      "cover": "/assets/covers/d6l2_green_hydrogen_hubs_cover.jpg",
+      "summary": "Backed by ₹8 lakh crore+ in projected investments, India designated Kandla, Paradip, and Tuticorin ports as official Green Hydrogen & Green Ammonia export gateways serving Europe, Japan, and global shipping lanes.",
+      "keyStats": [
+        {
+          "value": "5 MMT",
+          "label": "Annual H2 Target (2030)"
+        },
+        {
+          "value": "3 Ports",
+          "label": "Kandla, Paradip, VOC"
+        },
+        {
+          "value": "₹8L Cr+",
+          "label": "Projected Investment"
+        },
+        {
+          "value": "50 MMT",
+          "label": "Annual CO2 Abated"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Strategic Co-Location at Deep-Water Ports",
+          "body": "Transporting pure hydrogen over long distances is expensive. By clustering electrolysers directly at Deendayal Port (Kandla), Paradip Port, and V.O. Chidambaranar Port (Tuticorin), India converts renewable power into export-ready green ammonia and green methanol at the quay."
+        },
+        {
+          "heading": "Positioning for EU CBAM & Asian Decarbonization",
+          "body": "Kandla anchors westbound exports to Europe under CBAM rules, Paradip serves East Asian green-steel demand, and Tuticorin pioneers green methanol marine bunkering along the Indian Ocean shipping corridor."
+        }
+      ],
+      "sources": [
+        "Ministry of New & Renewable Energy (MNRE)",
+        "Ministry of Ports, Shipping & Waterways (PIB 2026)"
+      ],
+      "featured": false
+    },
     {
       "id": "great-nicobar-72000-crore-mega-transshipment-port-malacca-strait-2026",
       "title": "Great Nicobar ₹72,000 Cr ($8.6B) Mega Port: How India Is Challenging Singapore & Colombo at the Malacca Strait",
@@ -53,7 +141,7 @@
         "PIB India (2026)",
         "Ministry of Ports, Shipping & Waterways (MoPSW)"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "rbi-700-billion-forex-reserves-gold-repatriation-shield-2026",
