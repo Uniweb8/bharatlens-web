@@ -9,7 +9,8 @@
     "currencySymbol": "₹",
     "supportEmail": "contact@bharatlenshq.com",
     "copyrightNotice": "© 2026 BharatLens HQ (https://bharatlenshq.com) — Protected under Indian Copyright Act, 1957",
-    "lastUpdated": "2026-12-27T08:15:00+05:30"
+    "lastUpdated": "2026-12-27T08:42:00+05:30",
+    "activeOfferBanner": "🔥 SPECIAL LAUNCH OFFER: Flat 35% OFF across all Reports, Software Kits, Printed Dossiers, Services & Memberships!"
   },
   "shippingPolicy": {
     "appliesToCategory": "hard-copy",
@@ -70,7 +71,7 @@
       "priceInr": 5,
       "mrp": 29,
       "mrpInr": 29,
-      "badge": "₹5 Starter Offer",
+      "badge": "⚡ ₹5 Starter • 83% OFF",
       "pages": "1 Page • A4 Executive Cheat-Sheet",
       "file": "/notes/BharatLens_India_2026_Executive_Quick_Sheet_INR5.pdf",
       "fileUrl": "/notes/BharatLens_India_2026_Executive_Quick_Sheet_INR5.pdf",
@@ -96,7 +97,7 @@
       "titleHi": "594 km गंगा एक्सप्रेसवे (IAF रनवे) व ₹10,000 Cr Biopharma SHAKTI — ग्लोबल इंटेलिजेंस डोसियर",
       "category": "Infrastructure & Defense",
       "type": "Soft Digital PDF",
-      "price": 29,
+      "price": 19,
       "mrp": 99,
       "pages": "6 Pages • Global Research Dossier",
       "file": "/notes/BharatLens_D5L3_Ganga_Expressway_Biopharma_SHAKTI_2026.pdf",
@@ -118,7 +119,11 @@
         "cdsco",
         "india infrastructure 2026"
       ],
-      "summary": "6-page Economist/McKinsey-grade global research dossier analyzing India's 594-km ₹36,230 Cr ($4.3B) Ganga Expressway with 3.5-km IAF fighter jet runway and ₹10,000 Cr ($1.2B) Biopharma SHAKTI biologics hub, complete with inline SVG charts, risk radar, 2030 ROI forecast & 12 boardroom metrics."
+      "summary": "6-page Economist/McKinsey-grade global research dossier analyzing India's 594-km ₹36,230 Cr ($4.3B) Ganga Expressway with 3.5-km IAF fighter jet runway and ₹10,000 Cr ($1.2B) Biopharma SHAKTI biologics hub, complete with inline SVG charts, risk radar, 2030 ROI forecast & 12 boardroom metrics.",
+      "priceInr": 19,
+      "mrpInr": 99,
+      "discountTag": "35% OFF Offer",
+      "badge": "🔥 35% OFF Launch Offer"
     },
     {
       "id": "note-d5l2-indiaai-mission-38000-gpus-sovereign-ai-2026",
@@ -126,7 +131,7 @@
       "titleHi": "IndiaAI Mission (₹65/hr GPU) व Vadhavan ₹76,220 Cr मेगा पोर्ट — संपूर्ण विश्लेषण रिपोर्ट",
       "category": "Science & Deep Tech",
       "type": "Soft Digital PDF",
-      "price": 29,
+      "price": 19,
       "mrp": 99,
       "pages": "6 Pages • A4 Exam & Research Grade",
       "file": "/notes/BharatLens_D5L2_IndiaAI_Mission_Vadhavan_Port_Report_2026.pdf",
@@ -149,7 +154,11 @@
         "instc",
         "upsc gs3"
       ],
-      "summary": "PIB-verified 2026 strategic dossier covering IndiaAI Mission's ₹10,300+ Cr outlay, 38,000+ GPUs at ₹65/hr, indigenous AI models (EKA-1, Dhīr, AIKosh, BHASHINI), 2,50,946 Guinness World Record AI pledges, plus Maharashtra's ₹76,220 Cr Vadhavan Deep-Water Mega Port."
+      "summary": "PIB-verified 2026 strategic dossier covering IndiaAI Mission's ₹10,300+ Cr outlay, 38,000+ GPUs at ₹65/hr, indigenous AI models (EKA-1, Dhīr, AIKosh, BHASHINI), 2,50,946 Guinness World Record AI pledges, plus Maharashtra's ₹76,220 Cr Vadhavan Deep-Water Mega Port.",
+      "priceInr": 19,
+      "mrpInr": 99,
+      "discountTag": "35% OFF Offer",
+      "badge": "🔥 35% OFF Launch Offer"
     },
     {
       "id": "note-d5l1-hydrogen-train-net-zero-rail-2026",
@@ -157,7 +166,7 @@
       "titleHi": "भारत की पहली हाइड्रोजन ट्रेन (2,400 kW) व ग्रीन रेलवे 2030 — संपूर्ण विश्लेषण रिपोर्ट",
       "category": "Infrastructure & Clean Tech",
       "type": "Soft Digital PDF",
-      "price": 29,
+      "price": 19,
       "mrp": 99,
       "pages": "6 Pages • A4 Exam & Research Grade",
       "file": "/notes/BharatLens_D5L1_India_Hydrogen_Train_Analysis_Report_2026.pdf",
@@ -180,7 +189,11 @@
         "upsc gs3",
         "infrastructure"
       ],
-      "summary": "Complete PIB-verified technical & policy dossier covering India's 10-coach Hydrogen Trainset (Jind–Sonipat, 2,400 kW PEMFC, 110 km/h, 3,000 kg Jind H₂ plant), ₹12.2 Lakh Crore FY26–27 CapEx, 99.6% rail electrification, Kavach 4.0, and UPSC GS-III Mains frameworks."
+      "summary": "Complete PIB-verified technical & policy dossier covering India's 10-coach Hydrogen Trainset (Jind–Sonipat, 2,400 kW PEMFC, 110 km/h, 3,000 kg Jind H₂ plant), ₹12.2 Lakh Crore FY26–27 CapEx, 99.6% rail electrification, Kavach 4.0, and UPSC GS-III Mains frameworks.",
+      "priceInr": 19,
+      "mrpInr": 99,
+      "discountTag": "35% OFF Offer",
+      "badge": "🔥 35% OFF Launch Offer"
     },
     {
       "id": "BLHQ-NOTE-CLEAN-ENERGY-318GW",
@@ -189,7 +202,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -209,7 +222,7 @@
       "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 146,
-      "badge": "New Energy & Governance Report",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 24,
@@ -228,7 +241,10 @@
         "Governance",
         "Electricity Bill 2026",
         "UPSC GS-III"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-BRICS-MULTIALIGNMENT",
@@ -237,7 +253,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -257,7 +273,7 @@
       "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 146,
-      "badge": "New Geopolitics Report",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 26,
@@ -275,7 +291,10 @@
         "Multi-Alignment",
         "UPSC GS-II",
         "Analysis Report"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-ELECTRONICS-PLI",
@@ -284,7 +303,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -304,7 +323,7 @@
       "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 145,
-      "badge": "New Economy Report",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 27,
@@ -322,7 +341,10 @@
         "Electronics",
         "UPSC GS-III",
         "Analysis Report"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-CHANDRAYAAN-4",
@@ -331,7 +353,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -351,7 +373,7 @@
       "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 148,
-      "badge": "New ISRO Report",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 31,
@@ -369,7 +391,10 @@
         "Moon Mission",
         "UPSC GS-III",
         "Analysis Report"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-PROJECT-KUSHA",
@@ -378,7 +403,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -398,7 +423,7 @@
       "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 148,
-      "badge": "New Defense Report",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 29,
@@ -416,7 +441,10 @@
         "Air Defense",
         "UPSC GS-III",
         "Analysis Report"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-INDIAN-NAVY",
@@ -425,7 +453,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -445,7 +473,7 @@
       "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 148,
-      "badge": "New Defense Report",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 27,
@@ -463,7 +491,10 @@
         "Defense",
         "UPSC GS-III",
         "Analysis Report"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-BULLET-RAIL",
@@ -472,7 +503,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -492,7 +523,7 @@
       "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 148,
-      "badge": "New Rail Report",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 24,
@@ -510,7 +541,10 @@
         "Infrastructure",
         "UPSC GS-III",
         "Analysis Report"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-SEMICON-INDIA",
@@ -519,7 +553,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -539,7 +573,7 @@
       "format": "A4 Print-Ready PDF (Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 148,
-      "badge": "New Tech Report",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 21,
@@ -557,7 +591,10 @@
         "Economy",
         "UPSC GS-III",
         "Analysis Report"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-BAS-SPACE",
@@ -566,7 +603,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -586,7 +623,7 @@
       "format": "A4 Print-Ready PDF (Pure Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 149,
-      "badge": "New ISRO Report",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 19,
@@ -604,7 +641,10 @@
         "NGLV Soorya",
         "UPSC GS-III",
         "PDF Notes"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-UPI-DPI",
@@ -613,7 +653,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -633,7 +673,7 @@
       "format": "A4 Print-Ready PDF (Pure Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 148,
-      "badge": "New Economy Note",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 24,
@@ -652,7 +692,10 @@
         "India Stack",
         "UPSC GS-III",
         "PDF Notes"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-BRAHMOS2",
@@ -661,7 +704,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -680,7 +723,7 @@
       "format": "A4 Print-Ready PDF (Pure Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 151,
-      "badge": "Bestseller Note",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 142,
@@ -699,7 +742,10 @@
         "BrahMos-2",
         "UPSC GS-III",
         "PDF Notes"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-AMCA",
@@ -708,7 +754,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -727,7 +773,7 @@
       "format": "A4 Print-Ready PDF (Pure Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 150,
-      "badge": "Defense Essential",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": false,
       "rating": 4.9,
       "reviewsCount": 118,
@@ -746,7 +792,10 @@
         "DRDO",
         "5th-Gen Stealth",
         "UPSC GS-III"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-GAGANYAAN",
@@ -755,7 +804,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "master-dossier",
-      "priceInr": 79,
+      "priceInr": 51,
       "mrpInr": 199,
       "discountPct": 60,
       "isFree": false,
@@ -777,7 +826,7 @@
       "format": "A4 Print-Ready PDF (4-Part Unified Compendium)",
       "pages": 4,
       "fileSizeKb": 174,
-      "badge": "Complete 4-Part Bundle",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 5.0,
       "reviewsCount": 215,
@@ -796,7 +845,10 @@
         "Space",
         "Human Spaceflight",
         "UPSC GS-III"
-      ]
+      ],
+      "price": 51,
+      "mrp": 199,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-TRADE",
@@ -805,7 +857,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -824,7 +876,7 @@
       "format": "A4 Print-Ready PDF (Pure Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 146,
-      "badge": "Economy Hot Topic",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": false,
       "rating": 4.8,
       "reviewsCount": 94,
@@ -843,7 +895,10 @@
         "EU FTA",
         "UK FTA",
         "UPSC GS-III"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-NOTE-UNSC",
@@ -852,7 +907,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "study-note",
-      "priceInr": 29,
+      "priceInr": 19,
       "mrpInr": 79,
       "discountPct": 63,
       "isFree": false,
@@ -871,7 +926,7 @@
       "format": "A4 Print-Ready PDF (Pure Light Editorial Table-Box)",
       "pages": 3,
       "fileSizeKb": 156,
-      "badge": "GS-II IR Favorite",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": false,
       "rating": 4.9,
       "reviewsCount": 103,
@@ -890,7 +945,10 @@
         "Foreign Policy",
         "MEA",
         "UPSC GS-II"
-      ]
+      ],
+      "price": 19,
+      "mrp": 79,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-EBOOK-INDIA2027",
@@ -899,7 +957,7 @@
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
       "type": "ebook",
-      "priceInr": 149,
+      "priceInr": 97,
       "mrpInr": 399,
       "discountPct": 63,
       "isFree": false,
@@ -922,7 +980,7 @@
       "format": "Digital E-Book Compendium (A4 PDF)",
       "pages": 4,
       "fileSizeKb": 174,
-      "badge": "Pro Research Edition",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 76,
@@ -941,7 +999,10 @@
         "DRDO",
         "Economy",
         "Geopolitics"
-      ]
+      ],
+      "price": 97,
+      "mrp": 399,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-FREE-SAMPLE",
@@ -993,7 +1054,7 @@
       "category": "software",
       "categoryName": "Software",
       "type": "template",
-      "priceInr": 299,
+      "priceInr": 194,
       "mrpInr": 799,
       "discountPct": 63,
       "isFree": false,
@@ -1008,7 +1069,7 @@
       "deliveryMode": "instant-digital",
       "deliveryLabel": "Instant ZIP & Setup Guide",
       "format": "HTML5 / CSS3 / Vanilla JS + PWA + SEO JSON-LD",
-      "badge": "Developer Favorite",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 58,
@@ -1027,7 +1088,10 @@
         "SEO",
         "News Template",
         "Zero-Framework"
-      ]
+      ],
+      "price": 194,
+      "mrp": 799,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-SW-PORTFOLIO",
@@ -1036,7 +1100,7 @@
       "category": "software",
       "categoryName": "Software",
       "type": "template",
-      "priceInr": 199,
+      "priceInr": 129,
       "mrpInr": 499,
       "discountPct": 60,
       "isFree": false,
@@ -1051,7 +1115,7 @@
       "deliveryMode": "instant-digital",
       "deliveryLabel": "Instant ZIP & Setup Guide",
       "format": "HTML5 / CSS3 / Vanilla JS (Single-Folder Deploy)",
-      "badge": "Zero-Framework",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": false,
       "rating": 4.8,
       "reviewsCount": 41,
@@ -1068,7 +1132,10 @@
         "HTML Template",
         "Zero-Framework",
         "Static Site"
-      ]
+      ],
+      "price": 129,
+      "mrp": 499,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-SW-CREATOR-PACK",
@@ -1077,7 +1144,7 @@
       "category": "software",
       "categoryName": "Software",
       "type": "automation-kit",
-      "priceInr": 399,
+      "priceInr": 259,
       "mrpInr": 999,
       "discountPct": 60,
       "isFree": false,
@@ -1092,7 +1159,7 @@
       "deliveryMode": "instant-digital",
       "deliveryLabel": "Instant Blueprint & Scripts Pack",
       "format": "PDF Playbook + Python/PowerShell Templates + DNS Checklists",
-      "badge": "Pro Included",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": false,
       "rating": 4.9,
       "reviewsCount": 47,
@@ -1110,7 +1177,10 @@
         "YouTube",
         "Cloudflare",
         "Python Scripts"
-      ]
+      ],
+      "price": 259,
+      "mrp": 999,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-HC-GAGANYAAN",
@@ -1119,7 +1189,7 @@
       "category": "hard-copy",
       "categoryName": "Hard Copy & Physical Products",
       "type": "printed-book",
-      "priceInr": 249,
+      "priceInr": 162,
       "mrpInr": 399,
       "discountPct": 38,
       "isFree": false,
@@ -1153,7 +1223,7 @@
       "deliveryMode": "courier-shipping",
       "deliveryLabel": "Pan-India Courier (2–4 Business Days)",
       "format": "A4 100 GSM HD Laser Color Print • Lay-Flat Spiral Binding",
-      "badge": "HD Spiral Print",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 4.9,
       "reviewsCount": 64,
@@ -1172,7 +1242,10 @@
         "ISRO",
         "Defense",
         "Courier"
-      ]
+      ],
+      "price": 162,
+      "mrp": 399,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-HC-WALLCHART",
@@ -1181,7 +1254,7 @@
       "category": "hard-copy",
       "categoryName": "Hard Copy & Physical Products",
       "type": "wall-chart",
-      "priceInr": 149,
+      "priceInr": 97,
       "mrpInr": 249,
       "discountPct": 40,
       "isFree": false,
@@ -1208,7 +1281,7 @@
       "deliveryMode": "courier-shipping",
       "deliveryLabel": "Pan-India Courier Tube (2–4 Business Days)",
       "format": "A3 (297 × 420 mm) 300 GSM Matte Laminated Print",
-      "badge": "Study Desk Essential",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": false,
       "rating": 4.9,
       "reviewsCount": 89,
@@ -1225,7 +1298,10 @@
         "ISRO Timeline",
         "DRDO",
         "UPSC Study Room"
-      ]
+      ],
+      "price": 97,
+      "mrp": 249,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-HC-CUSTOM-PRINT",
@@ -1234,7 +1310,7 @@
       "category": "hard-copy",
       "categoryName": "Hard Copy & Physical Products",
       "type": "custom-print-pack",
-      "priceInr": 199,
+      "priceInr": 129,
       "mrpInr": 349,
       "discountPct": 43,
       "isFree": false,
@@ -1262,7 +1338,7 @@
       "deliveryMode": "courier-shipping",
       "deliveryLabel": "Pan-India Courier (2–4 Business Days)",
       "format": "A4 Laser Printed & Bound Bundle (Choose Any 5 Reports)",
-      "badge": "Pick Any 5 Reports",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": false,
       "rating": 4.8,
       "reviewsCount": 52,
@@ -1279,7 +1355,10 @@
         "Study Pack",
         "UPSC Notes",
         "Courier"
-      ]
+      ],
+      "price": 129,
+      "mrp": 349,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-SRV-BUGFIX",
@@ -1288,7 +1367,7 @@
       "category": "misc-services",
       "categoryName": "Miscellaneous Services",
       "type": "technical-service",
-      "priceInr": 499,
+      "priceInr": 324,
       "mrpInr": 999,
       "discountPct": 50,
       "isFree": false,
@@ -1304,7 +1383,7 @@
       "deliveryMode": "service-brief",
       "deliveryLabel": "Remote Service • 24–48 Hrs Turnaround",
       "format": "1-on-1 Remote Technical Resolution + Verification Report",
-      "badge": "Fast 24–48h Fix",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": false,
       "rating": 4.9,
       "reviewsCount": 37,
@@ -1321,7 +1400,10 @@
         "SSL",
         "Speed Optimization",
         "Web Support"
-      ]
+      ],
+      "price": 324,
+      "mrp": 999,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-SRV-CUSTOM-WEB",
@@ -1330,7 +1412,7 @@
       "category": "misc-services",
       "categoryName": "Miscellaneous Services",
       "type": "web-build-service",
-      "priceInr": 2499,
+      "priceInr": 1624,
       "mrpInr": 4999,
       "discountPct": 50,
       "isFree": false,
@@ -1346,7 +1428,7 @@
       "deliveryMode": "service-brief",
       "deliveryLabel": "Turnkey Build • 5–7 Days Delivery",
       "format": "Custom Multi-Section Responsive Website + Free CDN Hosting Setup",
-      "badge": "Most Popular Service",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "rating": 5.0,
       "reviewsCount": 29,
@@ -1363,7 +1445,10 @@
         "SEO",
         "Cloudflare CDN",
         "Web Development"
-      ]
+      ],
+      "price": 1624,
+      "mrp": 4999,
+      "discountTag": "35% OFF Offer"
     },
     {
       "id": "BLHQ-SRV-RESEARCH",
@@ -1372,7 +1457,7 @@
       "category": "misc-services",
       "categoryName": "Miscellaneous Services",
       "type": "research-service",
-      "priceInr": 399,
+      "priceInr": 259,
       "mrpInr": 799,
       "discountPct": 50,
       "isFree": false,
@@ -1388,7 +1473,7 @@
       "deliveryMode": "service-brief",
       "deliveryLabel": "Custom Editorial PDF • 48 Hrs Delivery",
       "format": "Bespoke A4 Editorial Research PDF / Executive Slide Deck",
-      "badge": "Editorial Grade",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": false,
       "rating": 4.9,
       "reviewsCount": 44,
@@ -1405,7 +1490,10 @@
         "Policy Brief",
         "Custom Report",
         "Editorial"
-      ]
+      ],
+      "price": 259,
+      "mrp": 799,
+      "discountTag": "35% OFF Offer"
     }
   ],
   "memberships": [
@@ -1434,10 +1522,10 @@
       "id": "insider",
       "name": "HQ Insider",
       "tagline": "Best for UPSC aspirants, defense & space learners",
-      "monthlyInr": 99,
-      "yearlyInr": 899,
+      "monthlyInr": 64,
+      "yearlyInr": 584,
       "yearlySavingsPct": 24,
-      "badge": "Most Popular",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": true,
       "unlocksTiers": [
         "free",
@@ -1451,16 +1539,18 @@
         "Ad-light distraction-free reading experience across bharatlenshq.com",
         "Early access to upcoming multi-part investigative series",
         "Official HQ Insider Member badge"
-      ]
+      ],
+      "originalMonthlyInr": 99,
+      "originalYearlyInr": 899
     },
     {
       "id": "pro",
       "name": "HQ Pro Research",
       "tagline": "Complete digital vault for power researchers & creators",
-      "monthlyInr": 249,
-      "yearlyInr": 2199,
+      "monthlyInr": 162,
+      "yearlyInr": 1429,
       "yearlySavingsPct": 26,
-      "badge": "Best Value",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": false,
       "unlocksTiers": [
         "free",
@@ -1476,16 +1566,18 @@
         "Unlocks all Software Starter Templates & Creator Automation Blueprints",
         "15% member discount on all Hard Copy printed dossiers & A3 wall charts",
         "Priority topic research requests with the editorial desk"
-      ]
+      ],
+      "originalMonthlyInr": 249,
+      "originalYearlyInr": 2199
     },
     {
       "id": "patron",
       "name": "Institutional Research",
       "tagline": "For libraries, coaching academies & institutional research teams",
-      "monthlyInr": 999,
-      "yearlyInr": 8999,
+      "monthlyInr": 649,
+      "yearlyInr": 5849,
       "yearlySavingsPct": 25,
-      "badge": "Institutional",
+      "badge": "🔥 35% OFF Launch Offer",
       "featured": false,
       "unlocksTiers": [
         "free",
@@ -1501,7 +1593,9 @@
         "Quarterly printed spiral-bound master dossier couriered FREE pan-India",
         "Dedicated multi-seat institutional digital research license",
         "Quarterly 1-on-1 consulting or bespoke research dossier request included"
-      ]
+      ],
+      "originalMonthlyInr": 999,
+      "originalYearlyInr": 8999
     }
   ],
   "lastUpdated": "2026-12-26T22:27:34+05:30"
