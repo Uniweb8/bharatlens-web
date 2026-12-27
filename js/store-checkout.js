@@ -943,20 +943,15 @@
       return;
     }
 
-    // 3-TIER CHECKOUT ARCHITECTURE (27 Dec 2026):
-    // - Soft Digital PDFs/Notes: Logged-in -> 1-click direct Razorpay; Guest -> Quick Checkout Modal (Mode 2: Name+Email | Mode 3: Very Quick No-Email | Mode 1: Full Register)
+    // 3-TIER CHECKOUT ARCHITECTURE (v2.5 — 27 Dec 2026):
+    // - Soft Digital PDFs/Notes: ALWAYS display the 3-Option Selector Modal so user clearly sees & chooses:
+    //   1) 🚀 Very Quick Payment (Auto-Selected Default — No Email / No Login -> Auto-Download + On-Screen Link)
+    //   2) ⚡ Quick Payment (Name + Email -> Auto-Download + On-Screen Link + Automatic Email from orders@bharatlenshq.com)
+    //   3) 🔐 Full All-Access Account (Registration / Signed-In -> Saves to User Dashboard My Account + Email + All Store Categories)
     // - Hard Copy / Software / Services / Memberships: Full Registration (All-Access Account) Mandatory!
     const isSoftDigitalPdf = orderType === 'store' && item.category === 'soft-digital' && !item.requiresShipping && !item.requiresBrief;
-    const authUser = window.BLAuth && window.BLAuth.getUser ? window.BLAuth.getUser() : null;
 
     if (isSoftDigitalPdf) {
-      if (authUser) {
-        const rzpStatus = getRazorpayKeyStatus();
-        if (rzpStatus.ready && typeof window.Razorpay === 'function') {
-          launchInstantDigitalRazorpay(item, orderType, (authUser.displayName || 'BharatLens Member'), (authUser.email || ''));
-          return;
-        }
-      }
       renderQuickDigitalCheckoutModal(item, orderType);
       return;
     }
@@ -974,20 +969,27 @@
   }
 
   function renderQuickDigitalCheckoutModal(item, orderType) {
+    const authUser = window.BLAuth && window.BLAuth.getUser ? window.BLAuth.getUser() : null;
+    const authProfile = window.BLAuth && window.BLAuth.getProfile ? window.BLAuth.getProfile() : null;
     const subtotal = Number(item.priceInr !== undefined ? item.priceInr : (item.price || 0)) || 0;
     const mrp = Number(item.mrpInr !== undefined ? item.mrpInr : (item.mrp || 0)) || 0;
-    const totalInr = Math.max(1, subtotal);
+    const discountPct = (authUser && orderType === 'store') ? getMemberDiscountPct(item) : 0;
+    const discountInr = Math.round((subtotal * discountPct) / 100);
+    const totalInr = Math.max(1, subtotal - discountInr);
+    const signedName = (authProfile && authProfile.name) || (authUser && authUser.displayName) || '';
+    const signedEmail = (authUser && authUser.email) || '';
+
     state.activeCheckoutContext = {
       item: item,
       orderType: orderType,
       subtotalInr: subtotal,
-      discountPct: 0,
-      discountInr: 0,
+      discountPct: discountPct,
+      discountInr: discountInr,
       shippingInr: 0,
       totalInr: totalInr,
-      customerName: 'BharatLens Reader',
-      customerEmail: '',
-      customerPhone10: ''
+      customerName: signedName || 'BharatLens Reader',
+      customerEmail: signedEmail,
+      customerPhone10: (authProfile && authProfile.phone10) || ''
     };
 
     const root = getStoreModalRoot();
@@ -996,55 +998,90 @@
         '<div class="bl-modal bl-modal--wide" role="dialog" aria-modal="true" aria-labelledby="qchk-title">' +
           '<div class="bl-modal__head">' +
             '<div>' +
-              '<span class="bl-pill bl-pill--emerald" style="margin-bottom:5px;">⚡ QUICK &amp; VERY QUICK PDF CHECKOUT • 35% LAUNCH OFFER</span>' +
+              '<span class="bl-pill bl-pill--emerald" style="margin-bottom:5px;">CHOOSE YOUR CHECKOUT MODE • 🔥 35% LAUNCH OFFER</span>' +
               '<div id="qchk-title" class="bl-modal__title">' + U.esc(item.shortTitle || item.title) + '</div>' +
               '<div class="bl-modal__sub">' +
-                '<strong style="color:#0B2545;font-size:16px;">' + U.esc(U.formatINR(totalInr)) + '</strong>' +
-                (mrp > totalInr ? ' <span style="text-decoration:line-through;color:#94A3B8;margin-left:6px;">' + U.esc(U.formatINR(mrp)) + '</span> <span style="color:#059669;font-weight:800;margin-left:4px;">Special Discount Active</span>' : '') +
+                '<strong style="color:#0B2545;font-size:17px;">' + U.esc(U.formatINR(totalInr)) + '</strong>' +
+                (mrp > totalInr ? ' <span style="text-decoration:line-through;color:#94A3B8;margin-left:6px;">' + U.esc(U.formatINR(mrp)) + '</span> <span style="color:#059669;font-weight:800;margin-left:4px;">35%+ Discount Active</span>' : '') +
               '</div>' +
             '</div>' +
             '<button type="button" class="bl-modal__close" aria-label="Close" onclick="BLStore.closeModal()">&times;</button>' +
           '</div>' +
           '<div class="bl-modal__body">' +
-            // MODE 3: VERY QUICK PAYMENT (NO EMAIL, ZERO TYPING)
-            '<div style="background:#ECFDF5;border:1.5px solid #10B981;border-radius:10px;padding:14px 16px;margin-bottom:14px;">' +
-              '<div style="font-size:14px;font-weight:800;color:#065F46;margin-bottom:4px;">🚀 Option 1: Very Quick Payment (बिना Email / बिना Login — 1 Click)</div>' +
-              '<div style="font-size:12.5px;color:#064E3B;line-height:1.5;margin-bottom:10px;">कुछ भी टाइप करने की ज़रूरत नहीं! पेमेंट पूरा होते ही <strong>इसी स्क्रीन पर तुरंत Download / View PDF बटन मिल जाएगा</strong> और आपकी PDF <strong>अपने आप डाउनलोड (Auto-Download)</strong> भी हो जाएगी।</div>' +
+            // OPTION 1 (AUTO-SELECTED DEFAULT): VERY QUICK PAYMENT
+            '<div style="background:#ECFDF5;border:2px solid #059669;border-radius:10px;padding:14px 16px;margin-bottom:12px;">' +
+              '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">' +
+                '<label style="display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:900;color:#065F46;cursor:pointer;">' +
+                  '<input type="radio" name="bl-pay-mode" value="very_quick" checked /> 🚀 1. Very Quick Payment (Default — बिना Email / बिना Login)' +
+                '</label>' +
+                '<span class="bl-pill bl-pill--emerald" style="font-size:11px;">FASTEST • 1 CLICK</span>' +
+              '</div>' +
+              '<div style="font-size:12.5px;color:#064E3B;line-height:1.5;margin:0 0 10px 24px;">' +
+                '• <strong>Access:</strong> केवल Virtual PDF / Study Notes के लिए।<br/>' +
+                '• <strong>Delivery:</strong> कुछ भी टाइप करने की ज़रूरत नहीं — पेमेंट होते ही <strong>PDF अपने आप डाउनलोड (Auto-Download)</strong> होगी और <strong>इसी स्क्रीन पर Download / View बटन</strong> भी मिलेगा।' +
+              '</div>' +
               '<button type="button" class="bl-btn bl-btn--emerald bl-btn--full" style="padding:12px 18px;font-size:14.5px;font-weight:800;" onclick="BLStore.executeVeryQuickPayment()">🚀 Very Quick Pay ' + U.esc(U.formatINR(totalInr)) + ' Directly via Razorpay UPI →</button>' +
             '</div>' +
 
-            // MODE 2: QUICK PAYMENT (NAME + EMAIL FOR EMAIL COPY + ON-SCREEN LINK)
+            // OPTION 2: QUICK PAYMENT (NAME + EMAIL -> AUTO EMAIL + ON-SCREEN DOWNLOAD)
             '<div style="background:#F8FAFC;border:1.5px solid #CBD5E1;border-radius:10px;padding:14px 16px;margin-bottom:12px;">' +
-              '<div style="font-size:14px;font-weight:800;color:#0B2545;margin-bottom:8px;">⚡ Option 2: Quick Payment (Name + Email — स्क्रीन व Email दोनों पर लिंक)</div>' +
+              '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">' +
+                '<label style="display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:800;color:#0B2545;cursor:pointer;">' +
+                  '<input type="radio" name="bl-pay-mode" value="quick_email" /> ⚡ 2. Quick Payment (Name + Email — Auto-Email + Download Link)' +
+                '</label>' +
+                '<span class="bl-pill bl-pill--navy" style="font-size:11px;">NO ACCOUNT NEEDED</span>' +
+              '</div>' +
               '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-bottom:10px;">' +
                 '<div class="bl-field" style="margin-bottom:0;">' +
                   '<label class="bl-label" for="qchk-name">Your Name *</label>' +
-                  '<input class="bl-input" id="qchk-name" type="text" placeholder="Enter your name" />' +
+                  '<input class="bl-input" id="qchk-name" type="text" value="' + U.esc(signedName) + '" placeholder="Enter your name" />' +
                 '</div>' +
                 '<div class="bl-field" style="margin-bottom:0;">' +
                   '<label class="bl-label" for="qchk-email">Email Address *</label>' +
-                  '<input class="bl-input" id="qchk-email" type="email" placeholder="you@example.com" />' +
+                  '<input class="bl-input" id="qchk-email" type="email" value="' + U.esc(signedEmail) + '" placeholder="you@example.com" />' +
                 '</div>' +
               '</div>' +
-              '<ul style="font-size:12px;color:#334155;line-height:1.6;padding-left:18px;margin:0 0 12px 0;">' +
-                '<li><strong>Instant On-Screen Delivery:</strong> पेमेंट होते ही यहीं पर <strong>Download PDF</strong> और <strong>View PDF</strong> बटन तुरंत दिखाई देगा व PDF ऑटो-डाउनलोड होगी।</li>' +
-                '<li><strong>Email Copy:</strong> डाउनलोड लिंक व पेमेंट रसीद की कॉपी आपके ऊपर दिए गए Email पर भी उपलब्ध रहेगी।</li>' +
-                '<li><strong>Zero Registration / Zero Mobile Number:</strong> PDF और स्टडी नोट्स के लिए कोई अकाउंट या मोबाइल नंबर ज़रूरी नहीं है।</li>' +
-                '<li><strong>100% Secure Gateway:</strong> Razorpay PCI-DSS Live UPI / Cards / NetBanking से तुरंत सुरक्षित पेमेंट।</li>' +
-                '<li><strong>Want Full Access (Hard Copy, Software Kits, Services &amp; Memberships)?</strong> नीचे Full Registration से लॉगिन करें।</li>' +
+              '<ul style="font-size:12px;color:#334155;line-height:1.58;padding-left:20px;margin:0 0 10px 0;">' +
+                '<li><strong>Auto-Download + On-Screen Button:</strong> पेमेंट पूरा होते ही PDF ऑटो-डाउनलोड होगी और यहीं पर Download / View बटन दिखेगा।</li>' +
+                '<li><strong>Automatic Email Delivery:</strong> आपके ऊपर दिए गए Email पर <code>orders@bharatlenshq.com</code> से सीधे डाउनलोड लिंक व पेमेंट रसीद अपने आप भेजी जाएगी।</li>' +
+                '<li><strong>Zero Registration / Zero Mobile Number:</strong> बिना अकाउंट बनाए और बिना मोबाइल नंबर दिए तुरंत सुरक्षित Razorpay UPI पेमेंट।</li>' +
               '</ul>' +
               '<div id="qchk-error" class="bl-alert bl-alert--error" style="display:none;margin-bottom:10px;"></div>' +
-              '<button type="button" class="bl-btn bl-btn--navy bl-btn--full" style="padding:12px 18px;font-size:14.5px;font-weight:800;" onclick="BLStore.executeQuickEmailPayment()">⚡ Quick Pay ' + U.esc(U.formatINR(totalInr)) + ' (With Email Copy) →</button>' +
+              '<button type="button" class="bl-btn bl-btn--navy bl-btn--full" style="padding:11px 18px;font-size:14px;font-weight:800;" onclick="BLStore.executeQuickEmailPayment()">⚡ Quick Pay ' + U.esc(U.formatINR(totalInr)) + ' (With Automatic Email + Download) →</button>' +
             '</div>' +
 
-            // MODE 1: FULL REGISTRATION LINK
-            '<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:12.5px;color:#475569;">' +
-              '<span><strong>Option 3 (All-Access):</strong> Hard Copy, Software, Services व Lifetime Library के लिए अकाउंट बनाएँ।</span>' +
-              '<button type="button" class="bl-btn bl-btn--outline bl-btn--sm" onclick="BLStore.closeModal(); if(window.BLAuth && window.BLAuth.openAuthModal) window.BLAuth.openAuthModal(\'signup\');">🔐 Full Register / Sign In</button>' +
+            // OPTION 3: FULL ALL-ACCESS REGISTRATION / SIGNED-IN DASHBOARD
+            '<div style="background:#EFF6FF;border:1.5px solid #93C5FD;border-radius:10px;padding:13px 16px;">' +
+              '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">' +
+                '<label style="display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;color:#1E3A8A;cursor:pointer;">' +
+                  '<input type="radio" name="bl-pay-mode" value="full_account" /> 🔐 3. All-Access Registered Account (User Dashboard + Lifetime Library)' +
+                '</label>' +
+                '<span class="bl-pill bl-pill--gold" style="font-size:11px;">ALL ACCESS</span>' +
+              '</div>' +
+              '<div style="font-size:12px;color:#1E3A8A;line-height:1.55;margin:0 0 10px 24px;">' +
+                '• <strong>Full Store Access:</strong> PDFs + <strong>Hard Copy Printed Dossiers + Software Kits + Custom Services + Memberships</strong> सभी खरीद सकते हैं।<br/>' +
+                '• <strong>Permanent User Dashboard:</strong> आपके सभी ऑर्डर और PDF हमेशा के लिए <strong>My Account → Digital Library &amp; Orders</strong> में सेव रहेंगे + Email कॉपी भी मिलेगी।' +
+              '</div>' +
+              (authUser
+                ? '<button type="button" class="bl-btn bl-btn--gold bl-btn--full" style="padding:11px 18px;font-size:13.5px;font-weight:800;" onclick="BLStore.executeRegisteredAccountPayment()">✅ Pay ' + U.esc(U.formatINR(totalInr)) + ' as ' + U.esc(signedEmail) + ' (Save to Dashboard + Email) →</button>'
+                : '<button type="button" class="bl-btn bl-btn--outline bl-btn--full" style="padding:10px 16px;font-size:13.5px;font-weight:800;" onclick="BLStore.closeModal(); if(window.BLAuth && window.BLAuth.openAuthModal) window.BLAuth.openAuthModal(\'signup\');">🔐 Register / Sign In for Full All-Access &amp; Dashboard →</button>') +
             '</div>' +
           '</div>' +
         '</div>' +
       '</div>';
+  }
+
+  function executeRegisteredAccountPayment() {
+    const ctx = state.activeCheckoutContext;
+    if (!ctx || !ctx.item) return;
+    const authUser = window.BLAuth && window.BLAuth.getUser ? window.BLAuth.getUser() : null;
+    if (!authUser) {
+      closeModal();
+      if (window.BLAuth && window.BLAuth.openAuthModal) window.BLAuth.openAuthModal('signup');
+      return;
+    }
+    closeModal();
+    launchInstantDigitalRazorpay(ctx.item, ctx.orderType, ctx.customerName || authUser.displayName || 'BharatLens Member', authUser.email || '');
   }
 
   function executeVeryQuickPayment() {
@@ -1498,6 +1535,25 @@
           triggerDigitalDownload(ctx.item);
         }
 
+        // Automatic Server-Side PDF Link & Receipt Email via Cloudflare Email Sending (orders@bharatlenshq.com)
+        if (ctx.customerEmail && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ctx.customerEmail)) {
+          fetch('https://bharatlenshq.com/api/send-receipt', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              email: ctx.customerEmail,
+              name: ctx.customerName || 'Reader',
+              itemTitle: ctx.item.shortTitle || ctx.item.title,
+              orderId: pendingOrderId,
+              paymentId: paymentId,
+              amountInr: ctx.totalInr,
+              fileUrl: ctx.item.fileUrl || ctx.item.file || ''
+            })
+          }).then(function (r) { return r.json(); }).then(function (res) {
+            if (res && res.ok) window.showToast('📧 PDF download link & receipt sent to ' + ctx.customerEmail, 'success');
+          }).catch(function () {});
+        }
+
         renderOrderConfirmedModal(order, ctx.item);
       },
       modal: {
@@ -1794,6 +1850,7 @@
     executeRazorpayPayment: executeRazorpayPayment,
     executeVeryQuickPayment: executeVeryQuickPayment,
     executeQuickEmailPayment: executeQuickEmailPayment,
+    executeRegisteredAccountPayment: executeRegisteredAccountPayment,
     executeSandboxPreviewOrder: executeSandboxPreviewOrder,
     executeDirectEmailOrderRequest: executeDirectEmailOrderRequest,
     printReceipt: printReceipt
