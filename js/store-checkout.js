@@ -1537,21 +1537,7 @@
 
         // Automatic Server-Side PDF Link & Receipt Email via Cloudflare Email Sending (orders@bharatlenshq.com)
         if (ctx.customerEmail && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ctx.customerEmail)) {
-          fetch('https://bharatlenshq.com/api/send-receipt', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              email: ctx.customerEmail,
-              name: ctx.customerName || 'Reader',
-              itemTitle: ctx.item.shortTitle || ctx.item.title,
-              orderId: pendingOrderId,
-              paymentId: paymentId,
-              amountInr: ctx.totalInr,
-              fileUrl: ctx.item.fileUrl || ctx.item.file || ''
-            })
-          }).then(function (r) { return r.json(); }).then(function (res) {
-            if (res && res.ok) window.showToast('📧 PDF download link & receipt sent to ' + ctx.customerEmail, 'success');
-          }).catch(function () {});
+          sendPdfReceiptEmail(ctx.customerEmail, ctx.customerName || 'BharatLens HQ Reader', ctx.item.shortTitle || ctx.item.title, pendingOrderId, paymentId, ctx.totalInr, ctx.item.fileUrl || ctx.item.file || '');
         }
 
         renderOrderConfirmedModal(order, ctx.item);
@@ -1692,6 +1678,41 @@
     renderOrderConfirmedModal(order, ctx.item);
   }
 
+  function sendPdfReceiptEmail(toEmail, custName, itemTitle, orderId, paymentId, amountInr, fileUrl) {
+    return fetch('https://bharatlenshq.com/api/send-receipt', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: toEmail,
+        name: custName || 'BharatLens HQ Reader',
+        itemTitle: itemTitle,
+        orderId: orderId,
+        paymentId: paymentId,
+        amountInr: amountInr,
+        fileUrl: fileUrl
+      })
+    }).then(function (r) { return r.json(); }).then(function (res) {
+      if (res && res.ok) {
+        window.showToast('📧 PDF download link & receipt sent to ' + toEmail, 'success');
+      } else {
+        window.showToast('Could not send email copy — use the instant Download button on screen.', 'warning');
+      }
+      return res;
+    }).catch(function () {
+      window.showToast('Email service busy — use the instant Download button on screen.', 'warning');
+      return { ok: false };
+    });
+  }
+
+  function resendOrderEmail(orderId, paymentId, itemTitle, amountInr, fileUrl) {
+    const inp = document.getElementById('ord-resend-email');
+    const em = (inp && inp.value || '').trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) {
+      return window.showToast('Please enter a valid email address.', 'warning');
+    }
+    sendPdfReceiptEmail(em, 'BharatLens HQ Reader', itemTitle, orderId, paymentId, amountInr, fileUrl);
+  }
+
   // ---------------------------------------------------------------------------
   // UPGRADE 3: Instant Automated Delivery Confirmation Screen + Print Receipt
   // ---------------------------------------------------------------------------
@@ -1743,7 +1764,18 @@
                 '<div style="font-size:13px;font-weight:700;color:#0B2545;margin-top:4px;">Saved to My Account → Digital Library & Orders.</div>' +
               '</div>' +
               '<div class="bl-card" style="padding:14px;background:#F8FAFD;border-color:#CBD5E1;">' +
-                '<div style="font-size:11px;font-weight:800;color:#475569;text-transform:uppercase;">3. Receipt & Support</div>' +
+                '<div style="font-size:11px;font-weight:800;color:#475569;text-transform:uppercase;">3. Email Delivery Copy</div>' +
+                '<div style="font-size:12.5px;font-weight:700;color:#0B2545;margin-top:4px;">' +
+                  (order.customerEmail ? ('Auto-sent to ' + U.esc(order.customerEmail)) : 'Optional: Enter email below to get PDF link in inbox.') +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+            (isDigital && order.paymentId && String(order.paymentId).indexOf('pay_') === 0
+              ? '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:#F8FAFC;border:1px solid #CBD5E1;border-radius:8px;padding:10px 12px;margin-bottom:14px;">' +
+                  '<input id="ord-resend-email" class="bl-input" type="email" value="' + U.esc(order.customerEmail || '') + '" placeholder="Send / Resend PDF link to email..." style="flex:1;min-width:200px;margin:0;" />' +
+                  '<button type="button" class="bl-btn bl-btn--navy bl-btn--sm" onclick="BLStore.resendOrderEmail(\'' + U.esc(order.orderId) + '\',\'' + U.esc(order.paymentId) + '\',\'' + U.esc(order.itemTitle).replace(/'/g, '') + '\',' + Number(order.totalInr || 0) + ',\'' + U.esc((item && (item.fileUrl || item.file)) || '') + '\')">📧 Send PDF to Email</button>' +
+                '</div>'
+              : '') +
                 '<div style="font-size:13px;font-weight:700;color:#0B2545;margin-top:4px;">Print Receipt PDF or copy via ' + SUPPORT_EMAIL + '.</div>' +
               '</div>' +
             '</div>' +
@@ -1851,6 +1883,7 @@
     executeVeryQuickPayment: executeVeryQuickPayment,
     executeQuickEmailPayment: executeQuickEmailPayment,
     executeRegisteredAccountPayment: executeRegisteredAccountPayment,
+    resendOrderEmail: resendOrderEmail,
     executeSandboxPreviewOrder: executeSandboxPreviewOrder,
     executeDirectEmailOrderRequest: executeDirectEmailOrderRequest,
     printReceipt: printReceipt
