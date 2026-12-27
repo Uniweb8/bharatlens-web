@@ -61,6 +61,29 @@
   ],
   "products": [
     {
+      "id": "note-d6l4-chenab-bridge-zojila-himalayan-corridor-2026",
+      "category": "soft-digital",
+      "badge": "GLOBAL DOSSIER #10 • 35% OFF",
+      "title": "Chenab Rail Bridge (359m) & Zojila Tunnel (14.15 km) — 6-Page Global Engineering Dossier (PDF)",
+      "shortTitle": "Chenab Bridge & Zojila Corridor Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "mrpInr": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD Metrics • Primary-Source Verified",
+      "description": "Complete 6-page international intelligence dossier on India's ₹43,780 Cr ($5.2B) USBRL & 359m Chenab Arch Bridge plus the 14.15 km Zojila Ladakh Tunnel — engineering benchmarks, global bridge comparisons, and economic/defense impact.",
+      "cover": "/assets/covers/d6l4_chenab_bridge_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D6L4_Chenab_Bridge_Zojila_Himalayan_Corridor_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D6L4_Chenab_Bridge_Zojila_Himalayan_Corridor_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Chenab Bridge",
+        "USBRL",
+        "Zojila Tunnel",
+        "Himalayan Infrastructure"
+      ]
+    },
+    {
       "id": "note-d6l3-jewar-airport-bharat-6g-vision-2026",
       "title": "Jewar $3.5B 6-Runway Mega Airport & Bharat 6G Patent Push — Global Intelligence Dossier #09",
       "titleHi": "जेवर ₹29,560 Cr मेगा एयरपोर्ट व Bharat 6G विज़न — ग्लोबल डोसियर #09",
@@ -1714,5 +1737,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-27T11:27:35+05:30"
+  "lastUpdated": "2026-12-27T12:01:40+05:30"
 }

@@ -4,9 +4,51 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-27T11:27:35+05:30"
+    "lastUpdated": "2026-12-27T12:01:40+05:30"
   },
   "articles": [
+    {
+      "id": "chenab-rail-bridge-359m-usbrl-kashmir-kanyakumari-rail-link-2026",
+      "title": "359m Chenab Rail Bridge & ₹43,780 Cr ($5.2B) USBRL: How India Built the World's Highest Railway Arch",
+      "category": "Infrastructure & Engineering",
+      "date": "2026-12-27",
+      "readTime": "6 min read",
+      "cover": "/assets/covers/d6l4_chenab_bridge_cover.jpg",
+      "excerpt": "Rising 35 meters higher than the Eiffel Tower, India's 359m Chenab Bridge and the 272-km USBRL corridor permanently integrate the Kashmir Valley into India's national all-weather rail grid.",
+      "content": [
+        "Standing 359 meters above the Chenab riverbed in Jammu & Kashmir's Reasi district — 35 meters taller than Paris's Eiffel Tower — the Chenab Rail Bridge represents one of the most formidable civil engineering achievements of the 21st century. As the centerpiece of the ₹43,780 Crore ($5.2 Billion) Udhampur–Srinagar–Baramulla Rail Link (USBRL), it completes India's first direct all-weather railway connection from Kashmir to Kanyakumari.",
+        "Engineered with 28,660 tonnes of high-grade fabricated steel for a 120-year service life, the 1,315-meter-long bridge features a 467-meter main steel arch capable of withstanding 266 km/h Himalayan winds, Seismic Zone-V earthquakes, and severe blast loads. Construction required deploying two of the world's longest cable cranes (915m span) across steep dolomite cliffs where conventional bottom-up piers were impossible.",
+        "Economically, the 272-km USBRL corridor — comprising 36 tunnels totaling 119 km (including India's longest 12.77-km T-50 transportation tunnel) and 943 bridges — eliminates winter highway blockages that previously cost Kashmir's apple and saffron exporters over ₹1,000 Crore ($120M) in seasonal spoilage.",
+        "Strategically, high-capacity Vande Bharat and freight operations through the Pir Panjal range compress logistics timelines across Northern India, transforming regional commerce, year-round tourism, and national security infrastructure simultaneously."
+      ],
+      "sources": [
+        "Ministry of Railways (PIB)",
+        "Konkan Railway Corporation Ltd.",
+        "Northern Railway USBRL Engineering Brief"
+      ],
+      "featured": true
+    },
+    {
+      "id": "zojila-tunnel-14km-ladakh-all-weather-himalayan-corridor-2026",
+      "title": "14.15 km Zojila Tunnel (₹6,809 Cr / $810M): Asia's Longest High-Altitude Corridor Ending Ladakh's Winter Isolation",
+      "category": "Defense & Strategic Corridors",
+      "date": "2026-12-27",
+      "readTime": "5 min read",
+      "cover": "/assets/covers/d6l4_zojila_tunnel_cover.jpg",
+      "excerpt": "At 11,578 feet elevation, India's 14.15-km Zojila Tunnel cuts the treacherous 3.5-hour Srinagar–Ladakh mountain crossing to 15 minutes — opening 365-day commercial and defense connectivity.",
+      "content": [
+        "Situated at an unforgiving altitude of 11,578 feet (3,528 meters) on NH-1 between Sonamarg and Drass, the Zojila Pass has historically severed Ladakh from the Kashmir Valley for nearly six months every winter under 40-foot snowdrifts and sub-zero avalanches.",
+        "India's ₹6,809 Crore ($810 Million) Zojila Tunnel — stretching 14.15 km as Asia's longest bi-directional high-altitude highway tunnel — permanently eliminates this seasonal chokepoint. Paired with the 6.5-km Z-Morh Tunnel, it creates an uninterrupted 365-day corridor from Srinagar to Kargil and Leh.",
+        "Travel time across the pass drops from a hazardous 3–3.5 hours to just 15 minutes at an 80 km/h design speed, equipped with transverse ventilation, emergency lay-bys every 750 meters, automated fire-suppression, and real-time CCTV telemetry.",
+        "Beyond transforming tourism, education, and winter commerce for Ladakh's residents, the Zojila corridor fundamentally upgrades India's Northern Border defense logistics — drastically reducing reliance on expensive winter airlifts."
+      ],
+      "sources": [
+        "Ministry of Road Transport & Highways (MoRTH)",
+        "NHIDCL Project Status",
+        "PIB Defense & Infrastructure Releases"
+      ],
+      "featured": false
+    },
     {
       "id": "noida-international-airport-jewar-29560-crore-6-runways-mega-hub-2026",
       "title": "Noida International Airport (Jewar) ₹29,560 Cr ($3.5B) Mega Hub: Inside India's 6-Runway, 70M-Passenger Aviation Gateway",
@@ -49,7 +91,7 @@
         "PIB India (2026)",
         "Ministry of Civil Aviation (MoCA)"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "bharat-6g-vision-india-10-percent-global-patents-satellite-ntn-2026",
