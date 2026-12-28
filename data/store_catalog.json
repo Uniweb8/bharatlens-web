@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d7l4-india-private-space-44b-inspace-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #15 • 35% OFF",
+      "title": "India's $44B Private Space Boom (₹1,000 Cr VC Fund, Skyroot & Agnikul) — Global Dossier #15 (PDF)",
+      "shortTitle": "$44B Private Space Boom & IN-SPACe VC Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page deep-tech & orbital economics dossier detailing India's ₹1,000 Cr Antariksh Space VC Fund (₹10–60 Cr per startup), Skyroot Vikram-1, Agnikul 3D-printed engines, 100% FDI & 250+ private space firms.",
+      "description": "6-page deep-tech & orbital economics dossier detailing India's ₹1,000 Cr Antariksh Space VC Fund (₹10–60 Cr per startup), Skyroot Vikram-1, Agnikul 3D-printed engines, 100% FDI & 250+ private space firms.",
+      "cover": "/assets/covers/D7L4_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D7L4_India_Private_Space_Economy_44B_INSPACE_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D7L4_India_Private_Space_Economy_44B_INSPACE_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Private Space",
+        "IN-SPACe",
+        "Skyroot Vikram-1",
+        "Agnikul"
+      ]
+    },
+    {
+      "id": "kit-d7l4-india-private-space-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "India $44B Private Space Boom & ₹1,000 Cr VC Fund — 4-File Research Kit (PDF + Poster + CSV + 5 Slides)",
+      "shortTitle": "$44B Private Space Boom — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "4-file spacetech research bundle featuring India's ₹1,000 Cr Antariksh VC Fund, 100% FDI matrix CSV, Skyroot/Agnikul breakthroughs, HD poster & 5-slide briefing deck.",
+      "description": "4-file spacetech research bundle featuring India's ₹1,000 Cr Antariksh VC Fund, 100% FDI matrix CSV, Skyroot/Agnikul breakthroughs, HD poster & 5-slide briefing deck.",
+      "cover": "/assets/covers/kit_D7L4_India_Private_Space_44B_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D7L4_India_Private_Space_44B_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D7L4_India_Private_Space_Economy_44B_INSPACE_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "Private Space",
+        "IN-SPACe",
+        "Skyroot Vikram-1",
+        "Agnikul"
+      ]
+    },
+    {
       "id": "note-d7l3-india-defense-exports-38424cr-agniv-mirv-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -1965,5 +2022,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-28T10:40:46+05:30"
+  "lastUpdated": "2026-12-28T10:53:02+05:30"
 }

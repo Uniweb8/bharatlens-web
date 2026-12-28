@@ -4,9 +4,104 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-28T10:40:46+05:30"
+    "lastUpdated": "2026-12-28T10:53:02+05:30"
   },
   "articles": [
+    {
+      "id": "india-1000-crore-inspace-antariksh-vc-fund-44-billion-space-economy-2026",
+      "title": "₹1,000 Cr Antariksh VC Fund & $44B Space Economy: How IN-SPACe & 250+ Startups Are Turning India Into a Private Orbital Hub",
+      "category": "Space & Deep Tech",
+      "series": "ISRO & Private Space",
+      "date": "2026-12-28",
+      "readTime": "6 min read",
+      "summary": "Operationalized via SIDBI Venture Capital under IN-SPACe with ₹10–60 Cr tickets across ~40 firms, India's ₹1,000 Cr Space VC Fund and 100% FDI reforms are scaling a $44B space economy.",
+      "keyStats": [
+        {
+          "value": "$44B",
+          "label": "2033 Space Target"
+        },
+        {
+          "value": "₹1,000 Cr",
+          "label": "Antariksh VC Corpus"
+        },
+        {
+          "value": "₹10–60 Cr",
+          "label": "Per-Startup Ticket"
+        },
+        {
+          "value": "250+ Firms",
+          "label": "Active Space NGEs"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "From State Monopoly to a $44 Billion Public-Private Engine",
+          "body": "Building on the Indian Space Policy 2023 and 100% automatic FDI in satellite components, India has operationalized the Union Cabinet's ₹1,000 Crore Antariksh Venture Capital Fund under IN-SPACe (managed by SIDBI Venture Capital) to scale roughly 40 growth-stage and late-growth-stage space companies."
+        },
+        {
+          "heading": "How the ₹10–60 Crore Ticket Structure Solves Deep-Tech Capital Gaps",
+          "body": "Hardware spacetech demands patient capital that conventional consumer VCs rarely supply. By offering ₹10–30 Crore for growth-stage startups and ₹30–60 Crore for late-growth enterprises — alongside the Technology Adoption Fund (TAF) and Seed Fund — India is curbing aerospace brain drain and anchoring IP domestically."
+        },
+        {
+          "heading": "Quadrupling India's Global Space Share from 2% to 8%",
+          "body": "With over 250 active space startups spanning small-sat launches, hyperspectral Earth observation, and satellite IoT, India is positioned to expand its space economy toward $40–45 Billion over the coming decade while ISRO leads deep-space frontiers like Gaganyaan, Chandrayaan-4, and BAS-2035."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB)",
+        "IN-SPACe / ISRO Official Releases",
+        "SIDBI Venture Capital Framework"
+      ],
+      "featured": true,
+      "cover": "/assets/covers/D7L4_art1_cover.jpg"
+    },
+    {
+      "id": "skyroot-vikram-1-agnikul-3d-printed-rockets-india-private-launch-2026",
+      "title": "Skyroot Vikram-1 & Agnikul's 3D-Printed Rocket Engines: Inside India's Private Orbital Launch Revolution",
+      "category": "Space & Deep Tech",
+      "series": "ISRO & Private Space",
+      "date": "2026-12-28",
+      "readTime": "5 min read",
+      "summary": "From Skyroot Aerospace's orbital Vikram-1 launcher to Agnikul Cosmos's 3D-printed semi-cryogenic engines and private Dhanush launchpad, Indian NGEs are disrupting global small-sat access.",
+      "keyStats": [
+        {
+          "value": "Vikram-1",
+          "label": "Skyroot Orbital Rocket"
+        },
+        {
+          "value": "3D-Printed",
+          "label": "Agnikul Cryo Engine"
+        },
+        {
+          "value": "Dhanush",
+          "label": "1st Private Launchpad"
+        },
+        {
+          "value": "100% FDI",
+          "label": "Space Components"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Skyroot Aerospace: Validating Commercial Orbital Access",
+          "body": "Following up its pioneering sub-orbital Vikram-S pathfinder under Mission Prarambh, Hyderabad-based Skyroot Aerospace propelled Indian private rocketry into global commercial contention with its Vikram-1 orbital launch vehicle designed for rapid, dedicated Low Earth Orbit (LEO) satellite deployment."
+        },
+        {
+          "heading": "Agnikul Cosmos: Single-Piece 3D-Printed Engines & Private Launchpad",
+          "body": "Operating from India's first private launchpad (Dhanush) at Sriharikota, Chennai-based Agnikul Cosmos pioneered single-piece 3D-printed semi-cryogenic rocket engines powering its customizable Agnibaan vehicle — slashing engine manufacturing timelines from months to days."
+        },
+        {
+          "heading": "Why Global Constellation Operators Are Watching India",
+          "body": "Combining shared ISRO range facilities via IN-SPACe with 60–70% lower engineering costs gives Indian private launch providers an enduring price-and-turnaround edge across Asia, Africa, and Europe."
+        }
+      ],
+      "sources": [
+        "IN-SPACe / PIB Official Releases",
+        "ISRO Private Sector Briefings"
+      ],
+      "featured": false,
+      "cover": "/assets/covers/D7L4_art2_cover.jpg"
+    },
     {
       "id": "india-record-38424-crore-defense-exports-fy26-62-percent-surge-2026",
       "title": "India's Defense Exports Surge +62.66% to All-Time Record ₹38,424 Cr ($4.6B) in FY25–26: Inside the ₹1.78 Lakh Cr Production Boom",
@@ -56,7 +151,7 @@
         "DD News Official Defense Report",
         "Department of Defence Production"
       ],
-      "featured": true,
+      "featured": false,
       "cover": "/assets/covers/D7L3_art1_cover.jpg"
     },
     {
