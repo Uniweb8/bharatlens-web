@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d7l3-india-defense-exports-38424cr-agniv-mirv-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #14 • 35% OFF",
+      "title": "India Record ₹38,424 Cr (+62.7%) Defense Exports & Agni-V MIRV — Global Dossier #14 (PDF)",
+      "shortTitle": "₹38,424 Cr Defense Exports & Agni-V MIRV Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page defense economics & strategic deterrence dossier breaking down India's all-time high FY25–26 defense exports (₹38,424 Cr, +62.66% YoY), ₹1.78 Lakh Cr production, Agni-V MIRV Mission Divyastra & LCA Tejas Mk1A.",
+      "description": "6-page defense economics & strategic deterrence dossier breaking down India's all-time high FY25–26 defense exports (₹38,424 Cr, +62.66% YoY), ₹1.78 Lakh Cr production, Agni-V MIRV Mission Divyastra & LCA Tejas Mk1A.",
+      "cover": "/assets/covers/D7L3_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D7L3_India_Defense_Exports_38424Cr_AgniV_MIRV_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D7L3_India_Defense_Exports_38424Cr_AgniV_MIRV_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Defense Exports",
+        "Agni-V MIRV",
+        "Tejas Mk1A",
+        "DRDO"
+      ]
+    },
+    {
+      "id": "kit-d7l3-india-defense-exports-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "India ₹38,424 Cr Defense Exports & Agni-V MIRV — 4-File Research Kit (PDF + Poster + CSV + 5 Slides)",
+      "shortTitle": "Defense Exports & Agni-V MIRV — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file defense intelligence kit with FY25–26 MoD verified export & production CSV dataset, 1400×1800 HD poster, 6-page PDF & 5-slide briefing deck.",
+      "description": "Complete 4-file defense intelligence kit with FY25–26 MoD verified export & production CSV dataset, 1400×1800 HD poster, 6-page PDF & 5-slide briefing deck.",
+      "cover": "/assets/covers/kit_D7L3_India_Defense_Exports_AgniV_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D7L3_India_Defense_Exports_AgniV_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D7L3_India_Defense_Exports_38424Cr_AgniV_MIRV_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "Defense Exports",
+        "Agni-V MIRV",
+        "Tejas Mk1A",
+        "DRDO"
+      ]
+    },
+    {
       "id": "note-d7l2-delhi-mumbai-1386km-expressway-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -1908,5 +1965,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-28T10:25:23+05:30"
+  "lastUpdated": "2026-12-28T10:40:46+05:30"
 }

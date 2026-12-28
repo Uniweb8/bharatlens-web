@@ -4,9 +4,109 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-28T10:25:23+05:30"
+    "lastUpdated": "2026-12-28T10:40:46+05:30"
   },
   "articles": [
+    {
+      "id": "india-record-38424-crore-defense-exports-fy26-62-percent-surge-2026",
+      "title": "India's Defense Exports Surge +62.66% to All-Time Record ₹38,424 Cr ($4.6B) in FY25–26: Inside the ₹1.78 Lakh Cr Production Boom",
+      "category": "Defense & Security",
+      "series": "India Defense Sovereignty",
+      "date": "2026-12-28",
+      "readTime": "6 min read",
+      "summary": "Ministry of Defence FY25–26 data reveals a historic +62.66% surge in Indian defense exports to ₹38,424 Cr across 80+ countries, powered by a +151% DPSU leap and ₹1.78 Lakh Cr total production.",
+      "keyStats": [
+        {
+          "value": "₹38,424 Cr",
+          "label": "FY26 Record Exports"
+        },
+        {
+          "value": "+62.66%",
+          "label": "1-Year Export Jump"
+        },
+        {
+          "value": "₹1.78L Cr",
+          "label": "Domestic Production"
+        },
+        {
+          "value": "80+ Nations",
+          "label": "Global Buyers"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "From Top Global Importer to Rising Arms Exporter",
+          "body": "According to official Ministry of Defence and PIB figures for Financial Year 2025–26, India's defense exports surged an extraordinary 62.66% year-on-year — jumping from ₹23,622 Crore in FY24–25 to an all-time record ₹38,424 Crore (~$4.6 Billion), reaching over 80 buyer nations worldwide."
+        },
+        {
+          "heading": "Both DPSUs (+151%) and Private Industry Deliver",
+          "body": "Defence Public Sector Undertakings (DPSUs) generated 54.84% of exports (₹21,071 Crore), marking a 151% leap over the prior year, while India's private defense manufacturers contributed 45.16% (₹17,353 Crore) with steady 14% expansion."
+        },
+        {
+          "heading": "₹1.78 Lakh Crore All-Time Production Peak",
+          "body": "Total domestic defense production climbed 15.6% to a record ₹1.78 Lakh Crore (up from ₹1.54 Lakh Crore in FY24–25), with private sector manufacturing hitting a historic ₹42,000 Crore (24% share)."
+        },
+        {
+          "heading": "Why Global Buyers Are Turning to Made-in-India Systems",
+          "body": "Streamlined online export authorizations, competitive pricing, high reliability across harsh environments, and multi-aligned diplomacy make Indian artillery, rockets, radars, patrol ships, and avionics highly attractive across the Indo-Pacific, Middle East, Africa, and Europe."
+        }
+      ],
+      "sources": [
+        "Ministry of Defence (PIB FY25–26 Release)",
+        "DD News Official Defense Report",
+        "Department of Defence Production"
+      ],
+      "featured": true,
+      "cover": "/assets/covers/D7L3_art1_cover.jpg"
+    },
+    {
+      "id": "drdo-agni-v-mirv-mission-divyastra-tejas-mk1a-strategic-shield-2026",
+      "title": "Mission Divyastra (Agni-V MIRV) & LCA Tejas Mk1A: How Indigenous Missiles & Fighters Anchor India's Strategic Deterrence",
+      "category": "Defense & Security",
+      "series": "India Defense Sovereignty",
+      "date": "2026-12-28",
+      "readTime": "5 min read",
+      "summary": "From DRDO's multi-warhead Agni-V MIRV placing India in an elite 5-nation deterrence club to AESA-equipped LCA Tejas Mk1A fighters modernizing the IAF, indigenous tech drives India's security doctrine.",
+      "keyStats": [
+        {
+          "value": "Agni-V MIRV",
+          "label": "Multi-Warhead ICBM"
+        },
+        {
+          "value": "Tejas Mk1A",
+          "label": "AESA + EW + BVR"
+        },
+        {
+          "value": "500+ MSMEs",
+          "label": "Aerospace Supply Chain"
+        },
+        {
+          "value": "5-Nation Club",
+          "label": "Global MIRV Elite"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Mission Divyastra: Why MIRV Changes Deterrence Math",
+          "body": "DRDO's flight validation of the Agni-V ballistic missile equipped with Multiple Independently Targetable Re-entry Vehicles (MIRV) under Mission Divyastra inducted India into an elite handful of nations capable of deploying multiple warheads at distinct targets from a single canisterized missile."
+        },
+        {
+          "heading": "LCA Tejas Mk1A: Modernizing the IAF Fleet",
+          "body": "Alongside strategic missiles, HAL's indigenous LCA Tejas Mk1A integrates Active Electronically Scanned Array (AESA) radar, modern electronic warfare self-protection pods, and beyond-visual-range (BVR) missiles — forming the backbone of IAF squadron replenishment and future fighter export campaigns."
+        },
+        {
+          "heading": "Feeding the Next Leap: AMCA 5th-Gen & Project Kusha",
+          "body": "The avionics, metallurgy, and propulsion supply chains built for Tejas and Agni-V directly de-risk India's upcoming ₹15,000 Crore AMCA 5th-generation stealth fighter and ₹21,700 Crore Project Kusha 350-km air-defense shield."
+        }
+      ],
+      "sources": [
+        "DRDO / Ministry of Defence (PIB)",
+        "Hindustan Aeronautics Limited (HAL)",
+        "Press Information Bureau (PIB)"
+      ],
+      "featured": false,
+      "cover": "/assets/covers/D7L3_art2_cover.jpg"
+    },
     {
       "id": "delhi-mumbai-expressway-1386km-1-lakh-crore-12-hours-2026",
       "title": "Delhi–Mumbai 1,386 km Expressway (₹1 Lakh Cr / $11.8B): Inside India's Longest 8-Lane Highway Cutting Travel to 12 Hours",
@@ -56,7 +156,7 @@
         "Ministry of Road Transport & Highways (MoRTH)",
         "Press Information Bureau (PIB)"
       ],
-      "featured": true,
+      "featured": false,
       "cover": "/assets/covers/D7L2_art1_cover.jpg"
     },
     {
