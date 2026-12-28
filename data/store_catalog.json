@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d7l1-imec-corridor-chabahar-10yr-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #12 • 35% OFF",
+      "title": "IMEC Trade Corridor (-40% Time / -30% Cost) & Chabahar 10-Year Deal — Global Dossier #12 (PDF)",
+      "shortTitle": "IMEC Corridor & Chabahar 10-Yr Deal Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page international geopolitics & maritime logistics dossier comparing India's IMEC corridor & Chabahar Port 10-year IPGL contract ($120M + $250M LoC) against China's BRI and traditional Suez shipping lanes.",
+      "description": "6-page international geopolitics & maritime logistics dossier comparing India's IMEC corridor & Chabahar Port 10-year IPGL contract ($120M + $250M LoC) against China's BRI and traditional Suez shipping lanes.",
+      "cover": "/assets/covers/D7L1_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D7L1_IMEC_Corridor_Chabahar_10Yr_Deal_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D7L1_IMEC_Corridor_Chabahar_10Yr_Deal_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "IMEC",
+        "Chabahar Port",
+        "Geopolitics",
+        "Maritime Trade"
+      ]
+    },
+    {
+      "id": "kit-d7l1-imec-chabahar-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "IMEC Corridor & Chabahar 10-Yr Deal — 4-File Time-Saver Research Kit (PDF + Poster + CSV + 5 Slides)",
+      "shortTitle": "IMEC & Chabahar — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file analyst kit comparing IMEC (-40% time, -30% cost), Chabahar ($370M 10-yr deal), INSTC & Suez routes — ready for Excel, PowerPoint & research desks.",
+      "description": "Complete 4-file analyst kit comparing IMEC (-40% time, -30% cost), Chabahar ($370M 10-yr deal), INSTC & Suez routes — ready for Excel, PowerPoint & research desks.",
+      "cover": "/assets/covers/kit_D7L1_IMEC_Chabahar_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D7L1_IMEC_Chabahar_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D7L1_IMEC_Corridor_Chabahar_10Yr_Deal_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "IMEC",
+        "Chabahar Port",
+        "Geopolitics",
+        "Maritime Trade"
+      ]
+    },
+    {
       "id": "kit-india-2026-megaprojects-4file-master",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -1794,5 +1851,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-28T09:25:12+05:30"
+  "lastUpdated": "2026-12-28T10:08:51+05:30"
 }

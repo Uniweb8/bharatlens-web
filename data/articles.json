@@ -4,9 +4,113 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-27T12:17:05+05:30"
+    "lastUpdated": "2026-12-28T10:08:51+05:30"
   },
   "articles": [
+    {
+      "id": "imec-india-middle-east-europe-corridor-40-percent-faster-trade-2026",
+      "title": "IMEC Trade Corridor (40% Faster, 30% Cheaper): How India's Multi-Modal Route to Europe Reshapes Global Logistics",
+      "category": "Geopolitics & Maritime",
+      "series": "India Global Connectivity",
+      "date": "2026-12-28",
+      "readTime": "6 min read",
+      "summary": "Connecting India to Europe via UAE, Saudi Arabia, Jordan, Israel & Greece, IMEC combines ship-to-rail freight, clean hydrogen pipelines & subsea fiber to cut transit time 40% and logistics costs 30%.",
+      "keyStats": [
+        {
+          "value": "40% Faster",
+          "label": "India–Europe Transit"
+        },
+        {
+          "value": "30% Cheaper",
+          "label": "Logistics Cost Cut"
+        },
+        {
+          "value": "7+ Nations",
+          "label": "India-Gulf-EU Axis"
+        },
+        {
+          "value": "3 Layers",
+          "label": "Rail + H₂ + Data Cable"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why IMEC Changes the Map of Global Trade",
+          "body": "Designed as a modern multi-modal alternative to vulnerable maritime chokepoints and bilateral debt-heavy corridors, the India–Middle East–Europe Economic Corridor (IMEC) links Indian west-coast gateways directly with European markets through an integrated ship-to-rail network across the UAE, Saudi Arabia, Jordan, Israel, and Greece."
+        },
+        {
+          "heading": "Verified Efficiency Gains: 40% Faster & 30% Lower Cost",
+          "body": "According to official Ministry of Commerce & Industry and PIB assessments, shifting high-value cargo onto IMEC's synchronized maritime-rail spine is projected to cut India–Europe transit times by roughly 40% while lowering end-to-end logistics expenses by up to 30%."
+        },
+        {
+          "heading": "Beyond Cargo: Clean Hydrogen & Digital Sovereignty",
+          "body": "Unlike legacy transport corridors, IMEC embeds clean hydrogen export pipelines, cross-border electricity grids, and high-capacity subsea optical fiber cables alongside freight rail — aligning directly with India's 5 MMT Green Hydrogen export hubs and $115B+ electronics export surge."
+        },
+        {
+          "heading": "Phased Execution Amid West Asia Realities",
+          "body": "While regional Middle East instability has paced Levant rail construction, India and Gulf partners (UAE & Saudi Arabia) are actively operationalizing the Eastern Maritime Corridor, customs digitization, and bilateral trade frameworks so commercial flows scale smoothly."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB)",
+        "Ministry of Commerce & Industry",
+        "India–Middle East–Europe Economic Corridor MoU"
+      ],
+      "featured": true,
+      "cover": "/assets/covers/D7L1_art1_cover.jpg"
+    },
+    {
+      "id": "chabahar-port-10-year-contract-india-ipgl-central-asia-2026",
+      "title": "Chabahar Port 10-Year Deal ($120M Paid + $250M Credit Line): Inside India's Direct Gateway to Central Asia & Eurasia",
+      "category": "Geopolitics & Maritime",
+      "series": "India Global Connectivity",
+      "date": "2026-12-28",
+      "readTime": "5 min read",
+      "summary": "With the full $120M equipment tranche completed by August 2025 under IPGL's 10-year Shahid Beheshti Terminal contract, Chabahar gives India permanent, Pakistan-bypassing access to Afghanistan, Central Asia & INSTC.",
+      "keyStats": [
+        {
+          "value": "10 Years",
+          "label": "IPGL Main Contract"
+        },
+        {
+          "value": "$120M",
+          "label": "Equipment Tranche Paid"
+        },
+        {
+          "value": "$250M",
+          "label": "Infra Credit Line"
+        },
+        {
+          "value": "7,200 km",
+          "label": "INSTC Eurasia Spine"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "From Interim Renewals to a 10-Year Sovereign Mandate",
+          "body": "On May 13, 2024, India Ports Global Limited (IPGL) and Iran's Ports and Maritime Organization signed a landmark 10-year main contract empowering India to equip and operate the Shahid Beheshti Terminal at Chabahar Port — replacing short-term extensions dating back to 2018."
+        },
+        {
+          "heading": "$120 Million Investment Fulfilled in Full",
+          "body": "As confirmed by Ministry of External Affairs updates in Parliament, India fulfilled its $120 million port equipment commitment in full by August 2025, complemented by a $250 million bilateral credit line dedicated to port-linked connectivity infrastructure."
+        },
+        {
+          "heading": "Unlocking Central Asia & the 7,200-km INSTC",
+          "body": "Strategically situated on the Gulf of Oman just 72 km west of Gwadar, Chabahar enables Indian exporters and humanitarian consignments to bypass Pakistan completely — linking directly into Afghanistan, Uzbekistan, Kazakhstan, and the 7,200-km International North-South Transport Corridor (INSTC)."
+        },
+        {
+          "heading": "Navigating Sanctions Through Strategic Multi-Alignment",
+          "body": "Despite complex international sanctions dynamics, New Delhi continues constructive diplomatic engagement with all stakeholders, framing Chabahar as an indispensable regional trade and humanitarian lifeline."
+        }
+      ],
+      "sources": [
+        "Ministry of External Affairs (MEA) Parliamentary Replies",
+        "Press Information Bureau (PIB)",
+        "India Ports Global Limited (IPGL)"
+      ],
+      "featured": false,
+      "cover": "/assets/covers/D7L1_art2_cover.jpg"
+    },
     {
       "id": "india-20000-crore-bharat-smr-nuclear-energy-mission-100gw-2047",
       "title": "India's ₹20,000 Cr ($2.4B) Bharat SMR Nuclear Mission: Inside the 12× Leap from 8.1 GW to 100 GW by 2047",
@@ -26,7 +130,7 @@
         "Union Budget / PIB Nuclear Energy Mission",
         "Bhabha Atomic Research Centre (BARC)"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "india-2843km-dedicated-freight-corridors-wdfc-edfc-logistics-cost-2026",
