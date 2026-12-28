@@ -4,9 +4,109 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-28T10:08:51+05:30"
+    "lastUpdated": "2026-12-28T10:25:23+05:30"
   },
   "articles": [
+    {
+      "id": "delhi-mumbai-expressway-1386km-1-lakh-crore-12-hours-2026",
+      "title": "Delhi–Mumbai 1,386 km Expressway (₹1 Lakh Cr / $11.8B): Inside India's Longest 8-Lane Highway Cutting Travel to 12 Hours",
+      "category": "Infrastructure & Economy",
+      "series": "India Infrastructure Intelligence",
+      "date": "2026-12-28",
+      "readTime": "6 min read",
+      "summary": "Passing through 6 states with over 80% physical progress completed, India's 1,386-km ₹1 Lakh Cr Delhi–Mumbai Expressway halves travel from 24–30 hours to 12–14 hours at 120 km/h.",
+      "keyStats": [
+        {
+          "value": "1,386 km",
+          "label": "India's Longest"
+        },
+        {
+          "value": "₹1 Lakh Cr",
+          "label": "$11.8B Investment"
+        },
+        {
+          "value": "12–14 Hrs",
+          "label": "Half of Old NH-48"
+        },
+        {
+          "value": "80%+ Done",
+          "label": "Physical Progress"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Re-Engineering Western India's Commercial Artery",
+          "body": "Stretching 1,386 km across Delhi, Haryana, Rajasthan, Madhya Pradesh, Gujarat, and Maharashtra, the ₹1,00,000 Crore ($11.8B) Delhi–Mumbai Expressway is India's longest access-controlled super-highway — built for 120 km/h cruising and engineered to expand seamlessly from 8 lanes to 12 lanes."
+        },
+        {
+          "heading": "From 24–30 Hours Down to 12–14 Hours",
+          "body": "Legacy NH-48 congestion routinely stretched passenger journeys to 24–30 hours and delayed export trucks bound for Mumbai's JNPT port. With over 80% physical progress completed and major stretches in Rajasthan, Madhya Pradesh, and Gujarat already open, passenger transit halves to 12–14 hours while freight turnaround drops by up to 50%."
+        },
+        {
+          "heading": "Asia's First Wildlife Overpasses & 93 Smart Hubs",
+          "body": "Beyond raw speed, NHAI embedded sustainability into the alignment: dedicated wildlife overpasses protect sensitive tiger corridors, rainwater harvesting spans the route, and 93 Wayside Amenities integrate EV charging, trauma-care helipads, and logistics parks."
+        },
+        {
+          "heading": "Synergy With Vadhavan Port, Jewar Airport & Western DFC",
+          "body": "Linked by direct spurs to Noida International Airport (Jewar) in the north and JNPT/Vadhavan mega ports in the west, the expressway operates in tandem with the Western Dedicated Freight Corridor to compress India's logistics cost toward 8% of GDP."
+        }
+      ],
+      "sources": [
+        "National Highways Authority of India (NHAI)",
+        "Ministry of Road Transport & Highways (MoRTH)",
+        "Press Information Bureau (PIB)"
+      ],
+      "featured": true,
+      "cover": "/assets/covers/D7L2_art1_cover.jpg"
+    },
+    {
+      "id": "india-national-highways-146000km-logistics-cost-8-percent-gdp-2026",
+      "title": "World's #2 Highway Network (1,46,000+ km): How Expressways, FASTag & Dedicated Corridors Slash Logistics Costs",
+      "category": "Infrastructure & Economy",
+      "series": "India Infrastructure Intelligence",
+      "date": "2026-12-28",
+      "readTime": "5 min read",
+      "summary": "From greenfield expressways and 32 Crore litres/yr fuel savings to seamless multimodal integration with ports and airports, India's highway boom is transforming domestic manufacturing competitiveness.",
+      "keyStats": [
+        {
+          "value": "1.46L km",
+          "label": "National Highway Grid"
+        },
+        {
+          "value": "32 Cr L/Yr",
+          "label": "Expressway Fuel Saved"
+        },
+        {
+          "value": "13% → 8%",
+          "label": "GDP Logistics Target"
+        },
+        {
+          "value": "93 Hubs",
+          "label": "Wayside Amenities"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why Road Logistics Determines Manufacturing Winners",
+          "body": "Over 60% of Indian domestic freight moves by road. High transit unpredictability and fuel burn historically kept Indian logistics costs near 13% of GDP compared to 8–9% in the US and Europe."
+        },
+        {
+          "heading": "Greenfield Access-Controlled Expressways Change the Math",
+          "body": "Unlike widened legacy highways plagued by local crossings, greenfield expressways such as the 1,386-km Delhi–Mumbai and 594-km Ganga Expressways maintain uninterrupted 100–120 km/h speeds — saving an estimated 32 Crore litres of fuel annually on the Delhi–Mumbai spine alone."
+        },
+        {
+          "heading": "Digital Tolling & Multimodal Port Integration",
+          "body": "Combined with FASTag electronic tolling, GNSS barrier-free pilots, and PM Gati Shakti master planning linking highways directly to container ports and railway terminals, Indian exporters gain predictable just-in-time delivery windows."
+        }
+      ],
+      "sources": [
+        "MoRTH Annual Reports",
+        "PM Gati Shakti / DPIIT",
+        "Press Information Bureau (PIB)"
+      ],
+      "featured": false,
+      "cover": "/assets/covers/D7L2_art2_cover.jpg"
+    },
     {
       "id": "imec-india-middle-east-europe-corridor-40-percent-faster-trade-2026",
       "title": "IMEC Trade Corridor (40% Faster, 30% Cheaper): How India's Multi-Modal Route to Europe Reshapes Global Logistics",
@@ -56,7 +156,7 @@
         "Ministry of Commerce & Industry",
         "India–Middle East–Europe Economic Corridor MoU"
       ],
-      "featured": true,
+      "featured": false,
       "cover": "/assets/covers/D7L1_art1_cover.jpg"
     },
     {

@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d7l2-delhi-mumbai-1386km-expressway-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #13 • 35% OFF",
+      "title": "Delhi–Mumbai 1,386 km Expressway (₹1 Lakh Cr / $11.8B) — Global Dossier #13 (PDF)",
+      "shortTitle": "Delhi–Mumbai 1,386 km Expressway Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page infrastructure & logistics intelligence dossier on India's ₹1 Lakh Cr ($11.8B), 1,386-km 8-lane Delhi–Mumbai Expressway (expandable to 12 lanes), wildlife overpasses, E-highway design & 50% freight speed boost.",
+      "description": "6-page infrastructure & logistics intelligence dossier on India's ₹1 Lakh Cr ($11.8B), 1,386-km 8-lane Delhi–Mumbai Expressway (expandable to 12 lanes), wildlife overpasses, E-highway design & 50% freight speed boost.",
+      "cover": "/assets/covers/D7L2_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D7L2_Delhi_Mumbai_1386km_Expressway_Corridor_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D7L2_Delhi_Mumbai_1386km_Expressway_Corridor_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Delhi Mumbai Expressway",
+        "NHAI",
+        "Infrastructure",
+        "Logistics"
+      ]
+    },
+    {
+      "id": "kit-d7l2-delhi-mumbai-expressway-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "Delhi–Mumbai 1,386 km Expressway — 4-File Time-Saver Research Kit (PDF + Poster + CSV + 5 Slides)",
+      "shortTitle": "Delhi–Mumbai Expressway — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "4-file ready-to-use kit covering India's ₹1 Lakh Cr 1,386-km Delhi–Mumbai Expressway — Excel CSV dataset, HD poster, 6-page PDF & 5-slide boardroom deck.",
+      "description": "4-file ready-to-use kit covering India's ₹1 Lakh Cr 1,386-km Delhi–Mumbai Expressway — Excel CSV dataset, HD poster, 6-page PDF & 5-slide boardroom deck.",
+      "cover": "/assets/covers/kit_D7L2_Delhi_Mumbai_Expressway_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D7L2_Delhi_Mumbai_Expressway_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D7L2_Delhi_Mumbai_1386km_Expressway_Corridor_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "Delhi Mumbai Expressway",
+        "NHAI",
+        "Infrastructure",
+        "Logistics"
+      ]
+    },
+    {
       "id": "note-d7l1-imec-corridor-chabahar-10yr-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -1851,5 +1908,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-28T10:08:51+05:30"
+  "lastUpdated": "2026-12-28T10:25:23+05:30"
 }
