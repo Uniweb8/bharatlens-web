@@ -169,6 +169,17 @@
       }
     }
 
+    // Persist to Cloudflare KV-backed Sunday Intelligence Brief + instant Welcome Email (₹0/mo)
+    try {
+      await fetch('/api/subscribe-brief', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: lead.email, name: lead.name, topic: lead.topic, source: lead.source })
+      });
+    } catch (cfErr) {
+      // Non-blocking fallback
+    }
+
     await trackEvent('lead_captured', {
       email: lead.email,
       name: lead.name,
@@ -197,12 +208,12 @@
       '<div class="bl-lead-banner">' +
         '<div class="bl-lead-grid">' +
           '<div>' +
-            '<span class="bl-pill bl-pill--gold" style="margin-bottom:10px;">FREE 2-PAGE STUDY NOTES PDF + WEEKLY BRIEFINGS</span>' +
+            '<span class="bl-pill bl-pill--gold" style="margin-bottom:10px;">SUNDAY INTELLIGENCE BRIEF + FREE SAMPLE PDF &amp; CSV</span>' +
             '<h3 style="font-family:var(--font-serif,\'Playfair Display\',serif);font-size:23px;color:#0B2545;line-height:1.25;margin-bottom:8px;">' +
-              U.esc(cfg.heading || 'Get Weekly BharatLens HQ Strategic Dossiers & Free Sample PDF') +
+              U.esc(cfg.heading || 'Join the BharatLens Sunday Intelligence Brief (Free)') +
             '</h3>' +
             '<p style="font-size:13.5px;color:#475569;line-height:1.6;">' +
-              U.esc(cfg.subtitle || 'Join researchers, UPSC aspirants & defense analysts. Enter your email to unlock our 2-page verified Sample Study Notes PDF immediately and get notified when new ISRO, DRDO & Geopolitics dossiers drop.') +
+              U.esc(cfg.subtitle || '1 crisp 3-minute verified briefing every Sunday morning + 1 Free Infographic/Dataset + instant unlock of our 2-page Sample Dossier PDF. Zero spam.') +
             '</p>' +
             '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;font-size:12px;font-weight:700;color:#0B2545;">' +
               '<span>✓ Zero Spam</span>' +

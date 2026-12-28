@@ -21,7 +21,9 @@
     '</div>' +
     '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
       '<button type="button" id="bl-free-sheet-btn" style="background:#059669;color:#fff;border:none;padding:9px 15px;border-radius:8px;font-weight:800;font-size:13px;cursor:pointer;">📄 Free 1-Page Cheat-Sheet</button>' +
-      '<a href="/tools.html" style="background:#0B2545;color:#fff;text-decoration:none;padding:9px 14px;border-radius:8px;font-weight:800;font-size:13px;">🧮 ₹⇄$ Converter</a>' +
+      '<a href="/tracker.html" style="background:#1D4ED8;color:#fff;text-decoration:none;padding:9px 13px;border-radius:8px;font-weight:800;font-size:13px;">📊 Live Tracker</a>' +
+      '<a href="/compare.html" style="background:#B45309;color:#fff;text-decoration:none;padding:9px 13px;border-radius:8px;font-weight:800;font-size:13px;">⚔️ India vs World</a>' +
+      '<a href="/tools.html" style="background:#0B2545;color:#fff;text-decoration:none;padding:9px 13px;border-radius:8px;font-weight:800;font-size:13px;">🧮 ₹⇄$</a>' +
     '</div>';
   const h1 = articleEl.querySelector('h1');
   if (h1 && h1.nextElementSibling) h1.nextElementSibling.insertAdjacentElement('afterend', freeBox);
@@ -75,9 +77,40 @@
     '<div id="bl-quiz-body"></div>' +
     '<div id="bl-quiz-res" style="display:none;margin-top:14px;padding:14px;border-radius:10px;background:#ECFDF5;border:1px solid #10B981;color:#065F46;font-weight:800;"></div>';
 
-  const cta = articleEl.querySelector('.cta');
+  const cta = articleEl.querySelector('.cta, .cta-box');
   if (cta) cta.insertAdjacentElement('beforebegin', quizBox);
   else articleEl.appendChild(quizBox);
+
+  // 3. Sunday Intelligence Brief 1-Click Signup Strip (Cloudflare KV ₹0/mo)
+  const briefBox = document.createElement('section');
+  briefBox.style.cssText = 'margin:24px 0;padding:20px 22px;border-radius:14px;background:linear-gradient(135deg,#0B2545,#173F73);color:#fff;';
+  briefBox.innerHTML =
+    '<div style="font-size:11.5px;font-weight:800;color:#FACC15;letter-spacing:.7px;text-transform:uppercase;">📬 BHARATLENS SUNDAY INTELLIGENCE BRIEF • FREE</div>' +
+    '<div style="font-size:18px;font-weight:800;margin:4px 0 8px;">Get 1 Verified 3-Min Strategic Brief + Free CSV/Infographic Every Sunday</div>' +
+    '<form id="bl-art-brief-form" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">' +
+      '<input id="bl-art-brief-email" type="email" required placeholder="Enter your email..." style="flex:1 1 220px;padding:10px 14px;border-radius:8px;border:none;font-size:14px;font-weight:600;" />' +
+      '<button type="submit" style="background:#FACC15;color:#0B2545;border:none;padding:10px 18px;border-radius:8px;font-weight:900;font-size:13.5px;cursor:pointer;">Join Free Brief →</button>' +
+    '</form>' +
+    '<div id="bl-art-brief-msg" style="font-size:12.5px;color:#A7F3D0;font-weight:700;margin-top:8px;"></div>';
+  quizBox.insertAdjacentElement('afterend', briefBox);
+  document.getElementById('bl-art-brief-form')?.addEventListener('submit', async function (ev) {
+    ev.preventDefault();
+    const em = document.getElementById('bl-art-brief-email').value.trim();
+    const msg = document.getElementById('bl-art-brief-msg');
+    msg.textContent = 'Subscribing...';
+    try {
+      const r = await fetch('/api/subscribe-brief', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: em, topic: cat, source: 'article_page' })
+      });
+      const j = await r.json();
+      msg.textContent = j.ok ? ('✓ Subscribed! Welcome email + Free Sample PDF sent to ' + em) : ('⚠ ' + (j.error || 'Try again.'));
+      if (j.ok) document.getElementById('bl-art-brief-email').value = '';
+    } catch (e) {
+      msg.textContent = '⚠ Connection busy — please try again.';
+    }
+  });
 
   const qBody = document.getElementById('bl-quiz-body');
   let answered = 0, score = 0;

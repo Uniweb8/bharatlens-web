@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India vs. World Strategic Comparator (Interactive + Share Card) | BharatLens HQ</title>
+  <meta name="description" content="Compare India vs. China, USA, Japan &amp; EU across Defense, Space, Clean Energy, Infrastructure &amp; Economy — plus 1-Click HD PNG Share Card generator for X, WhatsApp &amp; LinkedIn." />
+  <link rel="canonical" href="https://bharatlenshq.com/compare.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BharatLens HQ" />
+  <meta property="og:title" content="India vs. World Strategic Comparator | BharatLens HQ" />
+  <meta property="og:description" content="Interactive benchmark of India vs. China, USA, Japan &amp; EU with verified primary-source citations and 1-Click Shareable PNG Card." />
+  <meta property="og:url" content="https://bharatlenshq.com/compare.html" />
+  <meta property="og:image" content="https://bharatlenshq.com/assets/icon-512.png" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png?v=6" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=6" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #F8FAFC; color: #0F172A; line-height: 1.55; }
+    header { background: #0B2545; color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; position: sticky; top: 0; z-index: 40; box-shadow: 0 4px 20px rgba(11,37,69,0.16); }
+    header a { color: #E2E8F0; text-decoration: none; font-weight: 700; font-size: 13.5px; }
+    header a:hover, header a.active { color: #FACC15; }
+    .brand { font-family: 'Outfit', sans-serif; font-size: 19px; font-weight: 900; color: #FACC15 !important; display: inline-flex; align-items: center; gap: 10px; }
+    nav { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+    .hero { background: linear-gradient(135deg, #0B2545 0%, #1E3A8A 60%, #0F766E 100%); color: #fff; padding: 34px 20px 28px; }
+    .hero-inner { max-width: 1080px; margin: 0 auto; }
+    .proof-pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(250,204,21,0.16); border: 1px solid rgba(250,204,21,0.45); color: #FDE047; font-size: 11.5px; font-weight: 800; padding: 5px 12px; border-radius: 99px; letter-spacing: .5px; text-transform: uppercase; margin-bottom: 10px; }
+    .hero h1 { font-family: 'Outfit', sans-serif; font-size: clamp(26px, 4vw, 38px); font-weight: 900; margin-bottom: 8px; }
+    .hero p { color: #CBD5E1; max-width: 760px; font-size: 15px; }
+    main { max-width: 1080px; margin: 24px auto 56px; padding: 0 18px; }
+    .selector-card { background: #fff; border: 1px solid #E2E8F0; border-radius: 16px; padding: 20px 22px; box-shadow: 0 6px 22px rgba(11,37,69,0.05); margin-bottom: 20px; display: grid; grid-template-columns: 1fr 1fr auto; gap: 14px; align-items: end; }
+    @media (max-width: 760px) { .selector-card { grid-template-columns: 1fr; } }
+    label { display: block; font-size: 12px; font-weight: 800; color: #475569; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 6px; }
+    select { width: 100%; padding: 11px 14px; border: 1.5px solid #CBD5E1; border-radius: 10px; font-size: 15px; font-weight: 700; color: #0B2545; background: #fff; }
+    .btn-png { background: #059669; color: #fff; border: none; padding: 12px 18px; border-radius: 10px; font-weight: 900; font-size: 14px; cursor: pointer; white-space: nowrap; }
+    .btn-png:hover { background: #047857; }
+    .board { background: #fff; border: 1px solid #E2E8F0; border-radius: 16px; padding: 24px; box-shadow: 0 8px 28px rgba(11,37,69,0.06); }
+    .board-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; border-bottom: 2px solid #F1F5F9; padding-bottom: 14px; margin-bottom: 18px; }
+    .vs-title { font-family: 'Outfit', sans-serif; font-size: 25px; font-weight: 900; color: #0B2545; }
+    .vs-title span.in { color: #EA580C; }
+    .vs-title span.op { color: #0B5ED7; }
+    .proof-stamp { font-size: 11.5px; font-weight: 800; color: #065F46; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 5px 11px; border-radius: 8px; }
+    .metric-row { padding: 14px 0; border-bottom: 1px solid #F1F5F9; }
+    .metric-row:last-child { border-bottom: none; }
+    .m-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 8px; flex-wrap: wrap; }
+    .m-name { font-weight: 800; font-size: 15px; color: #0F172A; }
+    .m-vals { font-family: 'JetBrains Mono', monospace; font-size: 13.5px; font-weight: 700; }
+    .bars { display: grid; gap: 6px; }
+    .bar-line { display: grid; grid-template-columns: 92px 1fr 110px; gap: 10px; align-items: center; font-size: 12.5px; font-weight: 700; }
+    .track { height: 14px; background: #E2E8F0; border-radius: 99px; overflow: hidden; }
+    .fill-in { height: 100%; background: linear-gradient(90deg, #F97316, #FACC15); border-radius: 99px; transition: width .35s ease; }
+    .fill-op { height: 100%; background: linear-gradient(90deg, #1D4ED8, #38BDF8); border-radius: 99px; transition: width .35s ease; }
+    .insight-box { margin-top: 20px; background: #EFF6FF; border-left: 5px solid #0B5ED7; border-radius: 10px; padding: 16px 18px; }
+    .insight-box h3 { font-family: 'Outfit', sans-serif; font-size: 16.5px; color: #0B2545; margin-bottom: 5px; }
+    .insight-box p { font-size: 14px; color: #1E293B; }
+    .share-strip { margin-top: 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding-top: 14px; border-top: 1px solid #E2E8F0; }
+    .btn-sec { background: #0B2545; color: #fff; text-decoration: none; border: none; padding: 10px 16px; border-radius: 8px; font-weight: 800; font-size: 13px; cursor: pointer; }
+    .brief-cta { margin-top: 28px; background: linear-gradient(135deg, #0B2545, #103A6E); color: #fff; border-radius: 16px; padding: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .brief-form { display: flex; gap: 8px; flex-wrap: wrap; }
+    .brief-form input { padding: 10px 14px; border-radius: 8px; border: none; min-width: 220px; font-weight: 600; }
+    .brief-form button { background: #FACC15; color: #0B2545; border: none; padding: 10px 16px; border-radius: 8px; font-weight: 900; cursor: pointer; }
+    footer { text-align: center; font-size: 13px; color: #64748B; padding: 24px 16px; border-top: 1px solid #E2E8F0; background: #fff; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/"><img src="/assets/icon-192.png?v=6" alt="BharatLens HQ" width="32" height="32" style="border-radius:7px;background:#fff;padding:2px;" /><span>BHARAT LENS HQ</span></a>
+    <nav>
+      <a href="/">Reports</a>
+      <a href="/tracker.html">Live Tracker</a>
+      <a href="/compare.html" class="active">India vs World</a>
+      <a href="/tools.html">₹⇄$ Tools</a>
+      <a href="/#store">HQ Store</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="proof-pill">⚡ INTERACTIVE BENCHMARK + 1-CLICK VIRAL SHARE PNG CARD</div>
+      <h1>India vs. World Strategic Comparator (2026)</h1>
+      <p>Compare India head-to-head against China, the United States, Japan, and the European Union across Defense, Space, Clean Energy, Infrastructure &amp; Economy — and export an HD watermarked infographic card in 1 click.</p>
+    </div>
+  </section>
+
+  <main>
+    <div class="selector-card">
+      <div>
+        <label for="nation-sel">Compare India 🇮🇳 Against</label>
+        <select id="nation-sel" onchange="render()">
+          <option value="china">🇨🇳 China</option>
+          <option value="usa">🇺🇸 United States</option>
+          <option value="japan">🇯🇵 Japan</option>
+          <option value="eu">🇪🇺 European Union</option>
+        </select>
+      </div>
+      <div>
+        <label for="sector-sel">Strategic Sector</label>
+        <select id="sector-sel" onchange="render()">
+          <option value="economy">💰 Economy, GDP &amp; Digital Rails</option>
+          <option value="energy">⚡ Clean Energy &amp; Nuclear Power</option>
+          <option value="defense">🛡️ Defense &amp; Aerospace Power</option>
+          <option value="space">🚀 Space Economy &amp; Launch Tech</option>
+          <option value="infra">🚄 Rail, Ports &amp; Logistics</option>
+        </select>
+      </div>
+      <button type="button" class="btn-png" onclick="downloadShareCard()">⬇ Download Share Card (HD PNG)</button>
+    </div>
+
+    <section class="board">
+      <div class="board-head">
+        <div class="vs-title"><span class="in">🇮🇳 India</span> vs. <span class="op" id="op-title">🇨🇳 China</span> — <span id="sec-title">Economy</span></div>
+        <div class="proof-stamp" id="source-stamp">✓ Verified Primary Sources (Dec 2026)</div>
+      </div>
+      <div id="bars-root"></div>
+      <div class="insight-box">
+        <h3>Strategic Takeaway (BharatLens HQ Desk)</h3>
+        <p id="insight-text"></p>
+      </div>
+      <div class="share-strip">
+        <div style="font-size:13px;color:#475569;font-weight:600;">Share this verified comparison on X, LinkedIn, or WhatsApp:</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn-png" onclick="downloadShareCard()">🖼️ Save 1200×675 PNG Card</button>
+          <a class="btn-sec" href="/tracker.html">Explore 26+ Megaprojects →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="brief-cta">
+      <div>
+        <div style="font-size:11.5px;font-weight:800;color:#FACC15;letter-spacing:.7px;">SUNDAY INTELLIGENCE BRIEF • FREE</div>
+        <h2 style="font-family:'Outfit',sans-serif;font-size:21px;margin-top:3px;">Get 1 Branded Comparison Infographic Every Sunday</h2>
+      </div>
+      <form class="brief-form" onsubmit="subscribeBrief(event)">
+        <input id="brief-email" type="email" required placeholder="you@example.com" />
+        <button type="submit">Subscribe Free →</button>
+        <div id="brief-msg" style="width:100%;font-size:12.5px;color:#A7F3D0;font-weight:700;margin-top:4px;"></div>
+      </form>
+    </section>
+  </main>
+
+  <canvas id="share-canvas" width="1200" height="675" style="display:none;"></canvas>
+
+  <footer>
+    &copy; 2026 BharatLens HQ (bharatlenshq.com) • <a href="/tracker.html" style="color:#0B5ED7;font-weight:700;">Live Megaprojects Tracker</a> • <a href="/#store" style="color:#0B5ED7;font-weight:700;">4-File Research Kits &amp; PDFs</a>
+  </footer>
+
+  <script>
+    const NATIONS = { china: "China", usa: "United States", japan: "Japan", eu: "European Union" };
+    const SECTORS = {
+      economy: {
+        title: "Economy, GDP & Digital Rails",
+        source: "✓ IMF WEO / RBI / NPCI / PIB — Verified Dec 2026",
+        insight: {
+          china: "While China holds a 4.4× larger nominal GDP, India is growing ~2% faster annually and leads the world in real-time zero-fee public digital payments (21B+ monthly UPI transactions) alongside a $700B+ RBI forex fortress.",
+          usa: "India's nominal GDP (~$4.2T) is rising rapidly toward #3 globally, while India processes over 10× more instant real-time retail digital transactions per month than the US via open-API UPI rails.",
+          japan: "India has converged with Japan in nominal GDP (~$4.2T) with a median age 20 years younger and 6.5%+ GDP growth vs. Japan's ~1%, powering a multi-decade domestic consumption boom.",
+          eu: "India's growth rate (~6.5%) outpaces the Eurozone (~1.2%) by over 5×, making India a top priority for EU/EFTA $100B trade & supply-chain diversification."
+        },
+        metrics: [
+          { label: "Nominal GDP ($ Trillion)", inVal: 4.2, inTxt: "$4.2T", op: { china: [18.5, "$18.5T"], usa: [29.2, "$29.2T"], japan: [4.1, "$4.1T"], eu: [19.4, "$19.4T"] } },
+          { label: "Real GDP Growth Rate (%/yr)", inVal: 6.5, inTxt: "6.5%", op: { china: [4.5, "4.5%"], usa: [2.4, "2.4%"], japan: [1.0, "1.0%"], eu: [1.2, "1.2%"] } },
+          { label: "Forex Reserves ($ Billion)", inVal: 700, inTxt: "$700B+", op: { china: [3250, "$3,250B"], usa: [245, "$245B*"], japan: [1240, "$1,240B"], eu: [1150, "$1,150B"] } },
+          { label: "Real-Time Digital Payments (Tx/Mo)", inVal: 21, inTxt: "21B+ (UPI)", op: { china: [16, "~16B"], usa: [0.9, "<1B"], japan: [1.2, "1.2B"], eu: [2.8, "2.8B"] } }
+        ]
+      },
+      energy: {
+        title: "Clean Energy & Nuclear Power",
+        source: "✓ MNRE / IEA / DAE / PIB — Verified Dec 2026",
+        insight: {
+          china: "China leads global absolute gigawatts, yet India has jumped to World #3 in non-fossil capacity (318.48 GW, 55.9% share) and launched a 12× Bharat SMR nuclear leap (8.1 GW → 100 GW by 2047).",
+          usa: "India surpassed 318 GW non-fossil power with 75 Lakh+ solar rooftops under PM Surya Ghar and targets 5 MMT/yr Green Hydrogen exports from Kandla, Paradip & Tuticorin.",
+          japan: "India now generates more non-fossil electricity capacity than Japan (~145 GW), while partnering with Japan on green hydrogen supply chains and grid-scale battery storage.",
+          eu: "India's rapid solar-plus-SMR buildout delivers some of the world's lowest solar LCOE (~₹2.5/kWh), positioning India as a primary green ammonia exporter to Europe."
+        },
+        metrics: [
+          { label: "Non-Fossil Installed Capacity (GW)", inVal: 318.5, inTxt: "318.5 GW (#3)", op: { china: [1750, "1,750 GW"], usa: [475, "475 GW"], japan: [145, "145 GW"], eu: [720, "720 GW"] } },
+          { label: "Non-Fossil Share of Power Grid (%)", inVal: 55.9, inTxt: "55.9%", op: { china: [54.0, "54.0%"], usa: [42.0, "42.0%"], japan: [35.0, "35.0%"], eu: [68.0, "68.0%"] } },
+          { label: "Nuclear Capacity Target / Active (GW)", inVal: 100, inTxt: "8.1→100 GW (2047)", op: { china: [150, "58→150 GW"], usa: [97, "97 GW"], japan: [33, "33 GW"], eu: [100, "100 GW"] } },
+          { label: "2030 Green Hydrogen Target (MMT/yr)", inVal: 5.0, inTxt: "5.0 MMT", op: { china: [6.0, "6.0 MMT"], usa: [10.0, "10.0 MMT"], japan: [3.0, "3.0 MMT"], eu: [10.0, "10.0 MMT"] } }
+        ]
+      },
+      defense: {
+        title: "Defense & Aerospace Power",
+        source: "✓ MoD PIB FY25-26 / SIPRI — Verified Dec 2026",
+        insight: {
+          china: "While China spends ~3.5× more on defense, India is rapidly closing high-tech deterrence gaps via Agni-V MIRV, DRDO Project Kusha (350 km shield), dual aircraft carriers, and a +62.66% surge in defense exports (₹38,424 Cr).",
+          usa: "India maintains the world's 4th largest defense budget ($81B) and achieved record domestic defense production of ₹1.78 Lakh Cr in FY25-26 alongside strategic co-production ties with the US.",
+          japan: "India operates 2 active aircraft carriers + nuclear SSBN triad (INS Arihant/Arighaat) and exports indigenous defense gear to 80+ countries.",
+          eu: "India's indigenous defense production jumped to ₹1.78 Lakh Cr with 60+ locally built warships and active 5th-Gen AMCA stealth development."
+        },
+        metrics: [
+          { label: "Annual Defense Budget ($ Billion)", inVal: 81, inTxt: "$81B (#4)", op: { china: [296, "$296B"], usa: [895, "$895B"], japan: [55, "$55B"], eu: [320, "$320B"] } },
+          { label: "Active Military Personnel (Millions)", inVal: 1.45, inTxt: "1.45M", op: { china: [2.03, "2.03M"], usa: [1.33, "1.33M"], japan: [0.25, "0.25M"], eu: [1.35, "1.35M"] } },
+          { label: "Indigenous Defense Exports ($B, FY26)", inVal: 4.6, inTxt: "$4.6B (+62.7%)", op: { china: [5.5, "~$5.5B"], usa: [80, "$80B+"], japan: [0.5, "$0.5B"], eu: [28, "$28B"] } },
+          { label: "Active Aircraft Carriers / Nuclear Triad", inVal: 2, inTxt: "2 Carriers + Triad", op: { china: [3, "3 Carriers + Triad"], usa: [11, "11 Carriers + Triad"], japan: [2, "2 Light Carriers"], eu: [4, "4 Carriers"] } }
+        ]
+      },
+      space: {
+        title: "Space Economy & Launch Tech",
+        source: "✓ ISRO / IN-SPACe / PIB — Verified Dec 2026",
+        insight: {
+          china: "ISRO delivers unmatched cost-per-mission efficiency (Lunar South Pole landing at ~$75M), backed by BAS-2035 Space Station, Chandrayaan-4 sample return, NGLV reusable rocket & ₹1,000 Cr private startup VC fund.",
+          usa: "While SpaceX dominates global launch tonnage, India is scaling a $44B space economy by 2033 with private orbital launch pioneers (Skyroot Vikram-1, Agnikul 3D-printed engines) and 100% FDI.",
+          japan: "India & Japan are co-developing the LUPEX (Chandrayaan-5) Lunar Polar Water-Ice mission — combining ISRO's lunar lander with JAXA's H3 rocket and rover.",
+          eu: "India's Gaganyaan human spaceflight & BAS-2035 orbital station place India among the top 4 sovereign human spaceflight powers globally."
+        },
+        metrics: [
+          { label: "Lunar Mission Cost Efficiency (Lower = Better, $M)", inVal: 75, inTxt: "$75M (CY-3)", op: { china: [250, "~$250M"], usa: [350, "~$350M"], japan: [120, "~$120M"], eu: [300, "~$300M"] } },
+          { label: "Space Economy Target 2033 ($ Billion)", inVal: 44, inTxt: "$44B Target", op: { china: [110, "$110B"], usa: [220, "$220B"], japan: [50, "$50B"], eu: [85, "$85B"] } },
+          { label: "Sovereign Space Station Program", inVal: 100, inTxt: "BAS-2035 (Approved)", op: { china: [100, "Tiangong (Live)"], usa: [100, "ISS / Commercial"], japan: [70, "ISS Partner"], eu: [70, "ISS Partner"] } },
+          { label: "Active Private Space Startups", inVal: 250, inTxt: "250+ Startups", op: { china: [180, "180+"], usa: [2200, "2,200+"], japan: [110, "110+"], eu: [650, "650+"] } }
+        ]
+      },
+      infra: {
+        title: "Rail, Ports & Logistics",
+        source: "✓ Indian Railways / DFCCIL / MoRTH / PIB — Dec 2026",
+        insight: {
+          china: "India has achieved ~99.6% broad-gauge rail electrification (world's highest among major networks), operationalized 2,843 km double-stack electric DFCs, and is cutting logistics cost from 13% → 8% of GDP.",
+          usa: "Unlike US diesel freight rail (<1% electrified), India's 2,843 km Dedicated Freight Corridors run 100% electric 100 km/h double-stack trains plus world-record engineering like the 359m Chenab Arch Bridge.",
+          japan: "Japan's Shinkansen technology (0.1% JICA loan) powers India's 508 km Mumbai–Ahmedabad Bullet Train with a 7 km undersea tunnel under Thane Creek.",
+          eu: "India's Vadhavan ($9B) & Great Nicobar ($8.6B) deep-water mega ports plus Jewar 6-runway airport create next-gen multimodal export gateways competing directly with Singapore & Rotterdam."
+        },
+        metrics: [
+          { label: "Broad-Gauge Rail Electrification (%)", inVal: 99.6, inTxt: "99.6% (#1 Major)", op: { china: [75, "75%"], usa: [1, "<1%"], japan: [66, "66%"], eu: [57, "57%"] } },
+          { label: "National Highway Network (Thousand km)", inVal: 146, inTxt: "146K km (#2)", op: { china: [184, "184K km"], usa: [260, "260K km"], japan: [12, "12K km"], eu: [78, "78K km"] } },
+          { label: "Logistics Cost Target (% of GDP)", inVal: 8, inTxt: "13% → 8% Target", op: { china: [14.4, "14.4%"], usa: [8.7, "8.7%"], japan: [8.5, "8.5%"], eu: [9.0, "9.0%"] } },
+          { label: "Deep-Draft Mega Port Capacity Push (M TEU)", inVal: 39, inTxt: "39M+ (Vadhavan+Nicobar)", op: { china: [310, "310M"], usa: [62, "62M"], japan: [23, "23M"], eu: [105, "105M"] } }
+        ]
+      }
+    };
+
+    function render() {
+      const nat = document.getElementById('nation-sel').value;
+      const secKey = document.getElementById('sector-sel').value;
+      const sec = SECTORS[secKey];
+      document.getElementById('op-title').textContent = NATIONS[nat];
+      document.getElementById('sec-title').textContent = sec.title;
+      document.getElementById('source-stamp').textContent = sec.source;
+      document.getElementById('insight-text').textContent = sec.insight[nat];
+
+      const root = document.getElementById('bars-root');
+      root.innerHTML = sec.metrics.map(m => {
+        const opVal = m.op[nat][0];
+        const opTxt = m.op[nat][1];
+        const maxV = Math.max(m.inVal, opVal, 1);
+        const inPct = Math.max(8, Math.round((m.inVal / maxV) * 100));
+        const opPct = Math.max(8, Math.round((opVal / maxV) * 100));
+        return `<div class="metric-row">
+          <div class="m-head"><span class="m-name">${m.label}</span></div>
+          <div class="bars">
+            <div class="bar-line"><span style="color:#C2410C;">🇮🇳 India</span><div class="track"><div class="fill-in" style="width:${inPct}%"></div></div><span style="text-align:right;font-family:'JetBrains Mono',monospace;">${m.inTxt}</span></div>
+            <div class="bar-line"><span style="color:#1D4ED8;">${NATIONS[nat]}</span><div class="track"><div class="fill-op" style="width:${opPct}%"></div></div><span style="text-align:right;font-family:'JetBrains Mono',monospace;">${opTxt}</span></div>
+          </div>
+        </div>`;
+      }).join('');
+    }
+
+    function downloadShareCard() {
+      const nat = document.getElementById('nation-sel').value;
+      const secKey = document.getElementById('sector-sel').value;
+      const sec = SECTORS[secKey];
+      const c = document.getElementById('share-canvas');
+      const ctx = c.getContext('2d');
+
+      // Deep Navy Institutional Gradient
+      const g = ctx.createLinearGradient(0, 0, 1200, 675);
+      g.addColorStop(0, '#071B34');
+      g.addColorStop(1, '#0F3260');
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, 1200, 675);
+
+      // Top gold accent strip
+      ctx.fillStyle = '#FACC15';
+      ctx.fillRect(0, 0, 1200, 8);
+
+      // Header branding
+      ctx.fillStyle = '#FACC15';
+      ctx.font = '900 22px Outfit, Arial, sans-serif';
+      ctx.fillText('BHARAT LENS HQ  •  STRATEGIC COMPARATOR 2026', 48, 56);
+
+      ctx.fillStyle = '#A7F3D0';
+      ctx.font = '700 17px Arial, sans-serif';
+      ctx.fillText(sec.source.replace('✓ ', 'VERIFIED: '), 48, 86);
+
+      // Main Title
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = '900 42px Outfit, Arial, sans-serif';
+      ctx.fillText(`INDIA vs. ${NATIONS[nat].toUpperCase()} — ${sec.title}`, 48, 142);
+
+      // Metrics Bars
+      let y = 195;
+      sec.metrics.forEach(m => {
+        const opVal = m.op[nat][0];
+        const opTxt = m.op[nat][1];
+        const maxV = Math.max(m.inVal, opVal, 1);
+        const inW = Math.max(36, Math.round((m.inVal / maxV) * 720));
+        const opW = Math.max(36, Math.round((opVal / maxV) * 720));
+
+        ctx.fillStyle = '#E2E8F0';
+        ctx.font = '700 20px Arial, sans-serif';
+        ctx.fillText(m.label, 48, y);
+
+        // India bar
+        ctx.fillStyle = '#FDBA74';
+        ctx.font = '800 17px Arial, sans-serif';
+        ctx.fillText('INDIA', 48, y + 30);
+        ctx.fillStyle = 'rgba(255,255,255,0.12)';
+        ctx.fillRect(190, y + 14, 720, 20);
+        ctx.fillStyle = '#F97316';
+        ctx.fillRect(190, y + 14, inW, 20);
+        ctx.fillStyle = '#FACC15';
+        ctx.font = '800 18px monospace';
+        ctx.fillText(m.inTxt, 926, y + 30);
+
+        // Opponent bar
+        ctx.fillStyle = '#93C5FD';
+        ctx.font = '800 17px Arial, sans-serif';
+        ctx.fillText(NATIONS[nat].toUpperCase().slice(0, 12), 48, y + 60);
+        ctx.fillStyle = 'rgba(255,255,255,0.12)';
+        ctx.fillRect(190, y + 44, 720, 20);
+        ctx.fillStyle = '#38BDF8';
+        ctx.fillRect(190, y + 44, opW, 20);
+        ctx.fillStyle = '#E2E8F0';
+        ctx.font = '800 18px monospace';
+        ctx.fillText(opTxt, 926, y + 60);
+
+        y += 102;
+      });
+
+      // Footer Watermark Bar
+      ctx.fillStyle = 'rgba(0,0,0,0.35)';
+      ctx.fillRect(0, 615, 1200, 60);
+      ctx.fillStyle = '#FACC15';
+      ctx.font = '800 20px Arial, sans-serif';
+      ctx.fillText('Interactive Tool & Free CSV Data: https://bharatlenshq.com/compare.html', 48, 652);
+      ctx.fillStyle = '#94A3B8';
+      ctx.font = '700 18px Arial, sans-serif';
+      ctx.fillText('@BharatLens_HQ', 1005, 652);
+
+      const a = document.createElement('a');
+      a.download = `BharatLens_India_vs_${nat}_${secKey}_2026.png`;
+      a.href = c.toDataURL('image/png');
+      a.click();
+    }
+
+    async function subscribeBrief(e) {
+      e.preventDefault();
+      const email = document.getElementById('brief-email').value.trim();
+      const msg = document.getElementById('brief-msg');
+      msg.textContent = 'Subscribing...';
+      try {
+        const res = await fetch('/api/subscribe-brief', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, topic: 'India vs World Comparator', source: 'compare_page' })
+        });
+        const data = await res.json();
+        msg.textContent = data.ok ? ('✓ Subscribed! Welcome email sent to ' + email) : ('⚠ ' + (data.error || 'Try again.'));
+        if (data.ok) document.getElementById('brief-email').value = '';
+      } catch (err) {
+        msg.textContent = '⚠ Connection busy — please retry.';
+      }
+    }
+
+    render();
+  </script>
+  <script src="/js/support-chatbot.js?v=1.0"></script>
+</body>
+</html>

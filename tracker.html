@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India Megaprojects &amp; Strategic Tracker 2026 (Live Database) | BharatLens HQ</title>
+  <meta name="description" content="Live verified database of 26+ Indian Megaprojects across Infrastructure, Defense, ISRO Space, Nuclear &amp; Clean Energy — budgets in ₹ Crore &amp; $ USD Billion, completion %, and primary PIB/ISRO/DRDO citations." />
+  <link rel="canonical" href="https://bharatlenshq.com/tracker.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BharatLens HQ" />
+  <meta property="og:title" content="India Megaprojects &amp; Strategic Tracker 2026 | BharatLens HQ" />
+  <meta property="og:description" content="Filter 26+ verified Indian megaprojects by sector, budget (₹ Cr / $ B), status &amp; completion % — with 1-click CSV export and primary-source proof stamps." />
+  <meta property="og:url" content="https://bharatlenshq.com/tracker.html" />
+  <meta property="og:image" content="https://bharatlenshq.com/assets/icon-512.png" />
+  <link rel="icon" href="/favicon.ico?v=6" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png?v=6" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=6" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=6" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "India Megaprojects & Strategic Infrastructure Tracker 2026",
+    "description": "Primary-source verified live database of India's flagship Infrastructure, Space, Defense, Energy & Economic megaprojects with dual INR/USD CapEx and completion tracking.",
+    "url": "https://bharatlenshq.com/tracker.html",
+    "creator": {"@type": "Organization", "name": "BharatLens HQ", "url": "https://bharatlenshq.com/"},
+    "license": "https://bharatlenshq.com/terms-and-conditions.html"
+  }
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #F8FAFC; color: #0F172A; line-height: 1.55; }
+    header { background: #0B2545; color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; position: sticky; top: 0; z-index: 40; box-shadow: 0 4px 20px rgba(11,37,69,0.16); }
+    header a { color: #E2E8F0; text-decoration: none; font-weight: 700; font-size: 13.5px; }
+    header a:hover, header a.active { color: #FACC15; }
+    .brand { font-family: 'Outfit', sans-serif; font-size: 19px; font-weight: 900; color: #FACC15 !important; display: inline-flex; align-items: center; gap: 10px; }
+    nav { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+    .hero { background: linear-gradient(135deg, #0B2545 0%, #103A6E 60%, #065F46 100%); color: #fff; padding: 36px 20px 32px; }
+    .hero-inner { max-width: 1220px; margin: 0 auto; }
+    .proof-pill { display: inline-flex; align-items: center; gap: 7px; background: rgba(16,185,129,0.18); border: 1px solid rgba(110,231,183,0.5); color: #A7F3D0; font-size: 11.5px; font-weight: 800; padding: 5px 12px; border-radius: 99px; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 12px; }
+    .hero h1 { font-family: 'Outfit', sans-serif; font-size: clamp(26px, 4vw, 38px); font-weight: 900; line-height: 1.15; margin-bottom: 10px; }
+    .hero p { max-width: 780px; color: #CBD5E1; font-size: 15px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 22px; }
+    .kpi { background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.16); border-top: 3px solid #FACC15; border-radius: 12px; padding: 15px 18px; backdrop-filter: blur(8px); }
+    .kpi-lbl { font-size: 11.5px; color: #CBD5E1; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+    .kpi-val { font-family: 'Outfit', sans-serif; font-size: 26px; font-weight: 900; color: #FACC15; margin-top: 4px; }
+    .kpi-sub { font-size: 12px; color: #94A3B8; margin-top: 2px; }
+    main { max-width: 1220px; margin: 24px auto 56px; padding: 0 18px; }
+    .controls { background: #fff; border: 1px solid #E2E8F0; border-radius: 14px; padding: 18px; box-shadow: 0 4px 16px rgba(15,23,42,0.04); margin-bottom: 20px; }
+    .ctrl-top { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+    .search-wrap { flex: 1 1 280px; }
+    .search-wrap input, .ctrl-select { width: 100%; padding: 10px 14px; border: 1.5px solid #CBD5E1; border-radius: 9px; font-size: 14px; font-weight: 600; color: #0B2545; background: #fff; }
+    .ctrl-select { width: auto; min-width: 175px; }
+    .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+    .chip { background: #F1F5F9; color: #334155; border: 1px solid #CBD5E1; padding: 6px 13px; border-radius: 99px; font-size: 12.5px; font-weight: 700; cursor: pointer; transition: all .15s; }
+    .chip.active, .chip:hover { background: #0B2545; color: #FACC15; border-color: #0B2545; }
+    .btn-csv { background: #059669; color: #fff; border: none; padding: 10px 16px; border-radius: 9px; font-weight: 800; font-size: 13px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+    .btn-csv:hover { background: #047857; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 16px; }
+    @media (max-width: 480px) { .grid { grid-template-columns: 1fr; } }
+    .p-card { background: #fff; border: 1px solid #E2E8F0; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 3px 12px rgba(15,23,42,0.04); transition: transform .15s, border-color .15s; }
+    .p-card:hover { transform: translateY(-2px); border-color: #0B5ED7; }
+    .p-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 8px; }
+    .sec-tag { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; padding: 3px 9px; border-radius: 6px; background: #EFF6FF; color: #1D4ED8; }
+    .st-pill { font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 99px; white-space: nowrap; }
+    .st-op { background: #DCFCE7; color: #166534; }
+    .st-uc { background: #FEF3C7; color: #92400E; }
+    .st-ap { background: #E0E7FF; color: #3730A3; }
+    .p-title { font-family: 'Outfit', sans-serif; font-size: 18.5px; font-weight: 800; color: #0B2545; line-height: 1.25; margin-bottom: 6px; }
+    .p-loc { font-size: 12.5px; color: #64748B; font-weight: 600; margin-bottom: 12px; }
+    .metrics { display: grid; grid-template-columns: 1fr 1fr 0.8fr; gap: 8px; background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px; margin-bottom: 12px; }
+    .m-lbl { font-size: 10.5px; color: #64748B; font-weight: 700; text-transform: uppercase; }
+    .m-val { font-family: 'JetBrains Mono', monospace; font-size: 13.5px; font-weight: 700; color: #0B2545; margin-top: 2px; }
+    .prog-wrap { margin-bottom: 12px; }
+    .prog-top { display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; color: #334155; margin-bottom: 5px; }
+    .prog-track { height: 9px; background: #E2E8F0; border-radius: 99px; overflow: hidden; }
+    .prog-fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, #0B5ED7, #10B981); }
+    .p-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; border-top: 1px solid #F1F5F9; padding-top: 11px; margin-top: 6px; }
+    .proof-stamp { font-size: 11px; font-weight: 700; color: #065F46; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 3px 8px; border-radius: 6px; }
+    .read-link { font-size: 12.5px; font-weight: 800; color: #0B5ED7; text-decoration: none; }
+    .read-link:hover { text-decoration: underline; }
+    .brief-cta { margin-top: 32px; background: linear-gradient(135deg, #0B2545, #173F73); color: #fff; border-radius: 16px; padding: 26px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 18px; }
+    .brief-form { display: flex; gap: 8px; flex-wrap: wrap; flex: 1 1 320px; justify-content: flex-end; }
+    .brief-form input { padding: 11px 14px; border-radius: 9px; border: none; min-width: 230px; font-size: 14px; font-weight: 600; }
+    .brief-form button { background: #FACC15; color: #0B2545; border: none; padding: 11px 18px; border-radius: 9px; font-weight: 900; font-size: 14px; cursor: pointer; }
+    .brief-msg { width: 100%; font-size: 13px; margin-top: 6px; font-weight: 700; color: #A7F3D0; text-align: right; }
+    footer { text-align: center; font-size: 13px; color: #64748B; padding: 24px 16px; border-top: 1px solid #E2E8F0; background: #fff; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/"><img src="/assets/icon-192.png?v=6" alt="BharatLens HQ" width="32" height="32" style="border-radius:7px;background:#fff;padding:2px;" /><span>BHARAT LENS HQ</span></a>
+    <nav>
+      <a href="/">Reports</a>
+      <a href="/tracker.html" class="active">Live Tracker</a>
+      <a href="/compare.html">India vs World</a>
+      <a href="/tools.html">₹⇄$ Tools</a>
+      <a href="/#store">HQ Store</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="proof-pill">✓ Citation-Grade Proof Verified • PIB / ISRO / DRDO / RBI / MoRTH (Dec 2026)</div>
+      <h1>India Megaprojects &amp; Strategic Tracker (Live 2026)</h1>
+      <p>Track India's flagship Infrastructure, Space, Defense, Clean Energy &amp; Deep-Tech programs in one compounding, primary-source verified database — with dual INR/USD CapEx, completion tracking, and 1-click CSV export.</p>
+      <div class="kpi-grid">
+        <div class="kpi"><div class="kpi-lbl">Tracked Megaprojects</div><div class="kpi-val" id="kpi-count">26</div><div class="kpi-sub">Updated with every BharatLens loop</div></div>
+        <div class="kpi"><div class="kpi-lbl">Combined Tracked CapEx (INR)</div><div class="kpi-val" id="kpi-inr">₹0</div><div class="kpi-sub">Verified public/cabinet outlays</div></div>
+        <div class="kpi"><div class="kpi-lbl">Global Scale (USD)</div><div class="kpi-val" id="kpi-usd">$0 B</div><div class="kpi-sub">Dual-currency analyst view</div></div>
+        <div class="kpi"><div class="kpi-lbl">Avg. Execution Progress</div><div class="kpi-val" id="kpi-prog">0%</div><div class="kpi-sub">Across filtered projects</div></div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="controls">
+      <div class="ctrl-top">
+        <div class="search-wrap"><input id="q" type="search" placeholder="Search project, state, agency (e.g. Chenab, ISRO, SMR, Port, DRDO, Bullet Train)..." oninput="render()" /></div>
+        <select id="status-f" class="ctrl-select" onchange="render()">
+          <option value="all">All Statuses</option>
+          <option value="Operational / Phase Live">Operational / Phase Live</option>
+          <option value="Under Construction">Under Construction</option>
+          <option value="Cabinet Approved / R&D">Cabinet Approved / R&amp;D</option>
+        </select>
+        <select id="sort-f" class="ctrl-select" onchange="render()">
+          <option value="budget_desc">Sort: Highest Budget (₹/$)</option>
+          <option value="prog_desc">Sort: Highest Completion %</option>
+          <option value="year_asc">Sort: Earliest Target Year</option>
+        </select>
+        <button type="button" class="btn-csv" onclick="exportCSV()">⬇ Export Filtered CSV (Free)</button>
+      </div>
+      <div class="chips" id="sector-chips">
+        <button class="chip active" data-sec="all" onclick="setSector('all', this)">All Sectors</button>
+        <button class="chip" data-sec="Infrastructure & Ports" onclick="setSector('Infrastructure & Ports', this)">Infrastructure &amp; Ports</button>
+        <button class="chip" data-sec="Defense & Security" onclick="setSector('Defense & Security', this)">Defense &amp; Security</button>
+        <button class="chip" data-sec="Space & Deep Tech" onclick="setSector('Space & Deep Tech', this)">Space &amp; Deep Tech</button>
+        <button class="chip" data-sec="Clean Energy & Nuclear" onclick="setSector('Clean Energy & Nuclear', this)">Clean Energy &amp; Nuclear</button>
+        <button class="chip" data-sec="Economy & Manufacturing" onclick="setSector('Economy & Manufacturing', this)">Economy &amp; Manufacturing</button>
+      </div>
+    </div>
+
+    <div class="grid" id="tracker-grid"></div>
+
+    <section class="brief-cta">
+      <div>
+        <div style="font-size:11.5px;font-weight:800;color:#FACC15;letter-spacing:.8px;text-transform:uppercase;">SUNDAY INTELLIGENCE BRIEF • FREE WEEKLY EDITION</div>
+        <h2 style="font-family:'Outfit',sans-serif;font-size:23px;margin-top:4px;">Get Weekly Megaproject Updates + Free Verified Datasets</h2>
+        <p style="font-size:13.5px;color:#CBD5E1;margin-top:4px;">1 crisp 3-minute briefing every Sunday morning + instant Sample PDF &amp; CSV unlocks. Zero spam.</p>
+      </div>
+      <form class="brief-form" onsubmit="subscribeBrief(event)">
+        <input id="brief-email" type="email" required placeholder="Enter your email address..." />
+        <button type="submit">Join Free Brief →</button>
+        <div id="brief-msg" class="brief-msg"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 BharatLens HQ (bharatlenshq.com) • <a href="/compare.html" style="color:#0B5ED7;font-weight:700;">India vs World Comparator</a> • <a href="/#store" style="color:#0B5ED7;font-weight:700;">4-File Research Kits &amp; PDFs</a> • <a href="/grievance.html" style="color:#475569;">Grievance Desk</a>
+  </footer>
+
+  <script>
+    const PROJECTS = [
+      { name: "India Semiconductor Mission (5 Approved Plants)", sector: "Economy & Manufacturing", inrCr: 152000, usdB: 18.0, progress: 58, target: 2027, status: "Under Construction", loc: "Dholera (GJ), Sanand (GJ), Morigaon (AS)", source: "MeitY / ISM • Dec 2026", slug: "india-semiconductor-mission-dholera-fab-assam-osat-chip-war" },
+      { name: "Dedicated Freight Corridors (WDFC + EDFC — 2,843 km)", sector: "Infrastructure & Ports", inrCr: 124000, usdB: 14.7, progress: 96, target: 2026, status: "Operational / Phase Live", loc: "Dadri–JNPT & Ludhiana–Sonnagar", source: "DFCCIL / PIB • Dec 2026", slug: "india-2843km-dedicated-freight-corridors-wdfc-edfc-logistics-cost-2026" },
+      { name: "Mumbai–Ahmedabad High-Speed Bullet Train (508 km)", sector: "Infrastructure & Ports", inrCr: 108000, usdB: 12.8, progress: 64, target: 2028, status: "Under Construction", loc: "Maharashtra & Gujarat (7 km Undersea Tunnel)", source: "NHSRCL / PIB • Dec 2026", slug: "india-mumbai-ahmedabad-bullet-train-undersea-tunnel-320kmh" },
+      { name: "Delhi–Mumbai 8-Lane Expressway (1,386 km)", sector: "Infrastructure & Ports", inrCr: 100000, usdB: 11.8, progress: 82, target: 2027, status: "Operational / Phase Live", loc: "DL–HR–RJ–MP–GJ–MH (6 States)", source: "NHAI / MoRTH • Dec 2026", slug: "" },
+      { name: "Vadhavan Deep-Water Mega Port (20m Draft)", sector: "Infrastructure & Ports", inrCr: 76220, usdB: 9.0, progress: 22, target: 2030, status: "Under Construction", loc: "Palghar, Maharashtra", source: "MoPSW / PIB • Dec 2026", slug: "vadhavan-deep-water-mega-port-76220-crore-top-10-world-ports" },
+      { name: "Great Nicobar Transshipment Mega Port (Galathea Bay)", sector: "Infrastructure & Ports", inrCr: 72000, usdB: 8.6, progress: 18, target: 2028, status: "Under Construction", loc: "Andaman & Nicobar (40 NM from Malacca)", source: "MoPSW / PIB • Dec 2026", slug: "great-nicobar-72000-crore-mega-transshipment-port-malacca-strait-2026" },
+      { name: "PM Surya Ghar Muft Bijli Yojana (1 Cr Rooftop Homes)", sector: "Clean Energy & Nuclear", inrCr: 75021, usdB: 8.9, progress: 75, target: 2027, status: "Operational / Phase Live", loc: "Pan-India (75 Lakh+ Homes Reached)", source: "MNRE / PIB • Dec 2026", slug: "pm-surya-ghar-75-lakh-homes-electricity-amendment-bill-2026" },
+      { name: "USBRL Kashmir Rail Link & 359m Chenab Arch Bridge", sector: "Infrastructure & Ports", inrCr: 43780, usdB: 5.2, progress: 99, target: 2026, status: "Operational / Phase Live", loc: "Udhampur–Srinagar–Baramulla (J&K)", source: "Northern Railway / PIB • Dec 2026", slug: "chenab-rail-bridge-359m-usbrl-kashmir-kanyakumari-rail-link-2026" },
+      { name: "Ganga Expressway (594 km + 3.5 km IAF Runway)", sector: "Infrastructure & Ports", inrCr: 36230, usdB: 4.3, progress: 92, target: 2026, status: "Operational / Phase Live", loc: "Meerut to Prayagraj (12 UP Districts)", source: "UPEIDA / PIB • Dec 2026", slug: "ganga-expressway-594km-iaf-fighter-jet-airstrip-36230-crore-2026" },
+      { name: "National Critical Mineral Mission (Lithium & Rare Earths)", sector: "Clean Energy & Nuclear", inrCr: 34300, usdB: 4.1, progress: 26, target: 2031, status: "Cabinet Approved / R&D", loc: "Pan-India + Overseas Asset Blocks", source: "Ministry of Mines / PIB • Dec 2026", slug: "india-34300-crore-national-critical-mineral-mission-lithium-rare-earths-2026" },
+      { name: "Noida International Airport (Jewar — 6-Runway Hub)", sector: "Infrastructure & Ports", inrCr: 29560, usdB: 3.5, progress: 88, target: 2026, status: "Operational / Phase Live", loc: "Jewar, Delhi NCR (UP)", source: "MoCA / YIAPL • Dec 2026", slug: "noida-international-airport-jewar-29560-crore-6-runways-mega-hub-2026" },
+      { name: "DRDO Project Kusha (350 km Indigenous ER-SAM Shield)", sector: "Defense & Security", inrCr: 21700, usdB: 2.6, progress: 42, target: 2029, status: "Cabinet Approved / R&D", loc: "5 IAF Squadrons (Pan-India Grid)", source: "MoD / DRDO • Dec 2026", slug: "india-project-kusha-indigenous-s400-iron-dome-350km-air-defense" },
+      { name: "Bharat SMR Nuclear Energy Mission (100 GW by 2047)", sector: "Clean Energy & Nuclear", inrCr: 20000, usdB: 2.4, progress: 20, target: 2033, status: "Cabinet Approved / R&D", loc: "5 Indigenous SMRs (BARC / DAE)", source: "DAE / Union Budget • Dec 2026", slug: "india-20000-crore-bharat-smr-nuclear-energy-mission-100gw-2047" },
+      { name: "National Green Hydrogen Mission (5 MMT Export Hubs)", sector: "Clean Energy & Nuclear", inrCr: 19744, usdB: 2.34, progress: 44, target: 2030, status: "Under Construction", loc: "Kandla (GJ), Paradip (OD), Tuticorin (TN)", source: "MNRE / PIB • Dec 2026", slug: "india-green-hydrogen-export-hubs-kandla-paradip-tuticorin-5mmt-2026" },
+      { name: "Bharatiya Antariksh Station (BAS-2035, 5 Modules)", sector: "Space & Deep Tech", inrCr: 20193, usdB: 2.4, progress: 25, target: 2035, status: "Cabinet Approved / R&D", loc: "400 km Low Earth Orbit (ISRO)", source: "ISRO / Union Cabinet • Dec 2026", slug: "bharatiya-antariksh-station-bas-2035-india-space-station" },
+      { name: "AMCA 5th-Generation Indigenous Stealth Fighter", sector: "Defense & Security", inrCr: 15000, usdB: 1.78, progress: 38, target: 2035, status: "Cabinet Approved / R&D", loc: "ADA / HAL Bengaluru", source: "CCS / MoD • Dec 2026", slug: "india-amca-5th-gen-stealth-fighter" },
+      { name: "IndiaAI Mission (38,000+ GPUs @ ₹65/hr + EKA-1)", sector: "Space & Deep Tech", inrCr: 10372, usdB: 1.23, progress: 68, target: 2027, status: "Operational / Phase Live", loc: "National AI Compute Portal + AIKosh", source: "MeitY / IndiaAI • Dec 2026", slug: "indiaai-mission-38000-gpus-65-rupees-sovereign-ai-models-2026" },
+      { name: "Biopharma SHAKTI Global Biologics & Biosimilars Hub", sector: "Economy & Manufacturing", inrCr: 10000, usdB: 1.2, progress: 30, target: 2030, status: "Cabinet Approved / R&D", loc: "Pan-India Biopharma Clusters", source: "Dept. of Pharma / PIB • Dec 2026", slug: "biopharma-shakti-10000-crore-india-global-biologics-hub-2026" },
+      { name: "ISRO Gaganyaan Human Spaceflight (G1–H1)", sector: "Space & Deep Tech", inrCr: 9023, usdB: 1.07, progress: 78, target: 2027, status: "Under Construction", loc: "Sriharikota (SHAR) / Bengaluru", source: "ISRO • Dec 2026", slug: "isro-gaganyaan-8000-tests-roadmap" },
+      { name: "ISRO NGLV 'Soorya' Reusable LOX-Methane Rocket", sector: "Space & Deep Tech", inrCr: 8240, usdB: 0.98, progress: 22, target: 2032, status: "Cabinet Approved / R&D", loc: "VSSC / LPSC / SDSC SHAR", source: "ISRO / Cabinet • Dec 2026", slug: "isro-nglv-soorya-reusable-rocket-vs-spacex-falcon9" },
+      { name: "14.15 km Zojila All-Weather Himalayan Tunnel", sector: "Defense & Security", inrCr: 6809, usdB: 0.81, progress: 66, target: 2028, status: "Under Construction", loc: "Sonamarg–Drass (11,578 ft, J&K–Ladakh)", source: "NHIDCL / MoRTH • Dec 2026", slug: "zojila-tunnel-14km-ladakh-all-weather-himalayan-corridor-2026" },
+      { name: "ISRO Chandrayaan-4 Lunar Sample Return (5 Modules)", sector: "Space & Deep Tech", inrCr: 2104, usdB: 0.25, progress: 34, target: 2028, status: "Cabinet Approved / R&D", loc: "Dual LVM3 Launch + Orbital Docking", source: "ISRO / Cabinet • Dec 2026", slug: "isro-chandrayaan-4-moon-sample-return-mission-5-modules-cabinet" },
+      { name: "IN-SPACe Antariksh Space Startup VC Fund", sector: "Space & Deep Tech", inrCr: 1000, usdB: 0.12, progress: 65, target: 2027, status: "Operational / Phase Live", loc: "40+ Indian Private Spacetech Startups", source: "IN-SPACe / SIDBI • Dec 2026", slug: "" },
+      { name: "India's First Hydrogen Train (2,400 kW Jind–Sonipat)", sector: "Clean Energy & Nuclear", inrCr: 118, usdB: 0.014, progress: 90, target: 2026, status: "Operational / Phase Live", loc: "Jind–Sonipat, Haryana (3,000 kg H₂ Plant)", source: "Indian Railways / PIB • Dec 2026", slug: "india-first-hydrogen-train-jind-sonipat-2400kw-net-zero-rail" },
+      { name: "Bharat 6G Vision (10% Global Patents + Satellite NTN)", sector: "Space & Deep Tech", inrCr: 5000, usdB: 0.6, progress: 45, target: 2030, status: "Cabinet Approved / R&D", loc: "Bharat 6G Alliance (200+ Testbeds)", source: "DoT / PIB • Dec 2026", slug: "bharat-6g-vision-india-10-percent-global-patents-satellite-ntn-2026" },
+      { name: "Chabahar Port Shahid Beheshti 10-Year Operations", sector: "Infrastructure & Ports", inrCr: 3100, usdB: 0.37, progress: 85, target: 2034, status: "Operational / Phase Live", loc: "Chabahar, Iran ($120M IPGL + $250M LoC)", source: "MEA / IPGL • Dec 2026", slug: "" }
+    ];
+
+    let activeSector = 'all';
+
+    function setSector(sec, btn) {
+      activeSector = sec;
+      document.querySelectorAll('#sector-chips .chip').forEach(c => c.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      render();
+    }
+
+    function getFiltered() {
+      const q = (document.getElementById('q').value || '').trim().toLowerCase();
+      const st = document.getElementById('status-f').value;
+      const sort = document.getElementById('sort-f').value;
+      let list = PROJECTS.filter(p => {
+        if (activeSector !== 'all' && p.sector !== activeSector) return false;
+        if (st !== 'all' && p.status !== st) return false;
+        if (q && !(p.name + ' ' + p.sector + ' ' + p.loc + ' ' + p.source).toLowerCase().includes(q)) return false;
+        return true;
+      });
+      if (sort === 'budget_desc') list.sort((a, b) => b.inrCr - a.inrCr);
+      else if (sort === 'prog_desc') list.sort((a, b) => b.progress - a.progress);
+      else if (sort === 'year_asc') list.sort((a, b) => a.target - b.target);
+      return list;
+    }
+
+    function render() {
+      const list = getFiltered();
+      const sumCr = list.reduce((s, p) => s + p.inrCr, 0);
+      const sumUsd = list.reduce((s, p) => s + p.usdB, 0);
+      const avgP = list.length ? Math.round(list.reduce((s, p) => s + p.progress, 0) / list.length) : 0;
+      document.getElementById('kpi-count').textContent = list.length;
+      document.getElementById('kpi-inr').textContent = '₹' + (sumCr / 100000).toFixed(2) + ' Lakh Cr';
+      document.getElementById('kpi-usd').textContent = '$' + sumUsd.toFixed(1) + ' B';
+      document.getElementById('kpi-prog').textContent = avgP + '%';
+
+      const grid = document.getElementById('tracker-grid');
+      if (!list.length) {
+        grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:36px;background:#fff;border-radius:12px;border:1px solid #E2E8F0;color:#64748B;font-weight:700;">No megaprojects match that filter. Try clearing search or choosing All Sectors.</div>';
+        return;
+      }
+      grid.innerHTML = list.map(p => {
+        const stCls = p.status.startsWith('Operational') ? 'st-op' : (p.status.startsWith('Under') ? 'st-uc' : 'st-ap');
+        const link = p.slug ? `<a class="read-link" href="/articles/${p.slug}/">Read Deep-Dive →</a>` : `<a class="read-link" href="/#store">Research Kit →</a>`;
+        return `<article class="p-card">
+          <div>
+            <div class="p-head"><span class="sec-tag">${p.sector}</span><span class="st-pill ${stCls}">${p.status}</span></div>
+            <h2 class="p-title">${p.name}</h2>
+            <div class="p-loc">📍 ${p.loc}</div>
+            <div class="metrics">
+              <div><div class="m-lbl">Budget (INR)</div><div class="m-val">₹${p.inrCr.toLocaleString('en-IN')} Cr</div></div>
+              <div><div class="m-lbl">Global Scale</div><div class="m-val">$${p.usdB}B</div></div>
+              <div><div class="m-lbl">Target</div><div class="m-val">${p.target}</div></div>
+            </div>
+            <div class="prog-wrap">
+              <div class="prog-top"><span>Execution Progress</span><span>${p.progress}%</span></div>
+              <div class="prog-track"><div class="prog-fill" style="width:${p.progress}%"></div></div>
+            </div>
+          </div>
+          <div class="p-foot">
+            <span class="proof-stamp">✓ ${p.source}</span>
+            ${link}
+          </div>
+        </article>`;
+      }).join('');
+    }
+
+    function exportCSV() {
+      const list = getFiltered();
+      const rows = [["Project Name", "Sector", "Budget_INR_Crore", "Budget_USD_Billion", "Completion_Pct", "Target_Year", "Status", "Location", "Primary_Source", "Report_URL"]];
+      list.forEach(p => rows.push([p.name, p.sector, p.inrCr, p.usdB, p.progress, p.target, p.status, p.loc, p.source, p.slug ? ("https://bharatlenshq.com/articles/" + p.slug + "/") : "https://bharatlenshq.com/tracker.html"]));
+      const csv = rows.map(r => r.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(',')).join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'BharatLens_HQ_India_Megaprojects_Tracker_2026.csv';
+      a.click();
+    }
+
+    async function subscribeBrief(e) {
+      e.preventDefault();
+      const email = document.getElementById('brief-email').value.trim();
+      const msg = document.getElementById('brief-msg');
+      msg.textContent = 'Subscribing...';
+      try {
+        const res = await fetch('/api/subscribe-brief', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, topic: 'India Megaprojects Tracker', source: 'tracker_page' })
+        });
+        const data = await res.json();
+        if (data.ok) {
+          msg.textContent = data.alreadySubscribed
+            ? '✓ You are already subscribed! Welcome back — check your inbox this Sunday.'
+            : '✓ Subscribed! Welcome email with Free Sample PDF sent to ' + email;
+          document.getElementById('brief-email').value = '';
+        } else {
+          msg.textContent = '⚠ ' + (data.error || 'Please check your email address.');
+        }
+      } catch (err) {
+        msg.textContent = '⚠ Connection busy — please retry in a second.';
+      }
+    }
+
+    render();
+  </script>
+  <script src="/js/support-chatbot.js?v=1.0"></script>
+</body>
+</html>

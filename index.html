@@ -33,11 +33,12 @@
   "name": "BharatLens HQ Primary Navigation",
   "itemListElement": [
     {"@type": "SiteNavigationElement", "position": 1, "name": "Latest International & India Reports", "url": "https://bharatlenshq.com/"},
-    {"@type": "SiteNavigationElement", "position": 2, "name": "BharatLens HQ Store & Global PDFs", "url": "https://bharatlenshq.com/store/"},
-    {"@type": "SiteNavigationElement", "position": 3, "name": "Grievance Redressal Portal", "url": "https://bharatlenshq.com/grievance.html"},
-    {"@type": "SiteNavigationElement", "position": 4, "name": "About BharatLens HQ", "url": "https://bharatlenshq.com/about.html"},
+    {"@type": "SiteNavigationElement", "position": 2, "name": "India Megaprojects Live Tracker", "url": "https://bharatlenshq.com/tracker.html"},
+    {"@type": "SiteNavigationElement", "position": 3, "name": "India vs World Strategic Comparator", "url": "https://bharatlenshq.com/compare.html"},
+    {"@type": "SiteNavigationElement", "position": 4, "name": "BharatLens HQ Store — PDFs & 4-File Research Kits", "url": "https://bharatlenshq.com/store/"},
     {"@type": "SiteNavigationElement", "position": 5, "name": "Free Macro Tools & Converters", "url": "https://bharatlenshq.com/tools.html"},
-    {"@type": "SiteNavigationElement", "position": 6, "name": "Contact & Support", "url": "https://bharatlenshq.com/contact.html"}
+    {"@type": "SiteNavigationElement", "position": 6, "name": "About BharatLens HQ", "url": "https://bharatlenshq.com/about.html"},
+    {"@type": "SiteNavigationElement", "position": 7, "name": "Grievance Redressal Portal", "url": "https://bharatlenshq.com/grievance.html"}
   ]
 }
 </script>
@@ -123,8 +124,10 @@
         <a class="utility-social-link" href="https://x.com/BharatLens_HQ" target="_blank" rel="noopener">X / Twitter</a>
         <a class="utility-social-link" href="https://www.instagram.com/bharatlens_hq/" target="_blank" rel="noopener">Instagram</a>
         <a class="utility-social-link" href="https://www.facebook.com/profile.php?id=61598009308530" target="_blank" rel="noopener">Facebook</a>
-        <a class="utility-social-link" href="/about.html">About</a>
+        <a class="utility-social-link" href="/tracker.html" style="color:#FACC15;font-weight:800;">Live Tracker</a>
+        <a class="utility-social-link" href="/compare.html" style="color:#A7F3D0;font-weight:800;">India vs World</a>
         <a class="utility-social-link" href="/tools.html">Free Tools</a>
+        <a class="utility-social-link" href="/about.html">About</a>
         <a class="utility-social-link" href="/contact.html">Support Desk</a>
       </div>
     </div>
@@ -148,10 +151,18 @@
         <span class="material-symbols-outlined" style="font-size:17px;">article</span>
         <span>Reports</span>
       </button>
+      <a class="nav-tab" href="/tracker.html">
+        <span class="material-symbols-outlined" style="font-size:17px;">monitoring</span>
+        <span>Live Tracker</span>
+      </a>
+      <a class="nav-tab" href="/compare.html">
+        <span class="material-symbols-outlined" style="font-size:17px;">compare_arrows</span>
+        <span>Compare</span>
+      </a>
       <button type="button" class="nav-tab" data-nav-view="store" onclick="BLApp.navigate('store')">
         <span class="material-symbols-outlined" style="font-size:17px;">storefront</span>
         <span>HQ Store</span>
-        <span class="nav-badge">4 Cats</span>
+        <span class="nav-badge">Kits+PDF</span>
       </button>
       <button type="button" class="nav-tab" data-nav-view="membership" onclick="BLApp.navigate('membership')">
         <span class="material-symbols-outlined" style="font-size:17px;">workspace_premium</span>
@@ -185,9 +196,10 @@
   <!-- Mobile Horizontal Quick-Scroll Navigation -->
   <div class="mobile-scroll-nav" aria-label="Quick Mobile Navigation">
     <button type="button" class="nav-tab active" data-nav-view="home" onclick="BLApp.navigate('home')">Reports</button>
+    <a class="nav-tab" href="/tracker.html">Live Tracker</a>
+    <a class="nav-tab" href="/compare.html">India vs World</a>
     <button type="button" class="nav-tab" data-nav-view="store" onclick="BLApp.navigate('store')">HQ Store</button>
     <button type="button" class="nav-tab" data-nav-view="membership" onclick="BLApp.navigate('membership')">Membership</button>
-    <button type="button" class="nav-tab" data-nav-view="account" onclick="BLApp.navigate('account')">My Account</button>
     <a class="nav-tab" href="/contact.html">Contact</a>
   </div>
 
@@ -333,14 +345,15 @@
         </div>
 
         <div>
-          <div class="footer-col-title">BharatLens HQ Store</div>
+          <div class="footer-col-title">BharatLens HQ Store &amp; Tools</div>
           <div class="footer-links">
-            <a href="#store/soft-digital" onclick="BLApp.navigate('store/soft-digital'); return false;">Soft Digital Products (PDFs)</a>
+            <a href="/tracker.html">📊 India Megaprojects Live Tracker</a>
+            <a href="/compare.html">⚔️ India vs. World Comparator (PNG)</a>
+            <a href="/tools.html">🧮 Free ₹ Crore ⇄ $ USD Converter</a>
+            <a href="#store/soft-digital" onclick="BLApp.navigate('store/soft-digital'); return false;">4-File Research Kits &amp; PDF Notes</a>
             <a href="#store/software" onclick="BLApp.navigate('store/software'); return false;">Software &amp; Web Kits</a>
             <a href="#store/hard-copy" onclick="BLApp.navigate('store/hard-copy'); return false;">Hard Copy &amp; Prints</a>
-            <a href="#store/misc-services" onclick="BLApp.navigate('store/misc-services'); return false;">Miscellaneous Services</a>
             <a href="#membership" onclick="BLApp.navigate('membership'); return false;">Membership Plans (₹99+)</a>
-            <a href="/contact.html">Support &amp; Partnerships</a>
           </div>
         </div>
 

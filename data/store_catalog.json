@@ -61,6 +61,40 @@
   ],
   "products": [
     {
+      "id": "kit-india-2026-megaprojects-4file-master",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 NEW 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "India 2026 Top 26 Megaprojects — 4-File Time-Saver Research Kit (PDF + HD Poster + Excel CSV + 5-Slide Deck)",
+      "shortTitle": "India 2026 Megaprojects — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP Bundle: Executive PDF + 1400×1800 HD Poster PNG + 26-Row Excel CSV + 5-Slide Presentation Deck PDF",
+      "summary": "Save 4–5 hours of research & slide formatting! Includes our verified 26-megaproject Excel-ready CSV dataset, 1400×1800 HD wall poster, 5-slide boardroom briefing deck & executive PDF dossier.",
+      "description": "Our flagship Anti-AI Time-Saver Research Kit built for analysts, students, creators & decision-makers. Download 4 ready-to-use files in 1 click: (1) Executive Visual PDF Dossier, (2) 1400×1800 Ultra-HD Infographic Poster PNG, (3) Clean 26-Row Verified Excel/Sheets CSV Dataset (dual INR/USD, completion %, sources), and (4) Ready-to-Present 5-Slide 16:9 Executive Briefing Deck PDF.",
+      "cover": "/assets/covers/kit_India_2026_Megaprojects_Master_cover.png",
+      "fileUrl": "/kits/BharatLens_India_2026_Megaprojects_Master_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BLHQ-SAMPLE-PREVIEW.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "highlights": [
+        "File 1: Executive Visual PDF Dossier (PIB/ISRO/DRDO verified)",
+        "File 2: 1400×1800 Ultra-HD Infographic Poster PNG",
+        "File 3: 26-Project Excel/Sheets-Ready CSV Dataset (dual ₹/$)",
+        "File 4: Ready-to-Present 5-Slide 16:9 Executive Briefing Deck PDF"
+      ],
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "Slide Deck",
+        "India Megaprojects 2026",
+        "Time-Saver"
+      ]
+    },
+    {
       "id": "note-d6l5-bharat-smr-100gw-nuclear-dfc-freight-2026",
       "category": "soft-digital",
       "badge": "GLOBAL DOSSIER #11 • 35% OFF",
@@ -1760,5 +1794,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-27T12:17:05+05:30"
+  "lastUpdated": "2026-12-28T09:25:12+05:30"
 }
