@@ -4,9 +4,101 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-28T10:53:02+05:30"
+    "lastUpdated": "2026-12-28T11:07:40+05:30"
   },
   "articles": [
+    {
+      "id": "gift-city-ifsc-100-billion-banking-assets-global-rank-43-2026",
+      "title": "GIFT City IFSC Crosses $100 Billion in Banking Assets & Climbs to Global Rank #43: India's Answer to Dubai & Singapore",
+      "category": "Economy & Finance",
+      "series": "India Financial Power",
+      "date": "2026-12-28",
+      "readTime": "6 min read",
+      "summary": "Surpassing $100B in IFSC banking assets, extending ~$20B in corporate dollar credit, and climbing to #43 in the Global Financial Centres Index, Gujarat's GIFT City is onshoring global finance to India.",
+      "keyStats": [
+        {
+          "value": "$100B+",
+          "label": "IBU Banking Assets"
+        },
+        {
+          "value": "Rank #43",
+          "label": "Global GFCI Position"
+        },
+        {
+          "value": "$20B",
+          "label": "USD Corporate Credit"
+        },
+        {
+          "value": "10-Yr",
+          "label": "Tax Holiday Incentive"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Reversing Decades of Offshore Financial Leakage",
+          "body": "Historically, Indian corporates, funds, and airlines routed billions of dollars in external commercial borrowing, index futures, and leasing transactions through Singapore, Dubai, and Ireland. Gandhinagar's GIFT City International Financial Services Centre (IFSC) — governed by unified regulator IFSCA — has decisively reversed that tide."
+        },
+        {
+          "heading": "$100 Billion Asset Milestone & Global Rank #43",
+          "body": "Official PIB and IFSCA metrics confirm that IFSC Banking Units (IBUs) in GIFT City have crossed the $100 Billion aggregate asset threshold (~$100.14B), extending nearly $20 Billion in dollar-denominated credit while propelling GIFT City up to 43rd globally in the Global Financial Centres Index (GFCI)."
+        },
+        {
+          "heading": "Gift Nifty, Bullion Exchange & International Universities",
+          "body": "From migrating multi-billion-dollar daily index futures trading via NSE IX–Gift Nifty and launching transparent gold trading on IIBX to welcoming international university campuses, GIFT City is rapidly maturing into South Asia's premier global capital gateway."
+        }
+      ],
+      "sources": [
+        "International Financial Services Centres Authority (IFSCA)",
+        "Press Information Bureau (PIB)",
+        "Global Financial Centres Index (GFCI 38)"
+      ],
+      "featured": true,
+      "cover": "/assets/covers/D7L5_art1_cover.jpg"
+    },
+    {
+      "id": "gift-city-450-aviation-assets-273-aircraft-leasing-hub-2026",
+      "title": "450 Aviation Assets & 273 Aircraft Leased From India: How GIFT City & Cape Town Law Are Challenging Ireland in Aviation Finance",
+      "category": "Economy & Finance",
+      "series": "India Financial Power",
+      "date": "2026-12-28",
+      "readTime": "5 min read",
+      "summary": "With 41 registered lessors leasing 450 aviation assets (273 aircraft) and $679.3M in direct IBU bank financing backed by Cape Town Convention legislation, GIFT City is onshoring India's booming aviation fleet.",
+      "keyStats": [
+        {
+          "value": "450",
+          "label": "Aviation Assets Leased"
+        },
+        {
+          "value": "273",
+          "label": "Commercial Aircraft"
+        },
+        {
+          "value": "41",
+          "label": "Registered GIFT Lessors"
+        },
+        {
+          "value": "$679.3M",
+          "label": "Direct Bank Financing"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Capturing India's 1,500+ Commercial Aircraft Orderbook",
+          "body": "Indian carriers represent one of the world's largest commercial aircraft buyers. Previously, nearly all aircraft leases flowed through Irish and Singaporean lessors. By September 2026, 41 registered lessors inside GIFT City IFSC had successfully leased 450 aviation assets — including 273 aircraft alongside helicopters, engines, and APUs."
+        },
+        {
+          "heading": "Cape Town Convention Law & $679M Direct Financing",
+          "body": "Implementing the Cape Town Convention through India's Protection of Interests in Aircraft Objects Act gave international lessors ironclad asset recovery certainty — catalyzing $679.29 Million in direct financing from IFSC Banking Units and positioning GIFT City to replicate the same onshoring playbook for global maritime ship leasing."
+        }
+      ],
+      "sources": [
+        "IFSCA Official Aviation Data (Sep 2026)",
+        "Press Information Bureau (PIB)",
+        "India Aircraft Leasing & Financing Summit"
+      ],
+      "featured": false,
+      "cover": "/assets/covers/D7L5_art2_cover.jpg"
+    },
     {
       "id": "india-1000-crore-inspace-antariksh-vc-fund-44-billion-space-economy-2026",
       "title": "₹1,000 Cr Antariksh VC Fund & $44B Space Economy: How IN-SPACe & 250+ Startups Are Turning India Into a Private Orbital Hub",
@@ -52,7 +144,7 @@
         "IN-SPACe / ISRO Official Releases",
         "SIDBI Venture Capital Framework"
       ],
-      "featured": true,
+      "featured": false,
       "cover": "/assets/covers/D7L4_art1_cover.jpg"
     },
     {
