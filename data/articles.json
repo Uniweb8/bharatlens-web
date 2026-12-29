@@ -4,9 +4,104 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-28T11:07:40+05:30"
+    "lastUpdated": "2026-12-29T07:07:39+05:30"
   },
   "articles": [
+    {
+      "id": "india-97-tejas-mk1a-62370-crore-deal-hal-iaf-2026",
+      "title": "India's ₹62,370 Crore Deal for 97 Tejas Mk1A Jets: How 180 Indigenous Fighters Reshape the Indian Air Force",
+      "category": "Defense & Aerospace",
+      "series": "Atmanirbhar Defense",
+      "date": "2026-12-29",
+      "readTime": "6 min read",
+      "summary": "With the ₹62,370 crore MoD–HAL contract for 97 Tejas Mk1A jets (68 fighters + 29 trainers), India locks a 180-aircraft indigenous fleet powered by 64%+ local content, UTTAM AESA radar & Swayam Raksha Kavach.",
+      "keyStats": [
+        {
+          "value": "₹62,370 Cr",
+          "label": "MoD–HAL Contract"
+        },
+        {
+          "value": "97 Jets",
+          "label": "68 Fighters + 29 Trainers"
+        },
+        {
+          "value": "64%+ Local",
+          "label": "Indigenous Content"
+        },
+        {
+          "value": "180 Total",
+          "label": "Combined Mk1A Fleet"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "A Historic Bet on Sovereign Air Power",
+          "body": "On September 25, 2025, India's Ministry of Defence signed a landmark ₹62,370 crore contract (excluding taxes) with Hindustan Aeronautics Limited (HAL) for 97 Light Combat Aircraft (LCA) Tejas Mk1A. Combined with the earlier 83-jet contract signed in 2021, the Indian Air Force (IAF) now has 180 Tejas Mk1A fighters on order under the flagship 'Buy (India-IDDM)' framework."
+        },
+        {
+          "heading": "68 Fighters, 29 Trainers & 67 New Indigenous Systems",
+          "body": "The new batch comprises 68 single-seat combat fighters and 29 twin-seat operational trainers, boosting indigenous content past 64% with 67 additional Indian-made systems compared to the first batch. Key indigenous breakthroughs include DRDO's UTTAM Active Electronically Scanned Array (AESA) radar, the Swayam Raksha Kavach electronic warfare suite, and locally engineered control surface actuators."
+        },
+        {
+          "heading": "2027–28 Rollout & The 105-Supplier Industrial Moat",
+          "body": "Deliveries are scheduled to begin in FY 2027–28 and run across six years, anchored by HAL's expanded Bengaluru and Nashik assembly lines alongside more than 105 Indian tier-1 and MSME aerospace vendors. Beyond replacing legacy MiG-21 squadrons, this production volume provides the industrial bridge into Tejas Mk2 and India's 5th-generation AMCA stealth fighter."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Ministry of Defence (25 Sep 2025)",
+        "Hindustan Aeronautics Limited (HAL) Official Briefings",
+        "Defence Acquisition Procedure (DAP) 2020 — Buy (India-IDDM)"
+      ],
+      "cover": "/assets/covers/D8L1_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "uttam-aesa-radar-swayam-raksha-kavach-tejas-mk1a-tech-2026",
+      "title": "Inside Tejas Mk1A's Indigenous Brain: UTTAM AESA Radar & Swayam Raksha Kavach EW Suite Explained",
+      "category": "Defense Technology",
+      "series": "Atmanirbhar Defense",
+      "date": "2026-12-29",
+      "readTime": "5 min read",
+      "summary": "Why India's shift from imported avionics to DRDO's UTTAM AESA radar and Swayam Raksha Kavach electronic warfare suite gives the 97-jet Tejas Mk1A batch sovereign combat superiority.",
+      "keyStats": [
+        {
+          "value": "67 Items",
+          "label": "New Local Upgrades"
+        },
+        {
+          "value": "UTTAM",
+          "label": "Indigenous AESA Radar"
+        },
+        {
+          "value": "EW Suite",
+          "label": "Swayam Raksha Kavach"
+        },
+        {
+          "value": "2027–28",
+          "label": "Rollout Kickoff"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why Sovereign Avionics Matter More Than Airframes",
+          "body": "Modern air combat is decided by sensor fusion, radar range, and electronic survival. By integrating DRDO's indigenous UTTAM AESA radar directly into the 97-jet Tejas Mk1A batch, India eliminates foreign source-code restrictions and gains full freedom to integrate indigenous weapons like the Astra Beyond Visual Range (BVR) missile."
+        },
+        {
+          "heading": "Swayam Raksha Kavach: Electronic Warfare Shield",
+          "body": "Complementing the radar is the indigenous Swayam Raksha Kavach electronic warfare suite — giving Tejas Mk1A pilots real-time threat warning, radar jamming, and missile-approach countermeasures tailored specifically to regional air-defense environments."
+        },
+        {
+          "heading": "Export Readiness & Cost Advantage",
+          "body": "With over 64% local content and sovereign avionics, India avoids third-party export vetoes when pitching Tejas Mk1A to international air forces — reinforcing India's rapidly growing ₹38,424 crore+ defense export trajectory."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Ministry of Defence",
+        "DRDO LRDE / BEL Technical Releases"
+      ],
+      "cover": "/assets/covers/D8L1_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "gift-city-ifsc-100-billion-banking-assets-global-rank-43-2026",
       "title": "GIFT City IFSC Crosses $100 Billion in Banking Assets & Climbs to Global Rank #43: India's Answer to Dubai & Singapore",
@@ -52,7 +147,7 @@
         "Press Information Bureau (PIB)",
         "Global Financial Centres Index (GFCI 38)"
       ],
-      "featured": true,
+      "featured": false,
       "cover": "/assets/covers/D7L5_art1_cover.jpg"
     },
     {

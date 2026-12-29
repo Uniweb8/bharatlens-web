@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d8l1-97-tejas-mk1a-62370cr-deal-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #17 • 35% OFF",
+      "title": "97 HAL Tejas Mk1A Fighter Jets (₹62,370 Cr Deal) & IAF Modernization — Global Dossier #17 (PDF)",
+      "shortTitle": "97 Tejas Mk1A ₹62,370 Cr Deal Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page defense intelligence & aerospace supply-chain dossier analyzing India's ₹62,370 Cr contract for 97 LCA Tejas Mk1A jets, 64%+ indigenous content, UTTAM AESA radar, Swayam Raksha Kavach EW suite, and 180-aircraft fleet impact.",
+      "description": "6-page defense intelligence & aerospace supply-chain dossier analyzing India's ₹62,370 Cr contract for 97 LCA Tejas Mk1A jets, 64%+ indigenous content, UTTAM AESA radar, Swayam Raksha Kavach EW suite, and 180-aircraft fleet impact.",
+      "cover": "/assets/covers/D8L1_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D8L1_97_Tejas_Mk1A_62370Cr_Deal_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D8L1_97_Tejas_Mk1A_62370Cr_Deal_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Tejas Mk1A",
+        "HAL",
+        "Indian Air Force",
+        "Defense Manufacturing"
+      ]
+    },
+    {
+      "id": "kit-d8l1-tejas-mk1a-97-jets-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "97 Tejas Mk1A ₹62,370 Cr Deal — 4-File Time-Saver Research Kit (PDF + Poster + CSV + 5 Slides)",
+      "shortTitle": "97 Tejas Mk1A Deal — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file defense analyst kit covering India's ₹62,370 Cr order for 97 Tejas Mk1A jets, 180-aircraft fleet economics, UTTAM AESA radar & supply-chain metrics — ready for Excel & PowerPoint.",
+      "description": "Complete 4-file defense analyst kit covering India's ₹62,370 Cr order for 97 Tejas Mk1A jets, 180-aircraft fleet economics, UTTAM AESA radar & supply-chain metrics — ready for Excel & PowerPoint.",
+      "cover": "/assets/covers/kit_D8L1_Tejas_Mk1A_97_Jets_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D8L1_Tejas_Mk1A_97_Jets_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D8L1_97_Tejas_Mk1A_62370Cr_Deal_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "Tejas Mk1A",
+        "HAL",
+        "Indian Air Force",
+        "Defense Manufacturing"
+      ]
+    },
+    {
       "id": "note-d7l5-gift-city-ifsc-100b-aircraft-leasing-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2079,5 +2136,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-28T11:07:41+05:30"
+  "lastUpdated": "2026-12-29T07:07:39+05:30"
 }
