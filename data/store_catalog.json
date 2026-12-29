@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d8l5-india-gcc-98b-boom-2117-global-hqs-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #21 • 35% OFF",
+      "title": "India's $98.4B Global Capability Centre (GCC) Boom: 2,117 Global HQs & 2.36M Tech Talent — Global Dossier #21 (PDF)",
+      "shortTitle": "India $98.4B GCC Boom & 2,117 Global HQs Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page geoeconomics & enterprise R&D dossier analyzing India's surge from 1,700 GCCs ($64.6B, FY24) to 2,117 GCCs ($98.4B, FY26), 2.36M talent base, AI/ER&D transformation hubs, and global competitiveness.",
+      "description": "6-page geoeconomics & enterprise R&D dossier analyzing India's surge from 1,700 GCCs ($64.6B, FY24) to 2,117 GCCs ($98.4B, FY26), 2.36M talent base, AI/ER&D transformation hubs, and global competitiveness.",
+      "cover": "/assets/covers/D8L5_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D8L5_India_GCC_98B_Boom_2117_Global_HQs_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D8L5_India_GCC_98B_Boom_2117_Global_HQs_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "India GCC",
+        "NASSCOM Zinnov",
+        "AI R&D",
+        "Indian Economy"
+      ]
+    },
+    {
+      "id": "kit-d8l5-india-gcc-98b-boom-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "India $98.4B GCC Boom (2,117 Global HQs) — 4-File Time-Saver Research Kit (PDF + Poster + CSV + 5 Slides)",
+      "shortTitle": "India $98.4B GCC Boom — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file geoeconomics analyst kit tracking India's surge from $64.6B (1,700 GCCs) to $98.4B (2,117 GCCs, 2.36M talent) — ready for Excel, Power BI & boardroom decks.",
+      "description": "Complete 4-file geoeconomics analyst kit tracking India's surge from $64.6B (1,700 GCCs) to $98.4B (2,117 GCCs, 2.36M talent) — ready for Excel, Power BI & boardroom decks.",
+      "cover": "/assets/covers/kit_D8L5_India_GCC_98B_Boom_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D8L5_India_GCC_98B_Boom_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D8L5_India_GCC_98B_Boom_2117_Global_HQs_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "India GCC",
+        "NASSCOM Zinnov",
+        "AI R&D",
+        "Indian Economy"
+      ]
+    },
+    {
       "id": "note-d8l4-india-100gw-nuclear-mission-smr-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2307,5 +2364,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-29T07:40:59+05:30"
+  "lastUpdated": "2026-12-29T07:51:57+05:30"
 }

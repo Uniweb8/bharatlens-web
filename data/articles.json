@@ -4,9 +4,98 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-29T07:40:59+05:30"
+    "lastUpdated": "2026-12-29T07:51:57+05:30"
   },
   "articles": [
+    {
+      "id": "india-gcc-boom-98-billion-2117-global-capability-centres-2026",
+      "title": "India's $98.4 Billion GCC Boom: How 2,117 Global Capability Centres & 2.36 Million Engineers Turned India Into the World's R&D Brain",
+      "category": "Economy & Tech",
+      "series": "India Economic Ascent",
+      "date": "2026-12-29",
+      "readTime": "6 min read",
+      "summary": "Surging 52% in just two years from $64.6B (1,700 GCCs) to $98.4B (2,117 GCCs, 3,730 units, 2.36M talent), India's Global Capability Centres now lead global AI, chip design & product engineering.",
+      "keyStats": [
+        {
+          "value": "$98.4B",
+          "label": "FY26 GCC Revenue"
+        },
+        {
+          "value": "2,117",
+          "label": "Global HQs in India"
+        },
+        {
+          "value": "3,730",
+          "label": "Operating Units"
+        },
+        {
+          "value": "2.36M",
+          "label": "Deep-Tech Workforce"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "A +52% Revenue Explosion in Two Years",
+          "body": "According to NASSCOM–Zinnov India GCC Landscape data, India's Global Capability Centre (GCC) ecosystem has vaulted from 1,700+ centres generating $64.6 billion (FY24) to 2,117 GCCs operating 3,730 units and driving $98.4 billion in revenue in FY26 — racing toward the $100 billion milestone years ahead of prior forecasts."
+        },
+        {
+          "heading": "From Back-Office Support to Global AI & Silicon Leadership",
+          "body": "Over half of all Indian GCCs now function as global transformation and portfolio hubs — owning core artificial intelligence, machine learning, semiconductor VLSI design, automotive software, and global cybersecurity operations for Fortune 500 enterprises."
+        },
+        {
+          "heading": "2.36 Million Specialists & Rising Tier-2 Tech Cities",
+          "body": "Employing 2.36 million professionals (up by 460,000 in two years), the boom is expanding beyond Bengaluru, Hyderabad, Pune, Chennai, and NCR into emerging Tier-2 hubs like GIFT City, Kochi, and Coimbatore — making captive global R&D one of India's strongest macroeconomic shields."
+        }
+      ],
+      "sources": [
+        "NASSCOM–Zinnov India GCC Landscape Reports (FY24–FY26)",
+        "Industry Enterprise R&D Benchmarks"
+      ],
+      "cover": "/assets/covers/D8L5_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "why-fortune-500-ai-rd-headquarters-moving-to-india-2026",
+      "title": "Why Fortune 500 AI & Chip R&D Headquarters Are Scaling in India: Inside the $64.6B to $98.4B Value Shift",
+      "category": "Deep Tech & Economy",
+      "series": "India Economic Ascent",
+      "date": "2026-12-29",
+      "readTime": "5 min read",
+      "summary": "Revenue jumped 52% while headcount grew 24% — unpacking why global CEOs are shifting core AI models, silicon engineering, and senior leadership roles to Indian GCCs.",
+      "keyStats": [
+        {
+          "value": "+52.3%",
+          "label": "2-Year Revenue Jump"
+        },
+        {
+          "value": "+24.2%",
+          "label": "Workforce Expansion"
+        },
+        {
+          "value": "50%+ Hubs",
+          "label": "Global Transformation"
+        },
+        {
+          "value": "$100B+",
+          "label": "Imminent Milestone"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The Revenue-Per-Engineer Breakout",
+          "body": "The clearest proof that India has exited low-cost outsourcing is simple arithmetic: GCC revenue surged 52.3% from FY24 to FY26 while headcount grew 24.2%. Global parent firms are assigning higher-value AI architecture, semiconductor design, and cloud platform ownership directly to Indian teams."
+        },
+        {
+          "heading": "Fueling India's Domestic Deep-Tech Flywheel",
+          "body": "As 2.36 million engineers build frontier enterprise AI and silicon systems for global leaders, the resulting leadership talent spills directly into India's domestic startup, SaaS, and semiconductor ecosystems."
+        }
+      ],
+      "sources": [
+        "NASSCOM–Zinnov India GCC Landscape Reports"
+      ],
+      "cover": "/assets/covers/D8L5_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "india-100-gw-nuclear-energy-mission-2047-20000-crore-smr-2026",
       "title": "India's 100 GW Nuclear Energy Mission 2047 & ₹20,000 Crore SMR Push: How Bharat Small Reactors Power AI & Industry",
@@ -53,7 +142,7 @@
         "Union Budget Nuclear Energy Mission Documents"
       ],
       "cover": "/assets/covers/D8L4_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "barc-bsmr-200-smr-55-private-nuclear-reforms-india-2026",
