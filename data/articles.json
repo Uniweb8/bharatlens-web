@@ -4,9 +4,99 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-29T07:18:15+05:30"
+    "lastUpdated": "2026-12-29T07:29:40+05:30"
   },
   "articles": [
+    {
+      "id": "isro-soorya-nglv-reusable-rocket-8240-crore-30-tonnes-2026",
+      "title": "ISRO's ₹8,240 Crore 'Soorya' (NGLV) Reusable Rocket: How 30-Tonne LOX-Methane Lift Powers India's Space Station & 2040 Moon Landing",
+      "category": "Space & ISRO",
+      "series": "India Space Superpower",
+      "date": "2026-12-29",
+      "readTime": "6 min read",
+      "summary": "Cabinet-approved at ₹8,240 crore, ISRO's Next Generation Launch Vehicle (Project Soorya) triples LVM3 payload to 30 tonnes LEO with a reusable first stage and LOX-Methane green propulsion.",
+      "keyStats": [
+        {
+          "value": "₹8,240 Cr",
+          "label": "Cabinet Approval"
+        },
+        {
+          "value": "30 Tonnes",
+          "label": "LEO Payload (3x LVM3)"
+        },
+        {
+          "value": "LOX-CH4",
+          "label": "Green Methalox Fuel"
+        },
+        {
+          "value": "3 Flights",
+          "label": "D1, D2 & D3 Funded"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Tripling India's Heavy-Lift Muscle",
+          "body": "Approved by the Union Cabinet at ₹8,240 crore over a 96-month development horizon, ISRO's Next Generation Launch Vehicle (NGLV) — widely known as Project Soorya — lifts up to 30 tonnes to Low Earth Orbit (LEO), tripling the 10-tonne ceiling of India's workhorse LVM3 rocket."
+        },
+        {
+          "heading": "Reusable Booster & Clean LOX-Methane Propulsion",
+          "body": "Engineered with a reusable vertical-landing first stage (delivering 14 tonnes LEO in reusable mode) and modular green LOX-Methane engines, Soorya slashes launch cost per kilogram and brings India directly into the reusable heavy-lift era pioneered by SpaceX."
+        },
+        {
+          "heading": "Built for BAS-2035 & India's 2040 Lunar Landing",
+          "body": "Funding covers complete vehicle development, three developmental flights (D1, D2, D3), and new launch/recovery infrastructure built alongside India's private space industry — forming the indispensable heavy-lift bridge to the Bharatiya Antariksh Station (2035) and an Indian crewed Moon landing by 2040."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Union Cabinet",
+        "Indian Space Research Organisation (ISRO)"
+      ],
+      "cover": "/assets/covers/D8L3_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "nglv-soorya-vs-lvm3-spacex-falcon-9-comparison-2026",
+      "title": "ISRO NGLV 'Soorya' vs. LVM3 vs. SpaceX Falcon 9: Comparing India's Next-Gen Reusable Launch Economics",
+      "category": "Space & Deep Tech",
+      "series": "India Space Superpower",
+      "date": "2026-12-29",
+      "readTime": "5 min read",
+      "summary": "A data-driven comparison of payload capacity, green methalox engines, first-stage recovery, and commercial launch economics across ISRO's NGLV Soorya, LVM3, and SpaceX Falcon 9.",
+      "keyStats": [
+        {
+          "value": "3x LVM3",
+          "label": "Payload Jump"
+        },
+        {
+          "value": "14T LEO",
+          "label": "Reusable Mode"
+        },
+        {
+          "value": "96 Months",
+          "label": "Development Span"
+        },
+        {
+          "value": "$44B Goal",
+          "label": "India Space Economy"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why Reusability Changes Commercial Space",
+          "body": "Expendable rockets discard their most expensive engines and avionics into the ocean on every mission. By recovering Soorya's first stage powered by clean-burning LOX-Methane, ISRO unlocks high-cadence launches for global broadband constellations and sovereign missions alike."
+        },
+        {
+          "heading": "Private Industry Co-Production from Day One",
+          "body": "Unlike legacy programs built solely in-house, Cabinet approval explicitly embeds Indian private aerospace firms into NGLV manufacturing right from the tooling stage — accelerating India's march toward a $44 billion space economy."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB)",
+        "ISRO / IN-SPACe"
+      ],
+      "cover": "/assets/covers/D8L3_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "vadhavan-deep-water-mega-port-76220-crore-maharashtra-2026",
       "title": "Vadhavan Deep-Water Mega Port (₹76,220 Cr, 23.2M TEU): How Maharashtra's 20m-Draft Giant Puts India in the World's Top-10 Ports",
@@ -53,7 +143,7 @@
         "Jawaharlal Nehru Port Authority (JNPA)"
       ],
       "cover": "/assets/covers/D8L2_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "vadhavan-vs-great-nicobar-india-twin-maritime-hubs-2026",

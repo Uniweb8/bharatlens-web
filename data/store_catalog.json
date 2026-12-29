@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d8l3-isro-soorya-nglv-reusable-rocket-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #19 • 35% OFF",
+      "title": "ISRO NGLV 'Soorya' Reusable Heavy-Lift Rocket (₹8,240 Cr, 30T LEO) — Global Dossier #19 (PDF)",
+      "shortTitle": "ISRO NGLV 'Soorya' Reusable Rocket Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page aerospace engineering & space-economy dossier detailing India's ₹8,240 Cr Cabinet-approved Next Generation Launch Vehicle (NGLV / Soorya), 30-tonne LEO capacity, LOX-Methane propulsion, and BAS-2035 / Moon 2040 mission architecture.",
+      "description": "6-page aerospace engineering & space-economy dossier detailing India's ₹8,240 Cr Cabinet-approved Next Generation Launch Vehicle (NGLV / Soorya), 30-tonne LEO capacity, LOX-Methane propulsion, and BAS-2035 / Moon 2040 mission architecture.",
+      "cover": "/assets/covers/D8L3_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D8L3_ISRO_Soorya_NGLV_Reusable_Rocket_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D8L3_ISRO_Soorya_NGLV_Reusable_Rocket_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "ISRO",
+        "NGLV Soorya",
+        "Reusable Rocket",
+        "Space Economy"
+      ]
+    },
+    {
+      "id": "kit-d8l3-isro-soorya-nglv-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "ISRO NGLV 'Soorya' Reusable Rocket (₹8,240 Cr) — 4-File Time-Saver Research Kit (PDF + Poster + CSV + 5 Slides)",
+      "shortTitle": "ISRO 'Soorya' NGLV Rocket — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file space-economy analyst kit comparing ISRO's ₹8,240 Cr NGLV Soorya (30T LEO, reusable LOX-Methane) vs LVM3, Falcon 9 & Ariane 6 — ready for Excel & PowerPoint.",
+      "description": "Complete 4-file space-economy analyst kit comparing ISRO's ₹8,240 Cr NGLV Soorya (30T LEO, reusable LOX-Methane) vs LVM3, Falcon 9 & Ariane 6 — ready for Excel & PowerPoint.",
+      "cover": "/assets/covers/kit_D8L3_ISRO_Soorya_NGLV_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D8L3_ISRO_Soorya_NGLV_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D8L3_ISRO_Soorya_NGLV_Reusable_Rocket_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "ISRO",
+        "NGLV Soorya",
+        "Reusable Rocket",
+        "Space Economy"
+      ]
+    },
+    {
       "id": "note-d8l2-vadhavan-deepwater-megaport-76220cr-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2193,5 +2250,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-29T07:18:15+05:30"
+  "lastUpdated": "2026-12-29T07:29:40+05:30"
 }
