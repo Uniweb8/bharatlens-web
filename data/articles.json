@@ -4,9 +4,100 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-29T07:07:39+05:30"
+    "lastUpdated": "2026-12-29T07:18:15+05:30"
   },
   "articles": [
+    {
+      "id": "vadhavan-deep-water-mega-port-76220-crore-maharashtra-2026",
+      "title": "Vadhavan Deep-Water Mega Port (₹76,220 Cr, 23.2M TEU): How Maharashtra's 20m-Draft Giant Puts India in the World's Top-10 Ports",
+      "category": "Infrastructure & Maritime",
+      "series": "India Megaprojects 2030",
+      "date": "2026-12-29",
+      "readTime": "6 min read",
+      "summary": "Approved at ₹76,220 crore with 20m natural draft, 23.2M TEU container capacity & 298 MMT total cargo, Vadhavan Port will directly berth the world's largest mega-ships and anchor IMEC & INSTC.",
+      "keyStats": [
+        {
+          "value": "₹76,220 Cr",
+          "label": "Approved Cost"
+        },
+        {
+          "value": "23.2M TEU",
+          "label": "Container Capacity"
+        },
+        {
+          "value": "298 MMT",
+          "label": "Total Cargo / Yr"
+        },
+        {
+          "value": "20 Meters",
+          "label": "Natural Draft"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why Vadhavan Is India's Biggest Maritime Leap",
+          "body": "Approved by the Union Cabinet on June 19, 2024, the ₹76,220 crore Vadhavan Port in Maharashtra's Palghar district is engineered as an all-weather greenfield deep-draft port capable of handling 23.2 million TEUs and 298 million metric tonnes (MMT) of cargo annually — placing India squarely among the World's Top-10 container ports."
+        },
+        {
+          "heading": "20 Meters Natural Depth: Direct Mega-Ship Berthing",
+          "body": "Unlike legacy ports limited to 14–16 meters, Vadhavan offers a natural ~20-meter draft, allowing 24,000+ TEU ultra-large container vessels to berth directly without foreign transshipment stops at Colombo, Singapore, or Jebel Ali."
+        },
+        {
+          "heading": "JNPA–MMB SPV & IMEC/WDFC Integration",
+          "body": "Executed by Vadhavan Port Project Limited (JNPA 74%, Maharashtra Maritime Board 26%) under a Public-Private Partnership (PPP) framework, the port links seamlessly to the Western Dedicated Freight Corridor (WDFC), IMEC, and INSTC — slashing India's export logistics costs."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Union Cabinet (19 June 2024)",
+        "Ministry of Ports, Shipping & Waterways (MoPSW)",
+        "Jawaharlal Nehru Port Authority (JNPA)"
+      ],
+      "cover": "/assets/covers/D8L2_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "vadhavan-vs-great-nicobar-india-twin-maritime-hubs-2026",
+      "title": "Vadhavan (West) + Great Nicobar (East): Inside India's ₹1.48 Lakh Crore Twin Deep-Water Port Strategy",
+      "category": "Geopolitics & Maritime",
+      "series": "India Megaprojects 2030",
+      "date": "2026-12-29",
+      "readTime": "5 min read",
+      "summary": "How India is pairing Maharashtra's ₹76,220 Cr Vadhavan Mega Port with the ₹72,000 Cr Great Nicobar Hub to capture mainline Asia–Europe & Indo-Pacific container trade.",
+      "keyStats": [
+        {
+          "value": "₹1.48L Cr",
+          "label": "Combined Port CapEx"
+        },
+        {
+          "value": "39M+ TEU",
+          "label": "Combined Target Scale"
+        },
+        {
+          "value": "20m Draft",
+          "label": "Both Coasts Deep-Water"
+        },
+        {
+          "value": "IMEC + Malacca",
+          "label": "Dual Chokepoint Control"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Ending Foreign Transshipment Leakage",
+          "body": "For decades, Indian exporters paid hundreds of millions of dollars annually in feeder freight charges because mainline mega-vessels bypassed shallow Indian ports. By building 20-meter deep-draft hubs on both coasts simultaneously, India captures that value domestically."
+        },
+        {
+          "heading": "West Coast Export Engine, East Coast Transshipment Magnet",
+          "body": "Vadhavan serves India's massive western and northern industrial hinterlands via the Western DFC and feeds IMEC directly to Europe, while Great Nicobar sits just 40 nautical miles from the Strait of Malacca to compete directly for Indo-Pacific transshipment cargo."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB)",
+        "Ministry of Ports, Shipping & Waterways"
+      ],
+      "cover": "/assets/covers/D8L2_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "india-97-tejas-mk1a-62370-crore-deal-hal-iaf-2026",
       "title": "India's ₹62,370 Crore Deal for 97 Tejas Mk1A Jets: How 180 Indigenous Fighters Reshape the Indian Air Force",
@@ -53,7 +144,7 @@
         "Defence Acquisition Procedure (DAP) 2020 — Buy (India-IDDM)"
       ],
       "cover": "/assets/covers/D8L1_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "uttam-aesa-radar-swayam-raksha-kavach-tejas-mk1a-tech-2026",

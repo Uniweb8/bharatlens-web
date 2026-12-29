@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d8l2-vadhavan-deepwater-megaport-76220cr-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #18 • 35% OFF",
+      "title": "Vadhavan Deep-Water Mega Port (₹76,220 Cr, 23.2M TEU) & IMEC Gateway — Global Dossier #18 (PDF)",
+      "shortTitle": "Vadhavan Mega Port ₹76,220 Cr Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page maritime logistics & port-economics dossier analyzing Maharashtra's ₹76,220 Cr Vadhavan Port (23.2M TEU, 298 MMT, 20m natural draft), JNPA-MMB SPV structure, DFC rail link, and Global Top-10 port trajectory.",
+      "description": "6-page maritime logistics & port-economics dossier analyzing Maharashtra's ₹76,220 Cr Vadhavan Port (23.2M TEU, 298 MMT, 20m natural draft), JNPA-MMB SPV structure, DFC rail link, and Global Top-10 port trajectory.",
+      "cover": "/assets/covers/D8L2_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D8L2_Vadhavan_DeepWater_MegaPort_76220Cr_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D8L2_Vadhavan_DeepWater_MegaPort_76220Cr_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Vadhavan Port",
+        "Maritime India",
+        "IMEC",
+        "Infrastructure"
+      ]
+    },
+    {
+      "id": "kit-d8l2-vadhavan-megaport-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "Vadhavan Deep-Water Mega Port (₹76,220 Cr) — 4-File Time-Saver Research Kit (PDF + Poster + CSV + 5 Slides)",
+      "shortTitle": "Vadhavan Mega Port — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file maritime analyst kit covering Maharashtra's ₹76,220 Cr Vadhavan Port (23.2M TEU, 298 MMT, 20m draft), JNPA-MMB structure & Global Top-10 port comparison.",
+      "description": "Complete 4-file maritime analyst kit covering Maharashtra's ₹76,220 Cr Vadhavan Port (23.2M TEU, 298 MMT, 20m draft), JNPA-MMB structure & Global Top-10 port comparison.",
+      "cover": "/assets/covers/kit_D8L2_Vadhavan_MegaPort_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D8L2_Vadhavan_MegaPort_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D8L2_Vadhavan_DeepWater_MegaPort_76220Cr_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "Vadhavan Port",
+        "Maritime India",
+        "IMEC",
+        "Infrastructure"
+      ]
+    },
+    {
       "id": "note-d8l1-97-tejas-mk1a-62370cr-deal-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2136,5 +2193,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-29T07:07:39+05:30"
+  "lastUpdated": "2026-12-29T07:18:15+05:30"
 }
