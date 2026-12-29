@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d8l4-india-100gw-nuclear-mission-smr-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #20 • 35% OFF",
+      "title": "India's 100 GW Nuclear Energy Mission 2047 & ₹20,000 Cr Bharat Small Reactors — Global Dossier #20 (PDF)",
+      "shortTitle": "100 GW Nuclear Mission & Bharat SMRs Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page clean-energy & nuclear policy dossier covering India's 100 GW by 2047 roadmap, ₹20,000 Cr SMR Mission, BARC's BSMR-200 / SMR-55 / 5 MWth Hydrogen reactor, and private-sector Atomic Energy Act reforms.",
+      "description": "6-page clean-energy & nuclear policy dossier covering India's 100 GW by 2047 roadmap, ₹20,000 Cr SMR Mission, BARC's BSMR-200 / SMR-55 / 5 MWth Hydrogen reactor, and private-sector Atomic Energy Act reforms.",
+      "cover": "/assets/covers/D8L4_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D8L4_India_100GW_Nuclear_Mission_SMR_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D8L4_India_100GW_Nuclear_Mission_SMR_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Nuclear Energy",
+        "Bharat Small Reactors",
+        "BARC",
+        "Clean Energy"
+      ]
+    },
+    {
+      "id": "kit-d8l4-india-100gw-nuclear-smr-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "India 100 GW Nuclear Mission & ₹20,000 Cr SMRs — 4-File Time-Saver Research Kit (PDF + Poster + CSV + 5 Slides)",
+      "shortTitle": "100 GW Nuclear Mission & SMRs — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file clean-energy analyst kit detailing India's 100 GW Nuclear Mission 2047, ₹20,000 Cr SMR budget, BARC BSMR-200/SMR-55 specs & private-sector reforms — ready for Excel & PowerPoint.",
+      "description": "Complete 4-file clean-energy analyst kit detailing India's 100 GW Nuclear Mission 2047, ₹20,000 Cr SMR budget, BARC BSMR-200/SMR-55 specs & private-sector reforms — ready for Excel & PowerPoint.",
+      "cover": "/assets/covers/kit_D8L4_India_100GW_Nuclear_SMR_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D8L4_India_100GW_Nuclear_SMR_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D8L4_India_100GW_Nuclear_Mission_SMR_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "Nuclear Energy",
+        "Bharat Small Reactors",
+        "BARC",
+        "Clean Energy"
+      ]
+    },
+    {
       "id": "note-d8l3-isro-soorya-nglv-reusable-rocket-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2250,5 +2307,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-29T07:29:40+05:30"
+  "lastUpdated": "2026-12-29T07:40:59+05:30"
 }

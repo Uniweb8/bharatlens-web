@@ -4,9 +4,100 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-29T07:29:40+05:30"
+    "lastUpdated": "2026-12-29T07:40:59+05:30"
   },
   "articles": [
+    {
+      "id": "india-100-gw-nuclear-energy-mission-2047-20000-crore-smr-2026",
+      "title": "India's 100 GW Nuclear Energy Mission 2047 & ₹20,000 Crore SMR Push: How Bharat Small Reactors Power AI & Industry",
+      "category": "Energy & Policy",
+      "series": "Clean Energy Superpower",
+      "date": "2026-12-29",
+      "readTime": "6 min read",
+      "summary": "With ₹20,000 crore allocated for indigenous Small Modular Reactors (BARC BSMR-200 & SMR-55) and landmark private-sector nuclear reforms, India is targeting 100 GW of 24×7 nuclear power by 2047.",
+      "keyStats": [
+        {
+          "value": "100 GW",
+          "label": "2047 Nuclear Goal"
+        },
+        {
+          "value": "₹20,000 Cr",
+          "label": "SMR Mission Budget"
+        },
+        {
+          "value": "5 SMRs",
+          "label": "Operational by 2033"
+        },
+        {
+          "value": "220 MWe",
+          "label": "BARC BSMR-200"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why India Needs 100 GW of Nuclear Baseload",
+          "body": "While India has already surged past 318 GW in renewable capacity, solar and wind remain weather-dependent. To power round-the-clock AI data centers, semiconductor fabs, and green steel plants while hitting Net Zero by 2070, the Government of India has locked a 100 GW nuclear energy target by 2047."
+        },
+        {
+          "heading": "₹20,000 Crore Mission & BARC's Indigenous SMRs",
+          "body": "Backed by a ₹20,000 crore Nuclear Energy Mission outlay, India aims to operationalize at least five indigenously designed Small Modular Reactors (SMRs) by 2033. BARC is spearheading three demonstration architectures: the 220 MWe BSMR-200, the 55 MWe SMR-55, and a 5 MWth High-Temperature Gas-Cooled Reactor engineered for clean hydrogen production."
+        },
+        {
+          "heading": "Private Sector Entry & Retiring Coal-Site Repurposing",
+          "body": "Landmark legislative reforms — spanning amendments to the Atomic Energy Act, the Civil Liability for Nuclear Damage Act, and the SHANTI framework — are unlocking private capital to deploy Bharat Small Reactors as captive power plants and repurpose retiring coal sites seamlessly."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Department of Atomic Energy (DAE)",
+        "Bhabha Atomic Research Centre (BARC) Official Briefings",
+        "Union Budget Nuclear Energy Mission Documents"
+      ],
+      "cover": "/assets/covers/D8L4_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "barc-bsmr-200-smr-55-private-nuclear-reforms-india-2026",
+      "title": "BARC's BSMR-200 & SMR-55 Explained: How Small Modular Reactors Can Repurpose India's Coal Grid",
+      "category": "Energy Technology",
+      "series": "Clean Energy Superpower",
+      "date": "2026-12-29",
+      "readTime": "5 min read",
+      "summary": "Inside the engineering and economics of BARC's 220 MWe BSMR-200 and 55 MWe SMR-55 — why modular factory-built reactors cut construction risk and power India's decarbonization.",
+      "keyStats": [
+        {
+          "value": "BSMR-200",
+          "label": "220 MWe Coal-Site Drop-In"
+        },
+        {
+          "value": "SMR-55",
+          "label": "55 MWe Captive Hub"
+        },
+        {
+          "value": "5 MWth",
+          "label": "Hydrogen HTGR Unit"
+        },
+        {
+          "value": "2033",
+          "label": "First 5 SMRs Live"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Turning Retiring Coal Sites into Clean Nuclear Hubs",
+          "body": "Retiring coal-fired power stations already possess land, cooling water access, and high-voltage grid substations. Dropping BARC's standardized 220 MWe BSMR-200 units onto these brownfield sites slashes permitting time and grid-upgrade costs."
+        },
+        {
+          "heading": "Coupling Nuclear Heat with Clean Hydrogen",
+          "body": "Beyond electricity, BARC's 5 MWth High-Temperature Gas-Cooled Reactor demonstrates thermochemical hydrogen production — creating a high-efficiency pathway to decarbonize refineries and fertilizers."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB)",
+        "BARC / Department of Atomic Energy"
+      ],
+      "cover": "/assets/covers/D8L4_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "isro-soorya-nglv-reusable-rocket-8240-crore-30-tonnes-2026",
       "title": "ISRO's ₹8,240 Crore 'Soorya' (NGLV) Reusable Rocket: How 30-Tonne LOX-Methane Lift Powers India's Space Station & 2040 Moon Landing",
@@ -52,7 +143,7 @@
         "Indian Space Research Organisation (ISRO)"
       ],
       "cover": "/assets/covers/D8L3_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "nglv-soorya-vs-lvm3-spacex-falcon-9-comparison-2026",
