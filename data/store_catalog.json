@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d9l1-ins-arighaat-nuclear-triad-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #22 • 35% OFF",
+      "title": "INS Arighaat & India's Sea-Based Nuclear Triad (K-4 3,500 km SLBM) — Global Dossier #22 (PDF)",
+      "shortTitle": "INS Arighaat & Nuclear Submarine Triad Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page strategic naval intelligence dossier analyzing INS Arighaat (S3), India's 83 MW CLWR nuclear propulsion, K-4 3,500 km SLBM deterrence, INS Aridhaman (S4) pipeline, and Indo-Pacific strategic balance.",
+      "description": "6-page strategic naval intelligence dossier analyzing INS Arighaat (S3), India's 83 MW CLWR nuclear propulsion, K-4 3,500 km SLBM deterrence, INS Aridhaman (S4) pipeline, and Indo-Pacific strategic balance.",
+      "cover": "/assets/covers/D9L1_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D9L1_INS_Arighaat_Nuclear_Triad_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D9L1_INS_Arighaat_Nuclear_Triad_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "INS Arighaat",
+        "Indian Navy",
+        "Nuclear Triad",
+        "K-4 SLBM"
+      ]
+    },
+    {
+      "id": "kit-d9l1-ins-arighaat-nuclear-triad-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "INS Arighaat & Nuclear Triad (3,500 km K-4 SLBM) — 4-File Time-Saver Research Kit",
+      "shortTitle": "INS Arighaat Nuclear Triad — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file defense analyst kit covering INS Arighaat (S3), 83 MW nuclear reactor, K-4 3,500 km SLBM, S4/S5 roadmap & global SSBN comparison — ready for Excel & PowerPoint.",
+      "description": "Complete 4-file defense analyst kit covering INS Arighaat (S3), 83 MW nuclear reactor, K-4 3,500 km SLBM, S4/S5 roadmap & global SSBN comparison — ready for Excel & PowerPoint.",
+      "cover": "/assets/covers/kit_D9L1_INS_Arighaat_Nuclear_Triad_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D9L1_INS_Arighaat_Nuclear_Triad_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D9L1_INS_Arighaat_Nuclear_Triad_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "INS Arighaat",
+        "Indian Navy",
+        "Nuclear Triad",
+        "K-4 SLBM"
+      ]
+    },
+    {
       "id": "note-d8l5-india-gcc-98b-boom-2117-global-hqs-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2364,5 +2421,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-29T07:51:57+05:30"
+  "lastUpdated": "2026-12-30T09:46:01+05:30"
 }

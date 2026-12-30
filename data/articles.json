@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-29T07:51:57+05:30"
+    "lastUpdated": "2026-12-30T09:46:01+05:30"
   },
   "articles": [
+    {
+      "id": "ins-arighaat-india-nuclear-submarine-triad-k4-slbm-2026",
+      "title": "INS Arighaat & India's 3,500 km Undersea Nuclear Shield: How the Arihant-Class Triad Locks Indo-Pacific Deterrence",
+      "category": "Defense & Geopolitics",
+      "series": "Atmanirbhar Defense",
+      "date": "2026-12-30",
+      "readTime": "6 min read",
+      "summary": "With INS Arighaat (S3) operational alongside INS Arihant and the 3,500 km K-4 SLBM, India joins the world's elite 6-nation SSBN club with continuous, silent second-strike deterrence.",
+      "keyStats": [
+        {
+          "value": "3,500 km",
+          "label": "K-4 SLBM Range"
+        },
+        {
+          "value": "6,000 Ton",
+          "label": "INS Arighaat SSBN"
+        },
+        {
+          "value": "83 MW",
+          "label": "Indigenous Reactor"
+        },
+        {
+          "value": "Top 6",
+          "label": "Global SSBN Builders"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why a Second Nuclear Submarine Changes Everything",
+          "body": "In nuclear deterrence, one ballistic missile submarine is a technology demonstrator — two or more create a credible, continuous at-sea deterrent. With the commissioning of INS Arighaat (S3) at Visakhapatnam, India's sea-based nuclear leg now ensures a silent, undetectable retaliatory platform can patrol the deep Indian Ocean while another undergoes maintenance or crew rotation."
+        },
+        {
+          "heading": "83 MW Indigenous Reactor & 3,500 km K-4 SLBM",
+          "body": "Powered by an 83 MW pressurized light-water reactor developed by BARC, INS Arighaat can remain submerged for months without surfacing. Paired with DRDO's 3,500 km solid-fuel K-4 submarine-launched ballistic missile (SLBM), the vessel can operate inside heavily defended home waters in the Bay of Bengal while still maintaining full strategic deterrence coverage."
+        },
+        {
+          "heading": "INS Aridhaman (S4), S5 & Indigenous SSN Escorts",
+          "body": "INS Arighaat bridges India directly into larger 7,000-tonne S4-class boats (INS Aridhaman and S4*) carrying double the vertical launch tubes, followed by the 13,500-tonne S5 class and two newly approved indigenous nuclear attack submarines (SSNs) built to escort and protect India's undersea bastion."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Ministry of Defence",
+        "Indian Navy & Ship Building Centre (SBC) Briefings",
+        "DRDO Strategic Systems Documentation"
+      ],
+      "cover": "/assets/covers/D9L1_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "india-vs-global-ssbn-club-arihant-aridhaman-roadmap-2026",
+      "title": "Inside the Elite 6-Nation SSBN Club: Comparing India's Arihant & Aridhaman Roadmap Against Global Nuclear Fleets",
+      "category": "Defense Technology",
+      "series": "Atmanirbhar Defense",
+      "date": "2026-12-30",
+      "readTime": "5 min read",
+      "summary": "Only six countries build nuclear ballistic submarines. Here is how India's S2–S5 SSBN roadmap, indigenous reactor engineering, and acoustic quieting stack up globally.",
+      "keyStats": [
+        {
+          "value": "6 Nations",
+          "label": "US, RU, CN, UK, FR, IN"
+        },
+        {
+          "value": "8 Tubes",
+          "label": "INS Aridhaman (S4)"
+        },
+        {
+          "value": "2 SSNs",
+          "label": "Indigenous Attack Subs"
+        },
+        {
+          "value": "NFU",
+          "label": "No First Use Doctrine"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The Hardest Engineering Club on Earth",
+          "body": "Designing and operating a nuclear-powered ballistic missile submarine requires simultaneous mastery of compact naval nuclear reactors, high-tensile deep-diving metallurgy, underwater cold-launch missile ejection, and ultra-quiet propulsion. Only the five permanent UNSC members and India possess this capability."
+        },
+        {
+          "heading": "From K-15 to K-4 and Future 5,000+ km SLBMs",
+          "body": "Each successive hull in India's roadmap integrates quieter machinery rafts, domestic sonar arrays, and higher payload capacity — steadily lowering reliance on foreign components while empowering Indian private aerospace and maritime tier-1 manufacturers."
+        },
+        {
+          "heading": "Why Undersea Stealth Guarantees Regional Stability",
+          "body": "Under India's No First Use (NFU) nuclear doctrine, deterrence depends entirely on second-strike survivability. Unlike fixed land silos or airbases, a silent SSBN submerged 300 meters beneath the Indian Ocean cannot be targeted in a surprise first strike."
+        }
+      ],
+      "sources": [
+        "Ministry of Defence Annual Report",
+        "BARC & DRDO Public Releases",
+        "International Institute for Strategic Studies (IISS) Military Balance"
+      ],
+      "cover": "/assets/covers/D9L1_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "india-gcc-boom-98-billion-2117-global-capability-centres-2026",
       "title": "India's $98.4 Billion GCC Boom: How 2,117 Global Capability Centres & 2.36 Million Engineers Turned India Into the World's R&D Brain",
@@ -52,7 +148,7 @@
         "Industry Enterprise R&D Benchmarks"
       ],
       "cover": "/assets/covers/D8L5_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "why-fortune-500-ai-rd-headquarters-moving-to-india-2026",
