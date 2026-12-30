@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d9l2-india-iphone-pli-export-boom-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #23 • 35% OFF",
+      "title": "India's $20B+ Smartphone & iPhone PLI Export Revolution — Global Dossier #23 (PDF)",
+      "shortTitle": "India iPhone & PLI Export Revolution Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page economic & supply-chain dossier analyzing India's transformation from 78% mobile importer in 2014 to $20B+ smartphone exporter, Tata Electronics & Foxconn hubs, and the China+1 global shift.",
+      "description": "6-page economic & supply-chain dossier analyzing India's transformation from 78% mobile importer in 2014 to $20B+ smartphone exporter, Tata Electronics & Foxconn hubs, and the China+1 global shift.",
+      "cover": "/assets/covers/D9L2_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D9L2_India_iPhone_PLI_Export_Boom_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D9L2_India_iPhone_PLI_Export_Boom_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Make in India",
+        "iPhone India",
+        "PLI Scheme",
+        "Electronics Exports"
+      ]
+    },
+    {
+      "id": "kit-d9l2-india-iphone-pli-exports-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "India $20B+ iPhone & PLI Export Boom — 4-File Time-Saver Research Kit",
+      "shortTitle": "India iPhone & PLI Export Boom — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file economic analyst kit covering India's $20B+ smartphone exports, 1-in-5 global iPhone share, Tata Electronics & Foxconn hubs, and component localization — ready for Excel & PowerPoint.",
+      "description": "Complete 4-file economic analyst kit covering India's $20B+ smartphone exports, 1-in-5 global iPhone share, Tata Electronics & Foxconn hubs, and component localization — ready for Excel & PowerPoint.",
+      "cover": "/assets/covers/kit_D9L2_India_iPhone_PLI_Exports_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D9L2_India_iPhone_PLI_Exports_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D9L2_India_iPhone_PLI_Export_Boom_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "Make in India",
+        "iPhone India",
+        "PLI Scheme",
+        "Electronics Exports"
+      ]
+    },
+    {
       "id": "note-d9l1-ins-arighaat-nuclear-triad-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2421,5 +2478,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-30T09:46:01+05:30"
+  "lastUpdated": "2026-12-30T10:00:44+05:30"
 }

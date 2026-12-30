@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-30T09:46:01+05:30"
+    "lastUpdated": "2026-12-30T10:00:44+05:30"
   },
   "articles": [
+    {
+      "id": "india-iphone-factory-20-billion-smartphone-exports-pli-2026",
+      "title": "1 in 5 iPhones Made in India: How the PLI Scheme Turned a 78% Mobile Importer Into a $20B+ Export Hub",
+      "category": "Economy & Manufacturing",
+      "series": "Make in India",
+      "date": "2026-12-30",
+      "readTime": "6 min read",
+      "summary": "From importing 78% of its mobile phones in 2014 to exporting $20B+ smartphones annually, India's electronics surge powered by Tata Electronics & Foxconn is reshaping global China+1 trade.",
+      "keyStats": [
+        {
+          "value": "$20B+",
+          "label": "Annual Phone Exports"
+        },
+        {
+          "value": "1 in 5",
+          "label": "Global iPhones in India"
+        },
+        {
+          "value": "99% Local",
+          "label": "Domestic Demand Met"
+        },
+        {
+          "value": "Top 3",
+          "label": "India Export Sector"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The Fastest Industrial Turnaround in Modern India",
+          "body": "Just over a decade ago, India imported 78% of every mobile phone sold domestically and had virtually zero electronics export presence. Today, over 99% of mobile phones bought in India are made locally, and smartphone exports have surged past $20 billion annually — catapulting electronics into India's top three merchandise export sectors."
+        },
+        {
+          "heading": "Tata Electronics, Foxconn & The Southern Tech Corridor",
+          "body": "Anchored by massive factories in Tamil Nadu (Sriperumbudur, Hosur) and Karnataka (Devanahalli), Apple's manufacturing partners — led by Foxconn and India's own Tata Electronics — now produce roughly one in every five iPhones globally, shipping flagship devices directly to the United States and Europe."
+        },
+        {
+          "heading": "Phase 2: Components, Batteries & Semiconductor OSAT",
+          "body": "With final assembly proven at world scale, India's next leap is raising domestic value addition from ~18% toward 35%+ through component-level incentives (ECMS) for camera modules, displays, lithium cells, and semiconductor packaging plants."
+        }
+      ],
+      "sources": [
+        "Ministry of Electronics & IT (MeitY) Production Data",
+        "Ministry of Commerce & Industry Export Statistics",
+        "India Cellular & Electronics Association (ICEA)"
+      ],
+      "cover": "/assets/covers/D9L2_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "india-vs-china-vietnam-electronics-supply-chain-2026",
+      "title": "India vs China vs Vietnam: Inside the $500 Billion Race for Global Electronics Manufacturing",
+      "category": "Global Trade",
+      "series": "Make in India",
+      "date": "2026-12-30",
+      "readTime": "5 min read",
+      "summary": "Why global tech giants are diversifying beyond China and Vietnam into India's continental-scale workforce, PLI incentives, and component manufacturing hubs.",
+      "keyStats": [
+        {
+          "value": "$500B",
+          "label": "2030 India Target"
+        },
+        {
+          "value": "1.4B+",
+          "label": "Domestic Market Buffer"
+        },
+        {
+          "value": "35%+",
+          "label": "Value-Add Roadmap"
+        },
+        {
+          "value": "ECMS",
+          "label": "Component Scheme"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why Vietnam Alone Cannot Absorb China+1",
+          "body": "While Vietnam captured early waves of electronics diversification, its ~100 million population and tightening industrial labor pool limit how much global volume it can absorb. India is the only alternative with China-scale demographics and a massive internal consumer base."
+        },
+        {
+          "heading": "Closing the Logistics & Component Gap",
+          "body": "Historically, electronics assembly in India lagged due to port turnaround times and imported sub-assemblies. Dedicated Freight Corridors (DFC), deepwater mega-ports like Vadhavan, and dedicated air-cargo hubs in Chennai and Bengaluru are systematically eliminating those friction points."
+        },
+        {
+          "heading": "From Assembly to Design & Brand Sovereignty",
+          "body": "Combined with India's 2,117 Global Capability Centers (GCCs) handling global chip design and embedded software, pairing R&D talent with domestic hardware manufacturing positions India for a $500 billion electronics ecosystem by 2030."
+        }
+      ],
+      "sources": [
+        "NITI Aayog Electronics Manufacturing Roadmap",
+        "MeitY ECMS Policy Briefs",
+        "Commerce Ministry Merchandise Trade Data"
+      ],
+      "cover": "/assets/covers/D9L2_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "ins-arighaat-india-nuclear-submarine-triad-k4-slbm-2026",
       "title": "INS Arighaat & India's 3,500 km Undersea Nuclear Shield: How the Arihant-Class Triad Locks Indo-Pacific Deterrence",
@@ -53,7 +149,7 @@
         "DRDO Strategic Systems Documentation"
       ],
       "cover": "/assets/covers/D9L1_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "india-vs-global-ssbn-club-arihant-aridhaman-roadmap-2026",
