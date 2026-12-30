@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d9l5-india-dfc-freight-revolution-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #26 • 35% OFF",
+      "title": "India's ₹1.24 Lakh Crore Dedicated Freight Corridors (EDFC & WDFC) — Global Dossier #26 (PDF)",
+      "shortTitle": "India ₹1.24L Cr DFC Freight Corridors Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page infrastructure & logistics dossier analyzing India's 2,843 km Eastern and Western Dedicated Freight Corridors, world-first electrified double-stack container trains, and export cost competitiveness.",
+      "description": "6-page infrastructure & logistics dossier analyzing India's 2,843 km Eastern and Western Dedicated Freight Corridors, world-first electrified double-stack container trains, and export cost competitiveness.",
+      "cover": "/assets/covers/D9L5_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D9L5_India_DFC_Freight_Revolution_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D9L5_India_DFC_Freight_Revolution_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "DFC",
+        "Indian Railways",
+        "Logistics India",
+        "Infrastructure"
+      ]
+    },
+    {
+      "id": "kit-d9l5-india-dfc-freight-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "India ₹1.24L Cr Dedicated Freight Corridors (DFC) — 4-File Research Kit",
+      "shortTitle": "India ₹1.24L Cr DFC Corridors — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file infrastructure analyst kit covering India's 2,843 km EDFC & WDFC, 100 km/h electrified double-stack trains, port integration & logistics cost savings.",
+      "description": "Complete 4-file infrastructure analyst kit covering India's 2,843 km EDFC & WDFC, 100 km/h electrified double-stack trains, port integration & logistics cost savings.",
+      "cover": "/assets/covers/kit_D9L5_India_DFC_Freight_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D9L5_India_DFC_Freight_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D9L5_India_DFC_Freight_Revolution_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "DFC",
+        "Indian Railways",
+        "Logistics India",
+        "Infrastructure"
+      ]
+    },
+    {
       "id": "note-d9l4-isro-chandrayaan4-sample-return-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2592,5 +2649,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-30T10:20:31+05:30"
+  "lastUpdated": "2026-12-30T10:28:50+05:30"
 }

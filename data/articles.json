@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-30T10:20:31+05:30"
+    "lastUpdated": "2026-12-30T10:28:50+05:30"
   },
   "articles": [
+    {
+      "id": "india-dedicated-freight-corridor-dfc-124000-crore-logistics-2026",
+      "title": "48 Hours to 12 Hours: How India's ₹1.24 Lakh Crore Dedicated Freight Corridors Are Beating China on Green Logistics",
+      "category": "Infrastructure & Economy",
+      "series": "India 2030 Megaprojects",
+      "date": "2026-12-30",
+      "readTime": "6 min read",
+      "summary": "Spanning 2,843 km across EDFC and WDFC, India's world-first electrified double-stack freight trains run at 100 km/h — cutting Delhi–Mumbai cargo transit from 48 hours to 12 hours.",
+      "keyStats": [
+        {
+          "value": "₹1.24L Cr",
+          "label": "EDFC + WDFC Outlay"
+        },
+        {
+          "value": "2,843 km",
+          "label": "Dedicated Freight Tracks"
+        },
+        {
+          "value": "100 km/h",
+          "label": "Double-Stack Electric"
+        },
+        {
+          "value": "48h → 12h",
+          "label": "Transit Time Cut"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why Freight Speed Decides Export Winners",
+          "body": "For decades, Indian freight trains averaged just 25 km/h because they shared congested tracks with passenger trains, inflating India's logistics cost to ~14% of GDP. The ₹1.24 lakh crore Eastern (1,337 km) and Western (1,506 km) Dedicated Freight Corridors solved this bottleneck permanently by building a dedicated 2,843 km heavy-haul rail spine."
+        },
+        {
+          "heading": "World's First Electrified Double-Stack Container Network",
+          "body": "Engineered with 7.45-meter high-rise overhead electric catenary, India's WDFC runs 1.5-kilometer-long, 13,000-tonne double-stack container trains at 100 km/h without burning a drop of diesel — taking roughly 180 heavy trucks off highways per train."
+        },
+        {
+          "heading": "Connecting Factories Directly to Deepwater Ports",
+          "body": "Linking NCR and Punjab factories directly to Mundra, Pipavav, JNPT, and the upcoming Vadhavan Mega Port turns landlocked North India into a fast export corridor capable of competing head-to-head with coastal Chinese manufacturing hubs."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Ministry of Railways",
+        "Dedicated Freight Corridor Corporation of India (DFCCIL)",
+        "National Logistics Policy (NLP) Framework"
+      ],
+      "cover": "/assets/covers/D9L5_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "india-national-logistics-policy-dfc-ports-export-cost-2026",
+      "title": "Slashing Logistics Costs From 14% to 8% of GDP: Inside India's DFC, WAG-12 & Multi-Modal Logistics Park Engine",
+      "category": "Economy & Trade",
+      "series": "India 2030 Megaprojects",
+      "date": "2026-12-30",
+      "readTime": "5 min read",
+      "summary": "How integrating DFC rail spines, Made-in-Bihar 12,000 HP WAG-12 electric locomotives, and Multi-Modal Logistics Parks is transforming India's industrial competitiveness.",
+      "keyStats": [
+        {
+          "value": "14% → 8%",
+          "label": "Logistics Cost Goal"
+        },
+        {
+          "value": "12,000 HP",
+          "label": "WAG-12 Locomotives"
+        },
+        {
+          "value": "450M T",
+          "label": "CO2 Saved Over 30 Yrs"
+        },
+        {
+          "value": "45%",
+          "label": "2030 Rail Share Target"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The Hidden Tax on Indian Manufacturing",
+          "body": "Every 1% reduction in national logistics costs saves the Indian economy tens of billions of dollars annually and directly improves export margins for automobiles, textiles, pharmaceuticals, and electronics."
+        },
+        {
+          "heading": "Powering the Spine With Made-in-India WAG-12 Locomotives",
+          "body": "Built in Madhepura, Bihar, India's 12,000-horsepower WAG-12B twin-section electric locomotives haul 13,000-tonne DFC rakes effortlessly, while freeing legacy passenger lines for 160 km/h Vande Bharat expresses."
+        },
+        {
+          "heading": "Next Wave: 4,000 km of New Freight Corridors",
+          "body": "With Detailed Project Reports prepared for the East Coast, East-West, and North-South freight spines, Indian Railways is positioned to lift rail freight's modal share from ~27% toward 45% by 2030."
+        }
+      ],
+      "sources": [
+        "DFCCIL Operational Reports",
+        "Ministry of Railways National Rail Plan 2030",
+        "NITI Aayog Logistics Cost Studies"
+      ],
+      "cover": "/assets/covers/D9L5_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "isro-chandrayaan-4-2104-crore-lunar-sample-return-docking-2026",
       "title": "ISRO's ₹2,104 Crore Chandrayaan-4 Mission: How 2 Rockets & 5 Modules Will Bring Moon Soil Back to India",
@@ -53,7 +149,7 @@
         "SPADEX Orbital Docking Technical Releases"
       ],
       "cover": "/assets/covers/D9L4_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "india-space-roadmap-bas-2035-moon-2040-44-billion-economy-2026",
