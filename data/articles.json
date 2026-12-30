@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-30T10:08:36+05:30"
+    "lastUpdated": "2026-12-30T10:20:31+05:30"
   },
   "articles": [
+    {
+      "id": "isro-chandrayaan-4-2104-crore-lunar-sample-return-docking-2026",
+      "title": "ISRO's ₹2,104 Crore Chandrayaan-4 Mission: How 2 Rockets & 5 Modules Will Bring Moon Soil Back to India",
+      "category": "Space & Science",
+      "series": "ISRO Deep Space",
+      "date": "2026-12-30",
+      "readTime": "6 min read",
+      "summary": "Approved for ₹2,104 crore, ISRO's Chandrayaan-4 uses two separate LVM3 launches, in-space docking, and lunar liftoff to make India only the 4th nation in history to bring back Moon soil.",
+      "keyStats": [
+        {
+          "value": "₹2,104 Cr",
+          "label": "Union Cabinet Budget"
+        },
+        {
+          "value": "2× LVM3",
+          "label": "Dual Rocket Launches"
+        },
+        {
+          "value": "5 Modules",
+          "label": "Orbital Docking Stack"
+        },
+        {
+          "value": "Top 4",
+          "label": "Lunar Return Nations"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "From Landing on the Moon to Coming Back Home",
+          "body": "Chandrayaan-3 made India the first nation to soft-land near the lunar south pole. Chandrayaan-4 takes an order-of-magnitude leap: drilling and sealing ~3 kg of lunar soil, launching an ascender module off the Moon's surface, docking autonomously in orbit, and surviving an 11 km/s re-entry back to Earth."
+        },
+        {
+          "heading": "Ingenious Dual-LVM3 Modular Architecture",
+          "body": "Rather than waiting years for a super-heavy rocket, ISRO split the ~9,200 kg five-module mission across two LVM3 launches that mate autonomously in space using technology validated by SPADEX — keeping total cost at an astonishing ₹2,104.06 crore (~$253 million)."
+        },
+        {
+          "heading": "The Robotic Dress Rehearsal for 2040",
+          "body": "Every single milestone in Chandrayaan-4 — precision landing, lunar ascent, orbital docking, and high-speed atmospheric re-entry — is an essential building block for India's Bharatiya Antariksh Station (BAS-2035) and landing the first Indian astronaut on the Moon by 2040."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Union Cabinet Space Approvals",
+        "ISRO / Department of Space Official Mission Briefings",
+        "SPADEX Orbital Docking Technical Releases"
+      ],
+      "cover": "/assets/covers/D9L4_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "india-space-roadmap-bas-2035-moon-2040-44-billion-economy-2026",
+      "title": "From Chandrayaan-4 to BAS-2035 & Moon 2040: Inside India's $44 Billion Space Economy Blueprint",
+      "category": "Space Economy",
+      "series": "ISRO Deep Space",
+      "date": "2026-12-30",
+      "readTime": "5 min read",
+      "summary": "How ISRO's back-to-back approvals for Chandrayaan-4, NGLV 'Soorya', and Bharatiya Antariksh Station are fueling 200+ private Indian space startups.",
+      "keyStats": [
+        {
+          "value": "$44B",
+          "label": "2033 Space Economy Goal"
+        },
+        {
+          "value": "BAS-2035",
+          "label": "Indian Space Station"
+        },
+        {
+          "value": "2040",
+          "label": "First Indian on Moon"
+        },
+        {
+          "value": "200+",
+          "label": "Private Space Startups"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "A Coherent 15-Year Deep-Space Ladder",
+          "body": "Unlike isolated one-off stunts, India's Cabinet-approved space roadmap links Gaganyaan human spaceflight, SPADEX docking, Chandrayaan-4 sample return, NGLV 'Soorya' reusable heavy-lift rockets, and the Bharatiya Antariksh Station into one integrated industrial program."
+        },
+        {
+          "heading": "Private Industry Moves From Vendors to Partners",
+          "body": "With IN-SPACe reforms and a ₹1,000 crore space venture fund, Indian private firms now build launch vehicles, satellite buses, propulsion thrusters, and orbital optics alongside ISRO."
+        },
+        {
+          "heading": "Why Frugal Deep-Space Engineering Wins Globally",
+          "body": "Delivering lunar sample return at ₹2,104 crore proves India can execute Tier-1 planetary missions at 10–20% of Western program costs, attracting global satellite and scientific payload partnerships."
+        }
+      ],
+      "sources": [
+        "IN-SPACe Decadal Vision Report",
+        "Department of Space / ISRO Annual Report",
+        "PIB Cabinet Space Mission Releases"
+      ],
+      "cover": "/assets/covers/D9L4_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "drdo-amca-5th-gen-stealth-fighter-15000-crore-india-2026",
       "title": "DRDO's ₹15,000 Crore AMCA Stealth Fighter: How India's 5th-Gen Jet & 110 kN Engine Counter China's J-20",
@@ -53,7 +149,7 @@
         "Indian Air Force (IAF) Modernization Roadmap"
       ],
       "cover": "/assets/covers/D9L3_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "amca-vs-j20-vs-f35-fifth-generation-stealth-comparison-2026",

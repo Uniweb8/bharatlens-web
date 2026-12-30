@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d9l4-isro-chandrayaan4-sample-return-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #25 • 35% OFF",
+      "title": "ISRO Chandrayaan-4 (₹2,104 Cr Lunar Sample Return & Space Docking) — Global Dossier #25 (PDF)",
+      "shortTitle": "ISRO Chandrayaan-4 Sample Return Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page space engineering dossier analyzing ISRO's ₹2,104 Cr Chandrayaan-4 dual-launch architecture, 5-module orbital docking, lunar south pole drilling, and India's 2040 human Moon landing roadmap.",
+      "description": "6-page space engineering dossier analyzing ISRO's ₹2,104 Cr Chandrayaan-4 dual-launch architecture, 5-module orbital docking, lunar south pole drilling, and India's 2040 human Moon landing roadmap.",
+      "cover": "/assets/covers/D9L4_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D9L4_ISRO_Chandrayaan4_Sample_Return_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D9L4_ISRO_Chandrayaan4_Sample_Return_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "ISRO",
+        "Chandrayaan-4",
+        "Space Docking",
+        "Indian Space"
+      ]
+    },
+    {
+      "id": "kit-d9l4-isro-chandrayaan4-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "ISRO Chandrayaan-4 (₹2,104 Cr Lunar Sample Return) — 4-File Research Kit",
+      "shortTitle": "ISRO Chandrayaan-4 Sample Return — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file space analyst kit covering ISRO's ₹2,104 Cr Chandrayaan-4 dual LVM3 launch, 5-module orbital docking, lunar south pole drilling & 2040 human Moon roadmap.",
+      "description": "Complete 4-file space analyst kit covering ISRO's ₹2,104 Cr Chandrayaan-4 dual LVM3 launch, 5-module orbital docking, lunar south pole drilling & 2040 human Moon roadmap.",
+      "cover": "/assets/covers/kit_D9L4_ISRO_Chandrayaan4_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D9L4_ISRO_Chandrayaan4_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D9L4_ISRO_Chandrayaan4_Sample_Return_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "ISRO",
+        "Chandrayaan-4",
+        "Space Docking",
+        "Indian Space"
+      ]
+    },
+    {
       "id": "note-d9l3-amca-5thgen-stealth-fighter-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2535,5 +2592,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-30T10:08:36+05:30"
+  "lastUpdated": "2026-12-30T10:20:31+05:30"
 }
