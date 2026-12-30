@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d9l3-amca-5thgen-stealth-fighter-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #24 • 35% OFF",
+      "title": "DRDO AMCA 5th-Gen Stealth Fighter (₹15,000 Cr CCS Clearance) — Global Dossier #24 (PDF)",
+      "shortTitle": "DRDO AMCA 5th-Gen Stealth Fighter Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page defense intelligence dossier analyzing India's ₹15,000 Cr Cabinet-approved AMCA 5th-gen stealth fighter, internal weapons bay, Mk-1 vs Mk-2 110 kN engine roadmap, and comparison vs China's J-20.",
+      "description": "6-page defense intelligence dossier analyzing India's ₹15,000 Cr Cabinet-approved AMCA 5th-gen stealth fighter, internal weapons bay, Mk-1 vs Mk-2 110 kN engine roadmap, and comparison vs China's J-20.",
+      "cover": "/assets/covers/D9L3_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D9L3_AMCA_5thGen_Stealth_Fighter_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D9L3_AMCA_5thGen_Stealth_Fighter_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "AMCA",
+        "5th Gen Fighter",
+        "DRDO",
+        "Indian Air Force"
+      ]
+    },
+    {
+      "id": "kit-d9l3-amca-5thgen-stealth-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "DRDO AMCA 5th-Gen Stealth Fighter (₹15,000 Cr) — 4-File Time-Saver Research Kit",
+      "shortTitle": "DRDO AMCA 5th-Gen Stealth — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file defense analyst kit covering India's ₹15,000 Cr AMCA 5th-gen stealth fighter, Mk-1/Mk-2 engine roadmap, internal weapons bay & J-20 comparison — ready for Excel & PowerPoint.",
+      "description": "Complete 4-file defense analyst kit covering India's ₹15,000 Cr AMCA 5th-gen stealth fighter, Mk-1/Mk-2 engine roadmap, internal weapons bay & J-20 comparison — ready for Excel & PowerPoint.",
+      "cover": "/assets/covers/kit_D9L3_AMCA_5thGen_Stealth_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D9L3_AMCA_5thGen_Stealth_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D9L3_AMCA_5thGen_Stealth_Fighter_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "AMCA",
+        "5th Gen Fighter",
+        "DRDO",
+        "Indian Air Force"
+      ]
+    },
+    {
       "id": "note-d9l2-india-iphone-pli-export-boom-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2478,5 +2535,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-30T10:00:44+05:30"
+  "lastUpdated": "2026-12-30T10:08:36+05:30"
 }

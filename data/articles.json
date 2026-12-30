@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-30T10:00:44+05:30"
+    "lastUpdated": "2026-12-30T10:08:36+05:30"
   },
   "articles": [
+    {
+      "id": "drdo-amca-5th-gen-stealth-fighter-15000-crore-india-2026",
+      "title": "DRDO's ₹15,000 Crore AMCA Stealth Fighter: How India's 5th-Gen Jet & 110 kN Engine Counter China's J-20",
+      "category": "Defense & Aerospace",
+      "series": "Atmanirbhar Defense",
+      "date": "2026-12-30",
+      "readTime": "6 min read",
+      "summary": "Cleared by the Cabinet Committee on Security for ₹15,000 crore, India's 5th-gen AMCA stealth fighter combines an internal weapons bay, GaN AESA radar, AI pilot teaming, and a 125+ jet IAF roadmap.",
+      "keyStats": [
+        {
+          "value": "₹15,000 Cr",
+          "label": "CCS Prototype Approval"
+        },
+        {
+          "value": "Mach 2.15",
+          "label": "Twin-Engine Stealth"
+        },
+        {
+          "value": "1,500 kg",
+          "label": "Internal Weapons Bay"
+        },
+        {
+          "value": "125+ Jets",
+          "label": "Planned IAF Squadrons"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Joining the World's Elite 4-Nation Stealth Club",
+          "body": "Only three nations currently fly operational indigenous 5th-generation stealth fighters: the United States, China, and Russia. With the Cabinet Committee on Security (CCS) clearing ~₹15,000 crore for five full-scale prototypes, India's Aeronautical Development Agency (ADA) and private aerospace partners are building the 25-tonne twin-engine Advanced Medium Combat Aircraft (AMCA)."
+        },
+        {
+          "heading": "Internal Weapons Bay, S-Ducts & AI Drone Teaming",
+          "body": "Unlike 4th-generation jets that carry missiles on external pylons visible to radar, AMCA hides up to 1,500 kg of precision munitions inside an internal stealth bay, paired with serpentine air-intake S-ducts and radar-absorbent coatings. Its AI-assisted cockpit is engineered to command unmanned CATS Warrior loyal-wingman stealth drones in contested airspace."
+        },
+        {
+          "heading": "Mk-1 vs Mk-2: Solving Jet-Engine Sovereignty",
+          "body": "AMCA Mk-1 will enter service rapidly with twin 98 kN GE F414 engines (~40 jets), while AMCA Mk-2 (~85+ jets) will debut an indigenous 110–120 kN co-developed high-thrust engine with 100% Indian IP — delivering true supercruise and high-altitude Himalayan air superiority."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — CCS AMCA Approval",
+        "Aeronautical Development Agency (ADA) & DRDO Briefings",
+        "Indian Air Force (IAF) Modernization Roadmap"
+      ],
+      "cover": "/assets/covers/D9L3_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "amca-vs-j20-vs-f35-fifth-generation-stealth-comparison-2026",
+      "title": "AMCA vs China's J-20 vs F-35: Engineering, Stealth & High-Altitude Combat Reality Decoded",
+      "category": "Defense Technology",
+      "series": "Atmanirbhar Defense",
+      "date": "2026-12-30",
+      "readTime": "5 min read",
+      "summary": "A data-driven engineering comparison of India's twin-engine AMCA stealth fighter against China's heavy J-20 and America's F-35 across stealth, sensors, and Himalayan operations.",
+      "keyStats": [
+        {
+          "value": "25 Tonne",
+          "label": "AMCA Twin-Engine"
+        },
+        {
+          "value": "GaN AESA",
+          "label": "Indigenous Radar"
+        },
+        {
+          "value": "110 kN",
+          "label": "Mk-2 Supercruise"
+        },
+        {
+          "value": "SPV Model",
+          "label": "Private + HAL Build"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why Twin-Engine Medium Stealth Fits India's Geography",
+          "body": "Operating from high-altitude Himalayan airbases above 10,000 feet penalizes heavy single-engine aircraft. AMCA's 25-tonne twin-engine configuration delivers rapid climb, superior thrust-to-weight ratios, and combat survivability across both northern mountain borders and the Indian Ocean."
+        },
+        {
+          "heading": "Private Industry SPV Breaks Legacy Delays",
+          "body": "By inviting private Indian conglomerates alongside HAL into the AMCA manufacturing Special Purpose Vehicle (SPV), the Ministry of Defence aims to accelerate prototype fabrication and double annual serial production rates once certification concludes."
+        },
+        {
+          "heading": "Networked Air Power Beyond a Single Jet",
+          "body": "Paired with 180 Tejas Mk1A, Tejas Mk2, Netra AWACS, and Project Kusha 350 km air defence shields, AMCA gives the Indian Air Force an integrated, sovereign kill-chain."
+        }
+      ],
+      "sources": [
+        "DRDO / ADA Technical Releases",
+        "Ministry of Defence SPV Framework",
+        "International Defense Aviation Benchmarks"
+      ],
+      "cover": "/assets/covers/D9L3_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "india-iphone-factory-20-billion-smartphone-exports-pli-2026",
       "title": "1 in 5 iPhones Made in India: How the PLI Scheme Turned a 78% Mobile Importer Into a $20B+ Export Hub",
@@ -53,7 +149,7 @@
         "India Cellular & Electronics Association (ICEA)"
       ],
       "cover": "/assets/covers/D9L2_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "india-vs-china-vietnam-electronics-supply-chain-2026",
