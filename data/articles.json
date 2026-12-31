@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-31T08:33:33+05:30"
+    "lastUpdated": "2026-12-31T08:45:17+05:30"
   },
   "articles": [
+    {
+      "id": "khavda-30gw-worlds-largest-renewable-energy-park-gujarat-2026",
+      "title": "5× the Size of Paris: Inside Gujarat's 30 GW Khavda Renewable Energy Park — The Largest Clean Power Plant on Earth",
+      "category": "Economy & Energy",
+      "series": "India Megaprojects",
+      "date": "2026-12-31",
+      "readTime": "6 min read",
+      "summary": "Spanning 538 sq km in the Rann of Kutch and visible from space, India's 30 GW Khavda solar-wind hybrid park will power 1.6 crore homes and cut 58 million tonnes of CO2 annually.",
+      "keyStats": [
+        {
+          "value": "30 GW",
+          "label": "World's Largest Park"
+        },
+        {
+          "value": "538 sq km",
+          "label": "5× Area of Paris"
+        },
+        {
+          "value": "1.6 Cr",
+          "label": "Homes Powered"
+        },
+        {
+          "value": "58M Tons",
+          "label": "CO2 Avoided/Year"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Turning Barren Salt Flats Into a 30 GW Powerhouse",
+          "body": "Stretching across 538 square kilometers of uninhabited salt desert in Gujarat's Kutch district — five times the footprint of Paris — the Khavda Renewable Energy Park eclipses China's Three Gorges Dam (22.5 GW) in nameplate capacity without displacing farmland or forests."
+        },
+        {
+          "heading": "Hybrid Solar-Wind Engineering & Waterless Robots",
+          "body": "By combining high-efficiency bifacial solar panels on single-axis trackers with India's tallest 5.2 MW onshore wind turbines, Khavda harvests both blazing daytime sunshine and strong nighttime coastal winds — while autonomous dry-brush cleaning robots slash desert water usage to near zero."
+        },
+        {
+          "heading": "Anchoring India's 500 GW 2030 Clean Energy Vision",
+          "body": "Connected via dedicated high-voltage Green Energy Corridors, Khavda accelerates India's push from 200+ GW live non-fossil capacity toward 500 GW by 2030 while slashing imported fossil fuel bills."
+        }
+      ],
+      "sources": [
+        "Ministry of New and Renewable Energy (MNRE)",
+        "Press Information Bureau (PIB)",
+        "Central Electricity Authority (CEA)"
+      ],
+      "cover": "/assets/covers/D10L5_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "india-500gw-clean-energy-green-hydrogen-import-bill-2030-2026",
+      "title": "From 200 GW to 500 GW: How Solar Mega-Parks & Green Hydrogen Are Cutting India's Fossil Fuel Import Bill",
+      "category": "Economy & Climate",
+      "series": "India Megaprojects",
+      "date": "2026-12-31",
+      "readTime": "5 min read",
+      "summary": "Already the world's 4th largest renewable power market, India is pairing 60+ GW domestic solar manufacturing with Kutch's ports to become a global green ammonia exporter.",
+      "keyStats": [
+        {
+          "value": "200+ GW",
+          "label": "Non-Fossil Live Today"
+        },
+        {
+          "value": "500 GW",
+          "label": "2030 Clean Target"
+        },
+        {
+          "value": "₹19,744 Cr",
+          "label": "Green Hydrogen Mission"
+        },
+        {
+          "value": "4th Rank",
+          "label": "Global Renewable Power"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Energy Security Is Economic Security",
+          "body": "India spends over $150 billion annually importing crude oil, LNG, and coal. Every gigawatt of ultra-cheap domestic solar and wind power reduces foreign-exchange outflows, shields consumers from Middle East oil shocks, and powers India's rapidly electrifying railways and EV fleet."
+        },
+        {
+          "heading": "Domestic Solar Manufacturing & PLI Momentum",
+          "body": "Supported by PLI incentives and the Approved List of Models and Manufacturers (ALMM), India's domestic solar module capacity has surged past 60+ GW annually — steadily reducing reliance on Chinese solar imports."
+        },
+        {
+          "heading": "Exporting Indian Sunshine as Green Ammonia",
+          "body": "Located right next to Mundra and Kandla deep-water ports, mega-parks like Khavda position Gujarat to produce ultra-competitive Green Hydrogen and Green Ammonia for industrial decarbonization and exports to Europe and Japan."
+        }
+      ],
+      "sources": [
+        "MNRE & National Green Hydrogen Mission",
+        "Central Electricity Authority (CEA)",
+        "Press Information Bureau (PIB)"
+      ],
+      "cover": "/assets/covers/D10L5_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "isro-gaganyaan-human-spaceflight-vyommitra-hlvm3-2026",
       "title": "ISRO Gaganyaan Explained: How India Is Becoming Only the 4th Nation in History to Launch Humans Into Space",
@@ -53,7 +149,7 @@
         "IN-SPACe Decadal Vision Report"
       ],
       "cover": "/assets/covers/D10L4_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "bharatiya-antariksh-station-bas-2035-india-44b-space-economy-2026",

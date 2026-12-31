@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d10l5-khavda-30gw-renewable-park-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #31 • 35% OFF",
+      "title": "Khavda 30 GW Mega Park (5× Paris) & India's 500 GW Clean Energy Mission — Global Dossier #31 (PDF)",
+      "shortTitle": "Khavda 30 GW & India 500 GW Green Energy Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page energy intelligence dossier analyzing the 538 sq km Khavda Hybrid Renewable Park in Gujarat, India's 200+ GW live non-fossil milestone, HVDC Green Energy Corridors & Green Hydrogen synergy.",
+      "description": "6-page energy intelligence dossier analyzing the 538 sq km Khavda Hybrid Renewable Park in Gujarat, India's 200+ GW live non-fossil milestone, HVDC Green Energy Corridors & Green Hydrogen synergy.",
+      "cover": "/assets/covers/D10L5_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D10L5_Khavda_30GW_Renewable_Park_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D10L5_Khavda_30GW_Renewable_Park_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Khavda 30 GW",
+        "Renewable Energy",
+        "500 GW",
+        "MNRE"
+      ]
+    },
+    {
+      "id": "kit-d10l5-khavda-30gw-renewable-park-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "Khavda 30 GW Mega Park & India's 500 GW Green Mission — 4-File Research Kit",
+      "shortTitle": "Khavda 30 GW & 500 GW Clean Energy — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file energy & economy kit covering Khavda 30 GW (538 sq km), India's 200+ GW → 500 GW roadmap, HVDC corridors & Green Hydrogen.",
+      "description": "Complete 4-file energy & economy kit covering Khavda 30 GW (538 sq km), India's 200+ GW → 500 GW roadmap, HVDC corridors & Green Hydrogen.",
+      "cover": "/assets/covers/kit_D10L5_Khavda_30GW_Renewable_Park_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D10L5_Khavda_30GW_Renewable_Park_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D10L5_Khavda_30GW_Renewable_Park_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "Khavda 30 GW",
+        "Renewable Energy",
+        "500 GW",
+        "MNRE"
+      ]
+    },
+    {
       "id": "note-d10l4-isro-gaganyaan-human-spaceflight-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2877,5 +2934,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-31T08:33:33+05:30"
+  "lastUpdated": "2026-12-31T08:45:18+05:30"
 }
