@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-31T08:16:56+05:30"
+    "lastUpdated": "2026-12-31T08:25:42+05:30"
   },
   "articles": [
+    {
+      "id": "zojila-tunnel-14km-asia-longest-ladakh-all-weather-2026",
+      "title": "Zojila Tunnel (14.15 km, ₹6,809 Cr): How Asia's Longest High-Altitude Tunnel Permanently Ends Ladakh's Winter Isolation",
+      "category": "Infrastructure & Security",
+      "series": "India Megaprojects",
+      "date": "2026-12-31",
+      "readTime": "6 min read",
+      "summary": "Carved at 11,578 feet, the 14.15 km Zojila Tunnel cuts the treacherous 3.5-hour Zojila Pass crossing to 15 minutes and keeps Srinagar–Kargil–Leh open 365 days a year.",
+      "keyStats": [
+        {
+          "value": "14.15 km",
+          "label": "Asia's Longest High Tunnel"
+        },
+        {
+          "value": "₹6,809 Cr",
+          "label": "Project Investment"
+        },
+        {
+          "value": "15 Mins",
+          "label": "Down from 3.5 Hours"
+        },
+        {
+          "value": "11,578 ft",
+          "label": "Himalayan Elevation"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Conquering One of the World's Most Dangerous Mountain Passes",
+          "body": "For decades, heavy snowfall and avalanches buried the 11,578-foot Zojila Pass every November, severing road connectivity between Srinagar and Ladakh for nearly six months. The 14.15 km smart bi-directional Zojila Tunnel bypasses the entire high-altitude hazard zone, slashing travel time from 3.5 hours to just 15 minutes at 80 km/h."
+        },
+        {
+          "heading": "Z-Morh + Zojila: Seamless 365-Day Military & Civilian Mobility",
+          "body": "Working in tandem with the 6.5 km Z-Morh (Sonamarg) Tunnel, Zojila transforms NH-1 into a year-round strategic artery. Indian Army convoys, heavy armor, and winter supplies can now move directly from Kashmir to Kargil and Leh even in -20°C snowstorms — drastically reducing reliance on costly winter airlifts."
+        },
+        {
+          "heading": "World-Class Safety Inside Young Himalayan Rock",
+          "body": "Engineered using the New Austrian Tunneling Method (NATM), the tunnel incorporates three high-altitude ventilation shafts, emergency lay-bys every 750 meters, automated fire-fighting hydrants, and 24×7 SCADA traffic control."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — MoRTH",
+        "National Highways & Infrastructure Development Corporation (NHIDCL)",
+        "Ministry of Road Transport and Highways"
+      ],
+      "cover": "/assets/covers/D10L3_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "india-himalayan-tunnel-shield-zojila-atal-shinkunla-2026",
+      "title": "Zojila, Atal & Shinkun La: Inside India's Multi-Axis All-Weather Tunnel Shield Along the Northern Border",
+      "category": "Defense & Infrastructure",
+      "series": "India Megaprojects",
+      "date": "2026-12-31",
+      "readTime": "5 min read",
+      "summary": "How India's coordinated network of high-altitude tunnels across J&K, Ladakh, Himachal Pradesh, and Arunachal Pradesh secures year-round logistics and local prosperity.",
+      "keyStats": [
+        {
+          "value": "3 Axes",
+          "label": "All-Weather Ladakh Links"
+        },
+        {
+          "value": "9.02 km",
+          "label": "Atal Tunnel (Operational)"
+        },
+        {
+          "value": "4.10 km",
+          "label": "Shinkun La (15,800 ft)"
+        },
+        {
+          "value": "6.50 km",
+          "label": "Z-Morh Sonamarg"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why Redundant Corridors Matter in Mountain Warfare",
+          "body": "Relying on a single Himalayan highway creates a dangerous single point of failure. By pairing the Western NH-1 axis (Z-Morh + Zojila) with the Southern Himachal axis (Atal Tunnel + Shinkun La Tunnel along the Nimmu–Padam–Darcha road), India guarantees uninterrupted access to Ladakh from multiple directions."
+        },
+        {
+          "heading": "From Strategic Deterrence to Year-Round Local Prosperity",
+          "body": "Every border tunnel doubles as an economic multiplier — unlocking winter tourism in Sonamarg, Kargil, and Leh, cutting perishable agricultural losses, and giving remote Himalayan citizens 15-minute access to major valley hospitals."
+        },
+        {
+          "heading": "Mastering High-Altitude Engineering at Scale",
+          "body": "Across Zojila, Shinkun La, and Sela Tunnel in Arunachal Pradesh, Indian public-private engineering teams have built world-leading expertise in sub-zero, high-altitude smart tunneling."
+        }
+      ],
+      "sources": [
+        "Border Roads Organisation (BRO) & NHIDCL",
+        "Press Information Bureau (PIB)",
+        "Ministry of Defence Infrastructure Briefings"
+      ],
+      "cover": "/assets/covers/D10L3_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "india-semiconductor-mission-tata-dholera-fab-assam-osat-2026",
       "title": "Inside India's ₹1.26 Lakh Crore Semiconductor Mission: How Tata's Dholera Fab & Assam OSAT Break the Taiwan-China Monopoly",
@@ -53,7 +149,7 @@
         "IESA India Semiconductor Market Outlook"
       ],
       "cover": "/assets/covers/D10L2_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "china-plus-one-semiconductors-india-micron-tata-2030-2026",

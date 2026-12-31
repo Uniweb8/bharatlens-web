@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d10l3-zojila-tunnel-ladakh-strategy-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #29 • 35% OFF",
+      "title": "Zojila Tunnel (14.15 km, ₹6,809 Cr) & India's All-Weather Ladakh Strategy — Global Dossier #29 (PDF)",
+      "shortTitle": "Zojila Tunnel & Ladakh Strategic Corridor Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page strategic infrastructure dossier analyzing Asia's longest bi-directional high-altitude tunnel (14.15 km at 11,578 ft), Z-Morh synergy, winter army logistics to Leh/Kargil, and Himalayan engineering.",
+      "description": "6-page strategic infrastructure dossier analyzing Asia's longest bi-directional high-altitude tunnel (14.15 km at 11,578 ft), Z-Morh synergy, winter army logistics to Leh/Kargil, and Himalayan engineering.",
+      "cover": "/assets/covers/D10L3_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D10L3_Zojila_Tunnel_Ladakh_Strategy_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D10L3_Zojila_Tunnel_Ladakh_Strategy_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Zojila Tunnel",
+        "Ladakh",
+        "NHIDCL",
+        "Border Infra"
+      ]
+    },
+    {
+      "id": "kit-d10l3-zojila-tunnel-ladakh-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "Zojila Tunnel (14.15 km) & Ladakh All-Weather Strategy — 4-File Research Kit",
+      "shortTitle": "Zojila Tunnel & Ladakh Strategy — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file infrastructure & security kit covering Zojila (14.15 km), Z-Morh (6.5 km), Atal & Shinkun La tunnels, costs & military impact.",
+      "description": "Complete 4-file infrastructure & security kit covering Zojila (14.15 km), Z-Morh (6.5 km), Atal & Shinkun La tunnels, costs & military impact.",
+      "cover": "/assets/covers/kit_D10L3_Zojila_Tunnel_Ladakh_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D10L3_Zojila_Tunnel_Ladakh_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D10L3_Zojila_Tunnel_Ladakh_Strategy_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "Zojila Tunnel",
+        "Ladakh",
+        "NHIDCL",
+        "Border Infra"
+      ]
+    },
+    {
       "id": "note-d10l2-india-semiconductor-mission-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2763,5 +2820,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-31T08:16:56+05:30"
+  "lastUpdated": "2026-12-31T08:25:42+05:30"
 }
