@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-31T08:06:16+05:30"
+    "lastUpdated": "2026-12-31T08:16:56+05:30"
   },
   "articles": [
+    {
+      "id": "india-semiconductor-mission-tata-dholera-fab-assam-osat-2026",
+      "title": "Inside India's ₹1.26 Lakh Crore Semiconductor Mission: How Tata's Dholera Fab & Assam OSAT Break the Taiwan-China Monopoly",
+      "category": "Economy & Technology",
+      "series": "India Tech Sovereignty",
+      "date": "2026-12-31",
+      "readTime": "6 min read",
+      "summary": "From 50,000 wafers/month in Dholera to 4.8 crore packaged chips/day in Assam, India is rapidly constructing a trusted global semiconductor hub backed by 50% central subsidies.",
+      "keyStats": [
+        {
+          "value": "₹1.26L Cr",
+          "label": "Approved ISM Capex"
+        },
+        {
+          "value": "50,000/mo",
+          "label": "Tata Dholera Wafers"
+        },
+        {
+          "value": "4.8 Cr/day",
+          "label": "Assam OSAT Output"
+        },
+        {
+          "value": "$110B",
+          "label": "2030 India Market"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why Mature Nodes (28nm–110nm) Are India's Smartest Entry Point",
+          "body": "Rather than burning hundreds of billions chasing sub-2nm smartphone processors on Day 1, India's ₹91,000 crore Tata-PSMC Dholera fab targets 28nm–110nm chips — the exact silicon workhorses that run over 75% of electric vehicles, defense radars, 5G base stations, power grids, and industrial automation."
+        },
+        {
+          "heading": "Assam OSAT & Gujarat's Silicon Corridor",
+          "body": "Pairing Gujarat's front-end wafer fabrication (Dholera) and Micron/CG Power ATMP plants (Sanand) with Tata's ₹27,000 crore Morigaon OSAT in Assam (48 million chips per day) creates a geographically resilient national semiconductor supply chain."
+        },
+        {
+          "heading": "From 20% Global Design Talent to Full Silicon Sovereignty",
+          "body": "India already produces 20% of the world's semiconductor design engineers. With 50% central fiscal subsidies and 113+ universities onboarded under the Chips to Startup (C2S) initiative, India is closing the final missing link: physical domestic chip manufacturing."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — MeitY",
+        "India Semiconductor Mission (ISM) Official Releases",
+        "IESA India Semiconductor Market Outlook"
+      ],
+      "cover": "/assets/covers/D10L2_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "china-plus-one-semiconductors-india-micron-tata-2030-2026",
+      "title": "China+1 Meets Silicon: Why Global Chip Giants Are Pouring Billions Into India Ahead of 2030",
+      "category": "Economy & Geopolitics",
+      "series": "India Tech Sovereignty",
+      "date": "2026-12-31",
+      "readTime": "5 min read",
+      "summary": "With global supply chains hedging Taiwan Strait concentration risks, India's $110B chip market, 50% subsidies, and engineering talent are turning it into Asia's next silicon powerhouse.",
+      "keyStats": [
+        {
+          "value": "50%",
+          "label": "Central Capex Subsidy"
+        },
+        {
+          "value": "$2.75B",
+          "label": "Micron Sanand Plant"
+        },
+        {
+          "value": "20%",
+          "label": "Global Chip Designers"
+        },
+        {
+          "value": "85,000+",
+          "label": "C2S Talent Target"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "De-Risking the World's Most Fragile Supply Chain",
+          "body": "Over 60% of the world's foundry output sits in a single geopolitical flashpoint. Global automakers, telecom operators, and AI cloud providers need a democratic, large-scale manufacturing alternative — and India's ISM policy framework was engineered specifically to capture that structural shift."
+        },
+        {
+          "heading": "Ecosystem Spillovers: Specialty Gases, Chemicals & Equipment",
+          "body": "Once anchor fabs and OSATs break ground, global tier-1 suppliers of ultrapure gases, photoresists, and wafer tools localize nearby — creating compounding cost advantages that attract ISM 2.0 investments."
+        },
+        {
+          "heading": "Securing India's EV, Defence & AI Future",
+          "body": "Domestic silicon insulates India's booming electric mobility, indigenous defense electronics (Tejas, AMCA, BrahMos-NG), and national AI compute infrastructure from future global chip shortages."
+        }
+      ],
+      "sources": [
+        "Ministry of Electronics and Information Technology (MeitY)",
+        "India Semiconductor Mission (ISM)",
+        "Press Information Bureau (PIB)"
+      ],
+      "cover": "/assets/covers/D10L2_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "brahmos-ng-mach-35-tejas-mk1a-su30mki-supersonic-2026",
       "title": "BrahMos-NG Explained: How Halving the World's Fastest Cruise Missile Multiplies India's Air Power 5×",
@@ -53,7 +149,7 @@
         "DRDO Strategic Systems Releases"
       ],
       "cover": "/assets/covers/D10L1_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "india-defence-export-boom-brahmos-philippines-50000cr-2026",

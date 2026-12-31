@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d10l2-india-semiconductor-mission-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #28 • 35% OFF",
+      "title": "India's ₹1.26 Lakh Cr Semiconductor Mission (Tata Dholera Fab & Assam OSAT) — Global Dossier #28 (PDF)",
+      "shortTitle": "India Semiconductor Mission & Tata Fab Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page technology intelligence dossier analyzing India's ₹1.26L Cr semiconductor buildout: Tata Dholera Fab (50,000 WSPM), Assam OSAT (48M chips/day), Micron Sanand, CG Power & global chip supply chain shifts.",
+      "description": "6-page technology intelligence dossier analyzing India's ₹1.26L Cr semiconductor buildout: Tata Dholera Fab (50,000 WSPM), Assam OSAT (48M chips/day), Micron Sanand, CG Power & global chip supply chain shifts.",
+      "cover": "/assets/covers/D10L2_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D10L2_India_Semiconductor_Mission_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D10L2_India_Semiconductor_Mission_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Semiconductors",
+        "Tata Electronics",
+        "ISM",
+        "Make in India"
+      ]
+    },
+    {
+      "id": "kit-d10l2-india-semiconductor-mission-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "India's ₹1.26L Cr Semiconductor Mission (Tata Fab & Assam OSAT) — 4-File Research Kit",
+      "shortTitle": "India Semiconductor Mission — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file tech & economy kit covering Tata Dholera Fab, Assam OSAT, Micron Sanand, CG Power & $110B 2030 demand — ready for Excel & PowerPoint.",
+      "description": "Complete 4-file tech & economy kit covering Tata Dholera Fab, Assam OSAT, Micron Sanand, CG Power & $110B 2030 demand — ready for Excel & PowerPoint.",
+      "cover": "/assets/covers/kit_D10L2_India_Semiconductor_Mission_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D10L2_India_Semiconductor_Mission_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D10L2_India_Semiconductor_Mission_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "Semiconductors",
+        "Tata Electronics",
+        "ISM",
+        "Make in India"
+      ]
+    },
+    {
       "id": "note-d10l1-brahmos-ng-export-surge-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2706,5 +2763,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-31T08:06:16+05:30"
+  "lastUpdated": "2026-12-31T08:16:56+05:30"
 }
