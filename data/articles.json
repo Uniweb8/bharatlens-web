@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-30T10:28:50+05:30"
+    "lastUpdated": "2026-12-31T08:06:16+05:30"
   },
   "articles": [
+    {
+      "id": "brahmos-ng-mach-35-tejas-mk1a-su30mki-supersonic-2026",
+      "title": "BrahMos-NG Explained: How Halving the World's Fastest Cruise Missile Multiplies India's Air Power 5×",
+      "category": "Defense & Geopolitics",
+      "series": "Atmanirbhar Defense",
+      "date": "2026-12-31",
+      "readTime": "6 min read",
+      "summary": "At ~1,330 kg and Mach 3.5, BrahMos-NG shrinks the legendary supersonic cruise missile to fit Tejas Mk1A, 533mm submarine tubes, and 5-missile Su-30MKI salvos.",
+      "keyStats": [
+        {
+          "value": "Mach 3.5",
+          "label": "Top Cruise Speed"
+        },
+        {
+          "value": "1,330 kg",
+          "label": "50% Lighter Weight"
+        },
+        {
+          "value": "5 Missiles",
+          "label": "Per Su-30MKI Sortie"
+        },
+        {
+          "value": "100+/yr",
+          "label": "Lucknow Hub Target"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why Shrinking BrahMos Changes South Asian Air Warfare",
+          "body": "The original air-launched BrahMos-A weighed 2.5 tonnes, limiting it strictly to a single centerline pylon on structurally reinforced Su-30MKI fighters. By slashing weight to ~1,330 kg and length to 6 meters, BrahMos-NG lets a single Su-30MKI unleash a 5-missile supersonic saturation salvo while opening supersonic standoff strike to India's indigenous HAL Tejas Mk1A."
+        },
+        {
+          "heading": "Mach 3.5 Speed, Stealth Profile & Indigenous AESA Seeker",
+          "body": "Flying sea-skimming profiles at Mach 3.5 compresses enemy warship reaction times to under 25 seconds. Combined with a smaller radar cross-section and an indigenous Active Electronically Scanned Array (AESA) seeker, BrahMos-NG is engineered to penetrate modern layered air defense umbrellas."
+        },
+        {
+          "heading": "Lucknow UP Defence Corridor & 533mm Submarine Versatility",
+          "body": "Manufactured at the new Lucknow integration hub with over 200 Indian suppliers, BrahMos-NG also introduces a standard 533mm torpedo-tube launch variant — enabling Kalvari-class diesel-electric submarines to conduct submerged supersonic strikes without costly hull modifications."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Ministry of Defence",
+        "BrahMos Aerospace Public Briefings",
+        "DRDO Strategic Systems Releases"
+      ],
+      "cover": "/assets/covers/D10L1_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "india-defence-export-boom-brahmos-philippines-50000cr-2026",
+      "title": "From $375M Philippines Deal to ₹50,000 Cr Target: How BrahMos-NG Is Powering India's Global Defence Export Boom",
+      "category": "Defense & Economy",
+      "series": "Atmanirbhar Defense",
+      "date": "2026-12-31",
+      "readTime": "5 min read",
+      "summary": "Following the landmark $375M Philippines delivery, over 10 nations are eyeing BrahMos systems as India scales its defense export ecosystem toward ₹50,000 Cr by FY29.",
+      "keyStats": [
+        {
+          "value": "$375M",
+          "label": "Philippines Contract"
+        },
+        {
+          "value": "10+ Nations",
+          "label": "Active Export Interest"
+        },
+        {
+          "value": "₹50,000 Cr",
+          "label": "FY29 Export Target"
+        },
+        {
+          "value": "200+ MSMEs",
+          "label": "Indian Supply Chain"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The Philippines Milestone: Proof of Delivery",
+          "body": "Executing the $375 million shore-based BrahMos anti-ship contract for the Philippine Marine Corps proved that Indian defense manufacturing can deliver complex supersonic weapons systems, training, and logistics on time to sovereign foreign buyers."
+        },
+        {
+          "heading": "Why BrahMos-NG Unlocks Global Fighter Fleets",
+          "body": "Because BrahMos-NG weighs just ~1.33 tonnes, it can be integrated onto lighter international fighters operated across Southeast Asia, the Middle East, and Latin America — dramatically expanding India's addressable export market beyond heavy twin-engine jets."
+        },
+        {
+          "heading": "Building a ₹50,000 Crore Defence Export Ecosystem",
+          "body": "Paired with Akash air-defense systems, Pinaka rockets, and artillery platforms, BrahMos-NG sits at the center of India's transformation from the world's largest arms importer into a trusted Indo-Pacific security provider."
+        }
+      ],
+      "sources": [
+        "Ministry of Defence Annual Export Report",
+        "Press Information Bureau (PIB)",
+        "SIPRI & MoD Defence Production Data"
+      ],
+      "cover": "/assets/covers/D10L1_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "india-dedicated-freight-corridor-dfc-124000-crore-logistics-2026",
       "title": "48 Hours to 12 Hours: How India's ₹1.24 Lakh Crore Dedicated Freight Corridors Are Beating China on Green Logistics",
@@ -53,7 +149,7 @@
         "National Logistics Policy (NLP) Framework"
       ],
       "cover": "/assets/covers/D9L5_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "india-national-logistics-policy-dfc-ports-export-cost-2026",
