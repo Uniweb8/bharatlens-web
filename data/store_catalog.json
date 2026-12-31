@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d10l4-isro-gaganyaan-human-spaceflight-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #30 • 35% OFF",
+      "title": "ISRO Gaganyaan & Bharatiya Antariksh Station (₹20,193 Cr) — Global Dossier #30 (PDF)",
+      "shortTitle": "ISRO Gaganyaan & BAS-2035 Roadmap Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page space intelligence dossier analyzing India's Gaganyaan human spaceflight architecture: HLVM3 rocket, Crew Escape System, Vyommitra uncrewed flight, ₹20,193 Cr 8-mission expansion & BAS-1 (2028).",
+      "description": "6-page space intelligence dossier analyzing India's Gaganyaan human spaceflight architecture: HLVM3 rocket, Crew Escape System, Vyommitra uncrewed flight, ₹20,193 Cr 8-mission expansion & BAS-1 (2028).",
+      "cover": "/assets/covers/D10L4_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D10L4_ISRO_Gaganyaan_Human_Spaceflight_2026.pdf",
+      "previewUrl": "/notes/BharatLens_D10L4_ISRO_Gaganyaan_Human_Spaceflight_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "ISRO",
+        "Gaganyaan",
+        "BAS-2035",
+        "Human Spaceflight"
+      ]
+    },
+    {
+      "id": "kit-d10l4-isro-gaganyaan-human-spaceflight-4file-2026",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "ISRO Gaganyaan & BAS-2035 (₹20,193 Cr) — 4-File Research Kit",
+      "shortTitle": "ISRO Gaganyaan & BAS-2035 — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file space intelligence kit covering Gaganyaan HLVM3, Vyommitra, ₹20,193 Cr 8-mission expansion, BAS-1 (2028) & $44B Indian space economy.",
+      "description": "Complete 4-file space intelligence kit covering Gaganyaan HLVM3, Vyommitra, ₹20,193 Cr 8-mission expansion, BAS-1 (2028) & $44B Indian space economy.",
+      "cover": "/assets/covers/kit_D10L4_ISRO_Gaganyaan_Human_Spaceflight_2026_cover.png",
+      "fileUrl": "/kits/BharatLens_D10L4_ISRO_Gaganyaan_Human_Spaceflight_2026_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D10L4_ISRO_Gaganyaan_Human_Spaceflight_2026.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "ISRO",
+        "Gaganyaan",
+        "BAS-2035",
+        "Human Spaceflight"
+      ]
+    },
+    {
       "id": "note-d10l3-zojila-tunnel-ladakh-strategy-2026",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2820,5 +2877,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2026-12-31T08:25:42+05:30"
+  "lastUpdated": "2026-12-31T08:33:33+05:30"
 }

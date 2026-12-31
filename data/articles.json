@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-31T08:25:42+05:30"
+    "lastUpdated": "2026-12-31T08:33:33+05:30"
   },
   "articles": [
+    {
+      "id": "isro-gaganyaan-human-spaceflight-vyommitra-hlvm3-2026",
+      "title": "ISRO Gaganyaan Explained: How India Is Becoming Only the 4th Nation in History to Launch Humans Into Space",
+      "category": "Space & Science",
+      "series": "ISRO Frontier",
+      "date": "2026-12-31",
+      "readTime": "6 min read",
+      "summary": "Backed by an expanded ₹20,193 crore 8-mission program, HLVM3 rocket, and Vyommitra uncrewed flights, Gaganyaan puts India into the world's most exclusive space club.",
+      "keyStats": [
+        {
+          "value": "4th Nation",
+          "label": "Sovereign Human Launch"
+        },
+        {
+          "value": "400 km",
+          "label": "Low Earth Orbit"
+        },
+        {
+          "value": "₹20,193 Cr",
+          "label": "8-Mission Program"
+        },
+        {
+          "value": "2028",
+          "label": "BAS-1 First Module"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Joining the Elite 4-Nation Human Spaceflight Club",
+          "body": "In over six decades of space exploration, only three nations — the United States, Russia, and China — have independently launched humans into orbit and brought them safely home. ISRO's Gaganyaan program elevates India into this rare tier using a fully human-rated HLVM3 launch vehicle and an indigenous orbital Crew Module."
+        },
+        {
+          "heading": "Vyommitra & Zero-Compromise Crew Safety",
+          "body": "Before Indian astronauts fly, ISRO's half-humanoid AI robot Vyommitra will fly aboard uncrewed missions to validate the indigenous Environmental Control and Life Support System (ECLSS), thermal re-entry shield, and 10-parachute Indian Ocean recovery sequence alongside the flight-tested Crew Escape System."
+        },
+        {
+          "heading": "The ₹20,193 Crore Bridge to Bharatiya Antariksh Station (BAS-1)",
+          "body": "Rather than stopping at one flight, the Union Cabinet expanded Gaganyaan to 8 missions through 2028 — directly funding BAS-1, the inaugural module of India's permanent 5-module space station targeted for full completion by 2035."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Department of Space",
+        "ISRO Human Space Flight Centre (HSFC)",
+        "IN-SPACe Decadal Vision Report"
+      ],
+      "cover": "/assets/covers/D10L4_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "bharatiya-antariksh-station-bas-2035-india-44b-space-economy-2026",
+      "title": "Beyond Gaganyaan: How BAS-2035 & Reusable Rockets Are Building India's $44 Billion Space Economy",
+      "category": "Space & Economy",
+      "series": "ISRO Frontier",
+      "date": "2026-12-31",
+      "readTime": "5 min read",
+      "summary": "As the ISS approaches retirement, India's Bharatiya Antariksh Station (BAS-1 in 2028) and 250+ space startups are turning frugal orbital engineering into a $44B growth engine.",
+      "keyStats": [
+        {
+          "value": "$44B",
+          "label": "2033 Space Economy Goal"
+        },
+        {
+          "value": "250+",
+          "label": "Indian Space Startups"
+        },
+        {
+          "value": "5 Modules",
+          "label": "Full BAS-2035 Station"
+        },
+        {
+          "value": "2040",
+          "label": "Crewed Moon Target"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Strategic Timing as the ISS Retires",
+          "body": "With the International Space Station slated for decommissioning around 2030, launching India's BAS-1 base module in 2028 gives New Delhi rare sovereign microgravity infrastructure — attracting international research partnerships across medicine, materials science, and space biology."
+        },
+        {
+          "heading": "Industrial Spillover Across 500+ Indian Vendors",
+          "body": "Human-rated spaceflight forces domestic suppliers — from HAL and L&T to agile private startups — to achieve world-leading quality certifications, accelerating India's journey from a 2% global space share ($8.4B) toward 8% ($44B) by 2033."
+        },
+        {
+          "heading": "From Low Earth Orbit to an Indian Footprint on the Moon (2040)",
+          "body": "Combining Gaganyaan life-support, SpaDeX orbital docking, Chandrayaan-4 sample return, and the reusable Soorya NGLV rocket forms a cohesive, step-by-step architecture for India's 2040 crewed lunar mission."
+        }
+      ],
+      "sources": [
+        "IN-SPACe & Department of Space",
+        "ISRO Official Roadmap Briefings",
+        "Press Information Bureau (PIB)"
+      ],
+      "cover": "/assets/covers/D10L4_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "zojila-tunnel-14km-asia-longest-ladakh-all-weather-2026",
       "title": "Zojila Tunnel (14.15 km, ₹6,809 Cr): How Asia's Longest High-Altitude Tunnel Permanently Ends Ladakh's Winter Isolation",
@@ -53,7 +149,7 @@
         "Ministry of Road Transport and Highways"
       ],
       "cover": "/assets/covers/D10L3_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "india-himalayan-tunnel-shield-zojila-atal-shinkunla-2026",
