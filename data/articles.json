@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2027-01-01T06:51:37+05:30"
+    "lastUpdated": "2027-01-01T06:59:03+05:30"
   },
   "articles": [
+    {
+      "id": "india-electronics-export-35-billion-99-percent-made-in-india-2027",
+      "title": "From 78% Importer to 99.2% Made in India: How Electronics Became India's $35B+ Top-3 Export Engine",
+      "category": "Economy & Manufacturing",
+      "series": "India Rising Economy",
+      "date": "2027-01-01",
+      "readTime": "6 min read",
+      "summary": "Scaling from 2 factories in 2014 to 200+ units and $35B+ in annual exports, India's electronics boom is reshaping global China+1 supply chains.",
+      "keyStats": [
+        {
+          "value": "99.2%",
+          "label": "Made in India Mobiles"
+        },
+        {
+          "value": "$35B+",
+          "label": "Annual Exports"
+        },
+        {
+          "value": "200+",
+          "label": "Manufacturing Units"
+        },
+        {
+          "value": "$500B",
+          "label": "2030 NITI Aayog Goal"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "A Historic Decade-Long Reversal",
+          "body": "In 2014–15, India imported nearly 78% of its mobile phones and operated just two manufacturing units. Today, 99.2% of mobile phones sold in India are domestically manufactured across 200+ factories — catapulting electronics into India's Top-3 merchandise exports at $35B+."
+        },
+        {
+          "heading": "Apple, Tata Electronics & Dixon Lead the China+1 Wave",
+          "body": "Anchored by Tamil Nadu's Hosur-Sriperumbudur corridor and Noida's massive electronics hub, global OEMs and Indian EMS leaders have created over 12 lakh direct and indirect jobs while proving India can ship flagship hardware globally at scale."
+        },
+        {
+          "heading": "Component PLI 2.0: Capturing the Next $400 Billion",
+          "body": "To reach NITI Aayog's $500 billion production goal by 2030, India is now pivoting aggressively from final assembly to deep component manufacturing — localizing displays, multi-layer PCBs, camera modules, and semiconductor fabs."
+        }
+      ],
+      "sources": [
+        "Ministry of Electronics & IT (MeitY)",
+        "NITI Aayog Electronics Manufacturing Report",
+        "Press Information Bureau (PIB)"
+      ],
+      "cover": "/assets/covers/D11L5_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "india-vs-china-vs-vietnam-global-factory-shift-pli-2030-2027",
+      "title": "India vs China vs Vietnam: Why Only India Has the Scale to Become the World's Next Electronics Factory",
+      "category": "Economy & Geopolitics",
+      "series": "India Rising Economy",
+      "date": "2027-01-01",
+      "readTime": "5 min read",
+      "summary": "Comparing demographics, tariffs, logistics, and Component PLI 2.0 to see why multinational hardware giants are betting on India for the next 20 years.",
+      "keyStats": [
+        {
+          "value": "$115B+",
+          "label": "Current Output"
+        },
+        {
+          "value": "35–45%",
+          "label": "Target Local Value-Add"
+        },
+        {
+          "value": "5.5M+",
+          "label": "2030 Projected Jobs"
+        },
+        {
+          "value": "Top-3",
+          "label": "India Export Rank"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why Smaller China+1 Hubs Hit Capacity Ceilings",
+          "body": "Southeast Asian hubs like Vietnam absorbed the first wave of supply-chain diversification, but finite labor pools and grid constraints limit their ability to absorb massive multi-hundred-billion-dollar hardware shifts."
+        },
+        {
+          "heading": "India's Twin Advantage: Scale Plus Domestic Demand",
+          "body": "India offers global manufacturers both a young, abundant engineering and factory workforce and one of the world's largest, fastest-growing domestic electronics markets — paired with trusted trade alignment with the US, EU, and Japan."
+        },
+        {
+          "heading": "Infrastructure Completing the Loop",
+          "body": "With Dedicated Freight Corridors, expressways, and deep-water mega ports like Vadhavan cutting logistics costs from 13% toward single digits, India's manufacturing competitiveness is reaching an inflection point."
+        }
+      ],
+      "sources": [
+        "NITI Aayog",
+        "Ministry of Commerce & Industry",
+        "ICEA & MeitY Export Statistics"
+      ],
+      "cover": "/assets/covers/D11L5_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "isro-bharatiya-antariksh-station-bas1-2028-spadex-docking-2027",
       "title": "ISRO's Bharatiya Antariksh Station (BAS-1) Explained: How SpaDeX Docking Unlocks India's 2028 Space Station",
@@ -53,7 +149,7 @@
         "Department of Space Vision 2040"
       ],
       "cover": "/assets/covers/D11L4_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "bas-vs-iss-vs-tiangong-india-44-billion-space-economy-2027",

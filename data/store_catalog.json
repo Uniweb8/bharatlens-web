@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d11l5-india-electronics-export-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #36 • 35% OFF",
+      "title": "India vs China Manufacturing Shift ($35B+ Electronics Export & PLI 2.0) — Global Dossier #36 (PDF)",
+      "shortTitle": "India vs China Electronics Manufacturing Shift Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page economic intelligence dossier analyzing India's leap from 78% mobile import dependence to 99.2% local manufacturing, $35B+ electronics exports, Component PLI 2.0, and the $500B Vision 2030 roadmap.",
+      "description": "6-page economic intelligence dossier analyzing India's leap from 78% mobile import dependence to 99.2% local manufacturing, $35B+ electronics exports, Component PLI 2.0, and the $500B Vision 2030 roadmap.",
+      "cover": "/assets/covers/D11L5_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D11L5_India_vs_China_Electronics_Export_2027.pdf",
+      "previewUrl": "/notes/BharatLens_D11L5_India_vs_China_Electronics_Export_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Make in India",
+        "PLI",
+        "Electronics Export",
+        "China+1"
+      ]
+    },
+    {
+      "id": "kit-d11l5-india-electronics-export-4file-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "India vs China Electronics Shift ($35B+ Export & PLI 2.0) — 4-File Research Kit",
+      "shortTitle": "India Electronics Export Boom — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file economic kit covering India's 99.2% mobile localization, $35B+ exports, Component PLI 2.0, India vs China vs Vietnam & $500B Vision 2030.",
+      "description": "Complete 4-file economic kit covering India's 99.2% mobile localization, $35B+ exports, Component PLI 2.0, India vs China vs Vietnam & $500B Vision 2030.",
+      "cover": "/assets/covers/kit_D11L5_India_Electronics_Export_2027_cover.png",
+      "fileUrl": "/kits/BharatLens_D11L5_India_Electronics_Export_2027_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D11L5_India_vs_China_Electronics_Export_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "Make in India",
+        "PLI",
+        "Electronics Export",
+        "China+1"
+      ]
+    },
+    {
       "id": "note-d11l4-isro-bas1-spadex-2027",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -3162,5 +3219,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2027-01-01T06:51:37+05:30"
+  "lastUpdated": "2027-01-01T06:59:03+05:30"
 }
