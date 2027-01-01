@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2027-01-01T06:28:56+05:30"
+    "lastUpdated": "2027-01-01T06:36:41+05:30"
   },
   "articles": [
+    {
+      "id": "upi-global-16-billion-monthly-7-nations-digital-diplomacy-2027",
+      "title": "UPI Goes Global: How 16 Billion+ Monthly Transactions Turned India's Payment Rail into a Geopolitical Superpower",
+      "category": "Economy & Fintech",
+      "series": "India Rising Economy",
+      "date": "2027-01-01",
+      "readTime": "6 min read",
+      "summary": "Processing nearly 49% of the world's real-time payments with zero merchant fees, India's UPI is now live across 7+ nations and reshaping global financial infrastructure.",
+      "keyStats": [
+        {
+          "value": "16B+/mo",
+          "label": "Monthly Transactions"
+        },
+        {
+          "value": "₹23L+ Cr",
+          "label": "Monthly Value"
+        },
+        {
+          "value": "~49%",
+          "label": "Global Real-Time Share"
+        },
+        {
+          "value": "7+ Nations",
+          "label": "Live Global Rollout"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "From Street Carts to the Eiffel Tower: UPI's Unmatched Scale",
+          "body": "What began as a domestic bank-to-bank API in 2016 has evolved into the largest real-time payment network on Earth. Crossing 16 billion monthly transactions worth over ₹23 lakh crore, UPI now accounts for roughly half of all instant digital payments globally."
+        },
+        {
+          "heading": "NPCI International & BIS Project Nexus",
+          "body": "With live merchant acceptance and P2P corridors spanning France, UAE, Singapore, Mauritius, Sri Lanka, Nepal, and Bhutan — alongside multilateral integration through BIS Project Nexus with ASEAN — Indian travelers and the global diaspora can settle payments in seconds instead of days."
+        },
+        {
+          "heading": "Exporting Digital Public Infrastructure (DPI) to the Global South",
+          "body": "Unlike proprietary Western card networks charging 2–3% merchant fees, India is helping partner nations across Africa and Latin America build sovereign UPI-style rails — cementing New Delhi's leadership in 21st-century digital diplomacy."
+        }
+      ],
+      "sources": [
+        "National Payments Corporation of India (NPCI)",
+        "Reserve Bank of India (RBI)",
+        "ACI Worldwide Prime Time for Real-Time Report"
+      ],
+      "cover": "/assets/covers/D11L2_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "upi-vs-visa-mastercard-zero-mdr-global-card-disruption-2027",
+      "title": "UPI vs Visa & Mastercard: Why Zero-MDR Public Rails Are Challenging the Global Card Duopoly",
+      "category": "Economy & Fintech",
+      "series": "India Rising Economy",
+      "date": "2027-01-01",
+      "readTime": "5 min read",
+      "summary": "By replacing paid POS terminals and 2–3% interchange tolls with open APIs and zero-cost QR codes, India's UPI model is rewriting the economics of global retail finance.",
+      "keyStats": [
+        {
+          "value": "0% MDR",
+          "label": "Standard UPI Merchant Fee"
+        },
+        {
+          "value": "2–3%",
+          "label": "Legacy Card Toll"
+        },
+        {
+          "value": "70% Cut",
+          "label": "Remittance Fee Savings"
+        },
+        {
+          "value": "20+ Nations",
+          "label": "NIPL Active Pipeline"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The Hidden Tax of Legacy Card Networks",
+          "body": "For decades, global retail commerce ran on closed card networks that extracted 1.5% to 3% on every swipe — a multi-billion-dollar toll disproportionately hurting small merchants and emerging economies."
+        },
+        {
+          "heading": "Credit Line on UPI & UPI Lite: Closing the Final Gap",
+          "body": "With pre-sanctioned bank Credit Lines now running directly over UPI QR codes and UPI Lite handling instant offline micro-payments, UPI is competing head-to-head with high-margin credit card ecosystems."
+        },
+        {
+          "heading": "Why Emerging Economies Prefer India's DPI Blueprint",
+          "body": "Developing nations want domestic data sovereignty and low-cost inclusion without surrendering payment tolls to foreign monopolies — making India's open DPI stack an irresistible alternative."
+        }
+      ],
+      "sources": [
+        "RBI Annual Payment Systems Report",
+        "NPCI International Briefings",
+        "IMF Fintech & DPI Working Papers"
+      ],
+      "cover": "/assets/covers/D11L2_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "ins-vikrant-26-rafale-m-63000cr-indian-navy-deal-2027",
       "title": "INS Vikrant + 26 Rafale-M Explained: How India's ₹63,000 Cr Naval Deal Locks In Indian Ocean Dominance",
@@ -53,7 +149,7 @@
         "Cochin Shipyard & MoD Annual Reports"
       ],
       "cover": "/assets/covers/D11L1_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "dual-carrier-battle-group-india-3rd-aircraft-carrier-iac2-2027",

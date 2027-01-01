@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d11l2-upi-global-fintech-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #33 • 35% OFF",
+      "title": "UPI Global Expansion (16B+/Month & 7+ Nations) — Global Dossier #33 (PDF)",
+      "shortTitle": "UPI Global & India's Digital Public Infrastructure Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page economic intelligence dossier analyzing UPI's 16B+ monthly transactions, ~49% global real-time share, NIPL's 7+ country rollout, Project Nexus, and the challenge to legacy Western card duopolies.",
+      "description": "6-page economic intelligence dossier analyzing UPI's 16B+ monthly transactions, ~49% global real-time share, NIPL's 7+ country rollout, Project Nexus, and the challenge to legacy Western card duopolies.",
+      "cover": "/assets/covers/D11L2_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D11L2_UPI_Global_Fintech_Superpower_2027.pdf",
+      "previewUrl": "/notes/BharatLens_D11L2_UPI_Global_Fintech_Superpower_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "UPI",
+        "NPCI",
+        "Digital Public Infrastructure",
+        "Economy"
+      ]
+    },
+    {
+      "id": "kit-d11l2-upi-global-fintech-4file-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "UPI Global Expansion & DPI Superpower — 4-File Time-Saver Research Kit",
+      "shortTitle": "UPI Global Expansion — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file fintech analyst kit covering UPI's 16B+ monthly transactions, 7+ country live rollout, Project Nexus & card network disruption.",
+      "description": "Complete 4-file fintech analyst kit covering UPI's 16B+ monthly transactions, 7+ country live rollout, Project Nexus & card network disruption.",
+      "cover": "/assets/covers/kit_D11L2_UPI_Global_Fintech_2027_cover.png",
+      "fileUrl": "/kits/BharatLens_D11L2_UPI_Global_Fintech_2027_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D11L2_UPI_Global_Fintech_Superpower_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "UPI",
+        "NPCI",
+        "Digital Public Infrastructure",
+        "Economy"
+      ]
+    },
+    {
       "id": "note-d11l1-ins-vikrant-rafale-m-2027",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -2991,5 +3048,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2027-01-01T06:28:56+05:30"
+  "lastUpdated": "2027-01-01T06:36:41+05:30"
 }
