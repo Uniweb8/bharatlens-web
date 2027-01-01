@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2027-01-01T06:36:41+05:30"
+    "lastUpdated": "2027-01-01T06:44:25+05:30"
   },
   "articles": [
+    {
+      "id": "drdo-1500km-hypersonic-missile-lrashm-elite-4-nation-club-2027",
+      "title": "DRDO's 1,500 km Hypersonic Missile Explained: How India Joined the Elite 4-Nation Club with LRAShM",
+      "category": "Defense & Science",
+      "series": "Atmanirbhar Defense",
+      "date": "2027-01-01",
+      "readTime": "6 min read",
+      "summary": "Flying past Mach 5 with mid-air maneuvering glide over 1,500+ km, DRDO's indigenous LRAShM puts India alongside the USA, Russia, and China in long-range hypersonic strike.",
+      "keyStats": [
+        {
+          "value": "1,500+ km",
+          "label": "Operational Range"
+        },
+        {
+          "value": "Mach 5+",
+          "label": "Hypersonic Speed"
+        },
+        {
+          "value": "4th Nation",
+          "label": "Global Elite Club"
+        },
+        {
+          "value": "100%",
+          "label": "Indigenous DRDO"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "A Defining Milestone from Dr. APJ Abdul Kalam Island",
+          "body": "India's successful flight trial of its indigenous Long-Range Anti-Ship Hypersonic Missile (LRAShM) demonstrated precision terminal maneuvers at Mach 5+ speeds over 1,500 kilometers — placing India in an exclusive club previously restricted to the United States, Russia, and China."
+        },
+        {
+          "heading": "Why Hypersonic Glide Defeats Legacy Missile Defense",
+          "body": "Unlike high-arc ballistic missiles easily tracked by early-warning radars, hypersonic glide vehicles skim through the upper atmosphere at over 6,000 km/h while banking unpredictably — giving adversary warship defenses mere seconds to respond."
+        },
+        {
+          "heading": "Tri-Service Maritime & Strategic Deterrence",
+          "body": "Developed at DRDO's Dr. APJ Abdul Kalam Missile Complex in Hyderabad with Indian industry partners, LRAShM creates an impenetrable 1,500 km anti-access umbrella across the Bay of Bengal, Arabian Sea, and Malacca Strait approaches."
+        }
+      ],
+      "sources": [
+        "Defence Research and Development Organisation (DRDO)",
+        "Press Information Bureau (PIB)",
+        "Ministry of Defence Releases"
+      ],
+      "cover": "/assets/covers/D11L3_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "hypersonic-vs-supersonic-brahmos-india-layered-missile-shield-2027",
+      "title": "Hypersonic LRAShM vs Supersonic BrahMos-NG: Inside India's Layered Missile Deterrence Architecture",
+      "category": "Defense & Science",
+      "series": "Atmanirbhar Defense",
+      "date": "2027-01-01",
+      "readTime": "5 min read",
+      "summary": "How DRDO is combining 1,500 km hypersonic glide missiles with compact Mach 3.5 BrahMos-NG salvos and Project Kusha interceptors to dominate Indo-Pacific deterrence.",
+      "keyStats": [
+        {
+          "value": "Mach 3.5",
+          "label": "BrahMos-NG Cruise"
+        },
+        {
+          "value": "Mach 5+",
+          "label": "LRAShM Hypersonic"
+        },
+        {
+          "value": ">2,000°C",
+          "label": "Thermal Shield Limit"
+        },
+        {
+          "value": "HSTDV",
+          "label": "Scramjet Roadmap"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Complementary Roles: Tactical Salvo vs Strategic Standoff",
+          "body": "BrahMos-NG excels as a compact, high-volume Mach 3.5 tactical weapon carried in 5-missile salvos on fighters. LRAShM extends India's reach to 1,500+ km at Mach 5+, threatening high-value adversary naval assets far beyond carrier aircraft range."
+        },
+        {
+          "heading": "Mastering Extreme Thermal & Plasma Physics",
+          "body": "Sustaining Mach 5+ atmospheric flight generates temperatures exceeding 2,000°C and ionized plasma that blocks conventional radio signals. Mastering indigenous carbon-carbon composites and terminal guidance represents a generational leap for Indian aerospace."
+        },
+        {
+          "heading": "Next Frontier: Air-Breathing Scramjet Cruise Missiles",
+          "body": "Building on the HSTDV demonstrator, DRDO's next horizon is sustained air-breathing scramjet propulsion — giving India full-spectrum command across subsonic, supersonic, and hypersonic strike domains."
+        }
+      ],
+      "sources": [
+        "DRDO Technology Focus Briefs",
+        "Ministry of Defence Annual Reports",
+        "PIB Strategic Systems Releases"
+      ],
+      "cover": "/assets/covers/D11L3_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "upi-global-16-billion-monthly-7-nations-digital-diplomacy-2027",
       "title": "UPI Goes Global: How 16 Billion+ Monthly Transactions Turned India's Payment Rail into a Geopolitical Superpower",
@@ -53,7 +149,7 @@
         "ACI Worldwide Prime Time for Real-Time Report"
       ],
       "cover": "/assets/covers/D11L2_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "upi-vs-visa-mastercard-zero-mdr-global-card-disruption-2027",
