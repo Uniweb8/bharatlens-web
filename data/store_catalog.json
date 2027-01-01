@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d11l4-isro-bas1-spadex-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #35 • 35% OFF",
+      "title": "ISRO Bharatiya Antariksh Station (BAS-1) & SpaDeX Docking — Global Dossier #35 (PDF)",
+      "shortTitle": "ISRO BAS-1 Space Station & SpaDeX Docking Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page space policy dossier detailing ISRO's SpaDeX orbital docking mastery, Cabinet-approved BAS-1 2028 base module, 52-tonne 5-module 2035 architecture, and India's post-ISS orbital economy opportunity.",
+      "description": "6-page space policy dossier detailing ISRO's SpaDeX orbital docking mastery, Cabinet-approved BAS-1 2028 base module, 52-tonne 5-module 2035 architecture, and India's post-ISS orbital economy opportunity.",
+      "cover": "/assets/covers/D11L4_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D11L4_ISRO_BAS1_SpaDeX_Space_Station_2027.pdf",
+      "previewUrl": "/notes/BharatLens_D11L4_ISRO_BAS1_SpaDeX_Space_Station_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "ISRO",
+        "BAS-1",
+        "SpaDeX",
+        "Space Station"
+      ]
+    },
+    {
+      "id": "kit-d11l4-isro-bas1-spadex-4file-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "ISRO BAS-1 Space Station & SpaDeX Docking — 4-File Time-Saver Research Kit",
+      "shortTitle": "ISRO BAS-1 & SpaDeX — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file space analyst kit covering ISRO's SpaDeX docking club entry, BAS-1 2028 launch, 52-tonne 5-module blueprint & ISS vs Tiangong vs BAS comparison.",
+      "description": "Complete 4-file space analyst kit covering ISRO's SpaDeX docking club entry, BAS-1 2028 launch, 52-tonne 5-module blueprint & ISS vs Tiangong vs BAS comparison.",
+      "cover": "/assets/covers/kit_D11L4_ISRO_BAS1_SpaDeX_2027_cover.png",
+      "fileUrl": "/kits/BharatLens_D11L4_ISRO_BAS1_SpaDeX_2027_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D11L4_ISRO_BAS1_SpaDeX_Space_Station_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "ISRO",
+        "BAS-1",
+        "SpaDeX",
+        "Space Station"
+      ]
+    },
+    {
       "id": "note-d11l3-drdo-hypersonic-lrashm-2027",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -3105,5 +3162,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2027-01-01T06:44:25+05:30"
+  "lastUpdated": "2027-01-01T06:51:37+05:30"
 }

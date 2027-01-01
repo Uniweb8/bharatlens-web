@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2027-01-01T06:44:25+05:30"
+    "lastUpdated": "2027-01-01T06:51:37+05:30"
   },
   "articles": [
+    {
+      "id": "isro-bharatiya-antariksh-station-bas1-2028-spadex-docking-2027",
+      "title": "ISRO's Bharatiya Antariksh Station (BAS-1) Explained: How SpaDeX Docking Unlocks India's 2028 Space Station",
+      "category": "Space & Science",
+      "series": "ISRO Space Frontier",
+      "date": "2027-01-01",
+      "readTime": "6 min read",
+      "summary": "After joining the elite 4-nation orbital docking club via SpaDeX, ISRO is accelerating toward launching the BAS-1 base module in 2028 and a 52-tonne 5-module station by 2035.",
+      "keyStats": [
+        {
+          "value": "2028",
+          "label": "BAS-1 Module Launch"
+        },
+        {
+          "value": "52 Tonnes",
+          "label": "Full 5-Module Mass"
+        },
+        {
+          "value": "4th Nation",
+          "label": "Orbital Docking Club"
+        },
+        {
+          "value": "400 km",
+          "label": "Low Earth Orbit"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why SpaDeX Was the Hardest Missing Piece",
+          "body": "Joining two spacecraft hurtling through orbit at 28,000 km/h requires autonomous laser-guided rendezvous and millimeter-level docking control. By mastering SpaDeX and the indigenous Bharatiya Docking System (BDS), ISRO joined only the USA, Russia, and China in orbital assembly capability."
+        },
+        {
+          "heading": "Inside the 5-Module, 52-Tonne BAS Blueprint",
+          "body": "Beginning with the Cabinet-approved BAS-1 base module in 2028, India will assemble five pressurized modules — core habitat, science labs, robotic arm, and airlock — orbiting ~400 km above Earth and hosting 3 to 6 Indian Gaganyatris."
+        },
+        {
+          "heading": "India's Post-ISS Strategic Opportunity",
+          "body": "With the International Space Station slated for retirement around 2030, BAS positions India as a premier, cost-effective microgravity research hub for pharmaceuticals, materials science, and partner nations across the Global South."
+        }
+      ],
+      "sources": [
+        "Indian Space Research Organisation (ISRO)",
+        "Press Information Bureau (PIB) — Union Cabinet",
+        "Department of Space Vision 2040"
+      ],
+      "cover": "/assets/covers/D11L4_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "bas-vs-iss-vs-tiangong-india-44-billion-space-economy-2027",
+      "title": "BAS vs ISS vs Tiangong: How India's Space Station Anchors a $44 Billion Commercial Space Economy",
+      "category": "Space & Economy",
+      "series": "ISRO Space Frontier",
+      "date": "2027-01-01",
+      "readTime": "5 min read",
+      "summary": "Comparing India's 52-tonne Bharatiya Antariksh Station against the retiring ISS and China's Tiangong — and how IN-SPACe startups will commercialize microgravity.",
+      "keyStats": [
+        {
+          "value": "$44B",
+          "label": "India 2033 Space Goal"
+        },
+        {
+          "value": "3–6 Crew",
+          "label": "BAS Habitat Capacity"
+        },
+        {
+          "value": "2030",
+          "label": "Projected ISS De-Orbit"
+        },
+        {
+          "value": "200+",
+          "label": "Indian Space Startups"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "A Smart, Cost-Disciplined 52-Tonne Architecture",
+          "body": "Rather than replicating the $150B+ legacy costs of the 420-tonne ISS, ISRO's 52-tonne modular design focuses on modern avionics, automated docking, and reusable NGLV (Soorya) launches to maximize science per rupee."
+        },
+        {
+          "heading": "Private Industry & Cargo Resupply via IN-SPACe",
+          "body": "India's booming private space ecosystem — spanning Skyroot, Agnikul, Pixxel, and dozens of aerospace MSMEs — is slated to build experimental payloads, orbital logistics modules, and ground-control services for BAS."
+        },
+        {
+          "heading": "The Stepping Stone to India's 2040 Crewed Moon Landing",
+          "body": "Long-duration stays aboard BAS will validate indigenous regenerative life-support systems and radiation shielding — essential prerequisites before ISRO sends an Indian astronaut to the Moon by 2040."
+        }
+      ],
+      "sources": [
+        "IN-SPACe Decadal Vision Report",
+        "ISRO Public Briefings",
+        "Department of Space Annual Report"
+      ],
+      "cover": "/assets/covers/D11L4_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "drdo-1500km-hypersonic-missile-lrashm-elite-4-nation-club-2027",
       "title": "DRDO's 1,500 km Hypersonic Missile Explained: How India Joined the Elite 4-Nation Club with LRAShM",
@@ -53,7 +149,7 @@
         "Ministry of Defence Releases"
       ],
       "cover": "/assets/covers/D11L3_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "hypersonic-vs-supersonic-brahmos-india-layered-missile-shield-2027",
