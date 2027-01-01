@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2026-12-31T08:45:17+05:30"
+    "lastUpdated": "2027-01-01T06:28:56+05:30"
   },
   "articles": [
+    {
+      "id": "ins-vikrant-26-rafale-m-63000cr-indian-navy-deal-2027",
+      "title": "INS Vikrant + 26 Rafale-M Explained: How India's ₹63,000 Cr Naval Deal Locks In Indian Ocean Dominance",
+      "category": "Defense & Geopolitics",
+      "series": "Atmanirbhar Defense",
+      "date": "2027-01-01",
+      "readTime": "6 min read",
+      "summary": "Pairing 26 carrier-borne Rafale-M fighters with India's 76% indigenous INS Vikrant delivers 200+ km Meteor BVR reach, RBE2 AESA radar, and 62-jet IAF-Navy logistics synergy.",
+      "keyStats": [
+        {
+          "value": "26 Jets",
+          "label": "22 Single + 4 Twin Trainers"
+        },
+        {
+          "value": "₹63,000 Cr",
+          "label": "Estimated G2G Deal"
+        },
+        {
+          "value": "200+ km",
+          "label": "Meteor BVR Strike Range"
+        },
+        {
+          "value": "76%",
+          "label": "INS Vikrant Indigenous"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Why INS Vikrant Needed a Next-Generation Naval Fighter",
+          "body": "Commissioned as India's first indigenously built 45,000-tonne aircraft carrier from Cochin Shipyard, INS Vikrant needed a high-availability modern fighter wing beyond the aging MiG-29K fleet. After rigorous ski-jump trials at INS Hansa in Goa, Dassault's Rafale-M emerged as the top choice for both INS Vikrant and INS Vikramaditya."
+        },
+        {
+          "heading": "Meteor BVR, AESA Radar & SPECTRA Electronic Warfare",
+          "body": "Equipped with the RBE2-AA Active Electronically Scanned Array (AESA) radar, the battle-proven SPECTRA electronic warfare suite, and 200+ km MBDA Meteor beyond-visual-range missiles, Rafale-M gives Indian Carrier Battle Groups an unprecedented aerial exclusion zone across the Indian Ocean."
+        },
+        {
+          "heading": "62-Jet IAF-Navy Commonality & Bridge to Indigenous TEDBF",
+          "body": "Adding 26 naval Rafale-Ms to the Indian Air Force's 36 Rafales creates a 62-aircraft national fleet sharing M88 engines, spares, and Indian MRO hubs — cutting lifecycle costs while giving DRDO and ADA a secure 15-year runway to mature the indigenous Twin-Engine Deck-Based Fighter (TEDBF)."
+        }
+      ],
+      "sources": [
+        "Press Information Bureau (PIB) — Ministry of Defence",
+        "Indian Navy Public Briefings",
+        "Cochin Shipyard & MoD Annual Reports"
+      ],
+      "cover": "/assets/covers/D11L1_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "dual-carrier-battle-group-india-3rd-aircraft-carrier-iac2-2027",
+      "title": "Dual-Carrier Power vs China's 3-Carrier Navy: Why INS Vikrant + Rafale-M Revives India's 3rd Carrier Debate",
+      "category": "Defense & Geopolitics",
+      "series": "Atmanirbhar Defense",
+      "date": "2027-01-01",
+      "readTime": "5 min read",
+      "summary": "With INS Vikrant and INS Vikramaditya anchoring India's two coasts, naval strategists explain why a repeat indigenous IAC-2 carrier is critical to counter PLA Navy expansion.",
+      "keyStats": [
+        {
+          "value": "2 Active CBGs",
+          "label": "Vikrant + Vikramaditya"
+        },
+        {
+          "value": "90%+ Trade",
+          "label": "India Seaborne Volume"
+        },
+        {
+          "value": "62 Rafales",
+          "label": "Joint IAF + Navy Fleet"
+        },
+        {
+          "value": "IAC-2",
+          "label": "Proposed 3rd Carrier"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The Arithmetic of Sea Control: Why Two Carriers Mean Only One at Sea",
+          "body": "Because aircraft carriers require periodic deep refits and maintenance cycles, a two-carrier navy can reliably guarantee only one Carrier Battle Group deployed on patrol at any given moment. A third indigenous carrier (IAC-2) guarantees permanent simultaneous presence on both the Arabian Sea and Bay of Bengal."
+        },
+        {
+          "heading": "Malacca Strait & Energy Lane Deterrence",
+          "body": "Over 90% of India's trade by volume and the bulk of East Asia's crude oil transit the Indian Ocean. Paired with island airfields in Andaman & Nicobar and Lakshadweep, Rafale-M-equipped carriers project decisive airpower across every maritime choke point."
+        },
+        {
+          "heading": "Reusing Cochin Shipyard's 76% Swadeshi Ecosystem",
+          "body": "Building a repeat INS Vikrant-class IAC-2 leverages over 500 Indian MSMEs, domestic warship-grade steel, and Cochin Shipyard's proven dry-dock expertise — accelerating construction timelines while keeping defense capital inside India's economy."
+        }
+      ],
+      "sources": [
+        "Indian Navy Maritime Security Strategy",
+        "Ministry of Defence / PIB",
+        "Parliamentary Standing Committee on Defence"
+      ],
+      "cover": "/assets/covers/D11L1_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "khavda-30gw-worlds-largest-renewable-energy-park-gujarat-2026",
       "title": "5× the Size of Paris: Inside Gujarat's 30 GW Khavda Renewable Energy Park — The Largest Clean Power Plant on Earth",
@@ -53,7 +149,7 @@
         "Central Electricity Authority (CEA)"
       ],
       "cover": "/assets/covers/D10L5_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "india-500gw-clean-energy-green-hydrogen-import-bill-2030-2026",
