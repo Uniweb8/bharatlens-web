@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d12l4-isro-shukrayaan1-venus-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #40 • 35% OFF",
+      "title": "ISRO Shukrayaan-1 (₹1,236 Cr Venus Orbiter Mission 2028) — Global Dossier #40 (PDF)",
+      "shortTitle": "ISRO Shukrayaan-1 Venus Mission Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page space science dossier analyzing India's Union Cabinet-approved Venus Orbiter Mission (Shukrayaan-1), its ₹1,236 Cr frugal budget, 19 scientific payloads including S-band SAR, aerobraking, and climate lessons for Earth.",
+      "description": "6-page space science dossier analyzing India's Union Cabinet-approved Venus Orbiter Mission (Shukrayaan-1), its ₹1,236 Cr frugal budget, 19 scientific payloads including S-band SAR, aerobraking, and climate lessons for Earth.",
+      "cover": "/assets/covers/D12L4_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D12L4_ISRO_Shukrayaan1_Venus_Mission_2027.pdf",
+      "previewUrl": "/notes/BharatLens_D12L4_ISRO_Shukrayaan1_Venus_Mission_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "ISRO",
+        "Shukrayaan-1",
+        "Venus Mission",
+        "Space Science"
+      ]
+    },
+    {
+      "id": "kit-d12l4-isro-shukrayaan1-venus-4file-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "ISRO Shukrayaan-1 (₹1,236 Cr Venus Mission 2028) — 4-File Research Kit",
+      "shortTitle": "ISRO Shukrayaan-1 Venus Mission — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file space kit covering ISRO's Cabinet-approved ₹1,236 Cr Shukrayaan-1 Venus Orbiter, 19 payloads, SAR radar, aerobraking & Earth climate lessons.",
+      "description": "Complete 4-file space kit covering ISRO's Cabinet-approved ₹1,236 Cr Shukrayaan-1 Venus Orbiter, 19 payloads, SAR radar, aerobraking & Earth climate lessons.",
+      "cover": "/assets/covers/kit_D12L4_ISRO_Shukrayaan1_Venus_2027_cover.png",
+      "fileUrl": "/kits/BharatLens_D12L4_ISRO_Shukrayaan1_Venus_2027_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D12L4_ISRO_Shukrayaan1_Venus_Mission_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "ISRO",
+        "Shukrayaan-1",
+        "Venus Mission",
+        "Space Science"
+      ]
+    },
+    {
       "id": "note-d12l3-drdo-pinaka-export-2027",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -3390,5 +3447,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2027-01-02T08:17:29+05:30"
+  "lastUpdated": "2027-01-02T08:27:18+05:30"
 }

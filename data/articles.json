@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2027-01-02T08:17:29+05:30"
+    "lastUpdated": "2027-01-02T08:27:18+05:30"
   },
   "articles": [
+    {
+      "id": "isro-shukrayaan-1-venus-orbiter-mission-1236cr-2028-explained-2027",
+      "title": "ISRO Shukrayaan-1 Explained: Inside India's ₹1,236 Cr Venus Mission Launching in March 2028",
+      "category": "Space & Science",
+      "series": "ISRO Space Frontier",
+      "date": "2027-01-02",
+      "readTime": "6 min read",
+      "summary": "Approved by the Union Cabinet at just ₹1,236 Cr, ISRO's Venus Orbiter Mission packs 19 payloads, S-band SAR radar, and first-ever aerobraking to unlock Venus's 465°C mysteries.",
+      "keyStats": [
+        {
+          "value": "₹1,236 Cr",
+          "label": "Approved Budget"
+        },
+        {
+          "value": "Mar 2028",
+          "label": "LVM3 Launch Window"
+        },
+        {
+          "value": "19 Payloads",
+          "label": "SAR & Climate Suite"
+        },
+        {
+          "value": "465°C",
+          "label": "Venus Surface Temp"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Moon, Mars, Sun — And Now Planet Venus",
+          "body": "Following Chandrayaan-3, Mangalyaan, and Aditya-L1, the Union Cabinet cleared ₹1,236 crore for ISRO's Venus Orbiter Mission (Shukrayaan-1), scheduled to ride the LVM3 rocket in March 2028 on a 112-day voyage to Earth's closest planetary neighbor."
+        },
+        {
+          "heading": "Seeing Through 465°C Acid Clouds with Indigenous SAR",
+          "body": "Carrying 16 Indian, 2 collaborative, and 1 international payload — led by an indigenous S-band Synthetic Aperture Radar (VSAR) and subsurface radar — Shukrayaan-1 will map hidden volcanic plains beneath Venus's crushing 92-bar atmosphere."
+        },
+        {
+          "heading": "ISRO's First Aerobraking & Climate Lessons for Earth",
+          "body": "By pioneering atmospheric aerobraking to save fuel and studying how Earth's once-similar twin spiraled into a runaway greenhouse furnace, Shukrayaan-1 will deliver vital planetary climate science at a fraction of Western costs."
+        }
+      ],
+      "sources": [
+        "Indian Space Research Organisation (ISRO)",
+        "Press Information Bureau (PIB) — Union Cabinet",
+        "Department of Space"
+      ],
+      "cover": "/assets/covers/D12L4_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "shukrayaan-1-vs-nasa-davinci-veritas-frugal-deep-space-2027",
+      "title": "Shukrayaan-1 vs NASA & ESA: How ISRO's ₹1,236 Cr Venus Mission Beats Billion-Dollar Rivals to Orbit",
+      "category": "Space & Science",
+      "series": "ISRO Space Frontier",
+      "date": "2027-01-02",
+      "readTime": "5 min read",
+      "summary": "Why India's lean ~$145M Venus Orbiter is on track to reach Venus years ahead of $500M–$1B Western missions while involving 100+ Indian private aerospace MSMEs.",
+      "keyStats": [
+        {
+          "value": "~$145M",
+          "label": "ISRO Frugal Cost"
+        },
+        {
+          "value": "$500M+",
+          "label": "Western Peer Cost"
+        },
+        {
+          "value": "112 Days",
+          "label": "Transfer Cruise"
+        },
+        {
+          "value": "100+",
+          "label": "Indian MSME Vendors"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "The Power of Frugal Deep-Space Architecture",
+          "body": "By reusing proven LVM3 launch heritage and modular spacecraft buses while innovating through aerobraking, ISRO achieves flagship interplanetary science at roughly one-fifth the cost of NASA and ESA counterparts."
+        },
+        {
+          "heading": "First-Mover Science Ahead of the 2030s Venus Wave",
+          "body": "With NASA's VERITAS/DAVINCI and ESA's EnVision pushed into the early 2030s, ISRO's 2028 arrival positions Indian scientists at the forefront of global Venus discovery."
+        },
+        {
+          "heading": "Fueling India's Private Space Supply Chain",
+          "body": "Over 100 Indian aerospace suppliers and university labs are building flight hardware and science instruments for Shukrayaan-1 — expanding deep-space engineering talent across India."
+        }
+      ],
+      "sources": [
+        "ISRO Public Briefings",
+        "Department of Space Annual Report",
+        "IN-SPACe Ecosystem Briefs"
+      ],
+      "cover": "/assets/covers/D12L4_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "drdo-guided-pinaka-75-120km-armenia-france-export-boom-2027",
       "title": "DRDO Guided Pinaka Explained: How India's 75–120 km Swadeshi Rocket System Won Armenia & Caught France's Eye",
@@ -53,7 +149,7 @@
         "Indian Army Artillery Briefs"
       ],
       "cover": "/assets/covers/D12L3_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "guided-pinaka-vs-us-himars-global-artillery-export-market-2027",
