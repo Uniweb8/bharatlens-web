@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2027-01-02T07:50:38+05:30"
+    "lastUpdated": "2027-01-02T08:05:04+05:30"
   },
   "articles": [
+    {
+      "id": "india-700-billion-forex-reserves-fortress-world-4th-largest-2027",
+      "title": "India's $700 Billion Forex Fortress Explained: How RBI Built the World's 4th Largest Financial Shield",
+      "category": "Economy & Finance",
+      "series": "India Rising Economy",
+      "date": "2027-01-02",
+      "readTime": "6 min read",
+      "summary": "From 2 weeks of import cover in 1991 to ~$700B in reserves and 850+ tonnes of gold, discover how RBI engineered one of the strongest macro buffers on Earth.",
+      "keyStats": [
+        {
+          "value": "$700B+",
+          "label": "Peak Forex Milestone"
+        },
+        {
+          "value": "#4 World",
+          "label": "Global Reserve Rank"
+        },
+        {
+          "value": "850+ Ton",
+          "label": "RBI Sovereign Gold"
+        },
+        {
+          "value": "11+ Mo",
+          "label": "Import Cover"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "A 580× Transformation Since 1991",
+          "body": "In 1991, India's foreign exchange reserves plunged to barely $1.2 billion — enough for two weeks of imports. Three decades later, crossing the $700 billion mark made India only the fourth nation globally, after China, Japan, and Switzerland, to build a reserve fortress of this magnitude."
+        },
+        {
+          "heading": "Why RBI Repatriated 100+ Tonnes of Gold Back Home",
+          "body": "Alongside expanding foreign currency assets, the Reserve Bank of India pushed its sovereign gold holdings past 850 tonnes and physically transferred over 100 tonnes from UK vaults back to India — reducing custodial risk and diversifying against geopolitical shocks."
+        },
+        {
+          "heading": "Shielding 7%+ Growth in a Turbulent World",
+          "body": "Backed by $200B+ services exports, $125B+ world-leading diaspora remittances, and Global Bond Index inflows, India's 11+ months of import cover keeps the Rupee among the least volatile major emerging-market currencies."
+        }
+      ],
+      "sources": [
+        "Reserve Bank of India (RBI)",
+        "Ministry of Finance Economic Survey",
+        "World Bank Remittance Data"
+      ],
+      "cover": "/assets/covers/D12L2_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "rbi-gold-repatriation-850-tonnes-dedollarization-india-2027",
+      "title": "850+ Tonnes & Counting: Why RBI's Gold Repatriation Signals a New Era of Financial Sovereignty",
+      "category": "Economy & Finance",
+      "series": "India Rising Economy",
+      "date": "2027-01-02",
+      "readTime": "5 min read",
+      "summary": "Why central banks led by RBI are shifting toward physical domestic gold reserves — and how India's green energy & PLI push could propel reserves toward $1 trillion.",
+      "keyStats": [
+        {
+          "value": "100+ Ton",
+          "label": "Gold Brought Home"
+        },
+        {
+          "value": "$125B+",
+          "label": "Annual Remittances"
+        },
+        {
+          "value": "$1T",
+          "label": "Next Decade Target"
+        },
+        {
+          "value": "Low Vol",
+          "label": "Rupee Stability"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Lessons from Global Reserve Freezes",
+          "body": "Seeing sovereign dollar assets frozen during global conflicts prompted central banks worldwide to rethink reserve custody. Storing physical gold inside domestic vaults guarantees sovereign access during extreme crises."
+        },
+        {
+          "heading": "Balancing Liquidity and Safety",
+          "body": "RBI balances high-liquidity foreign currency assets (~82–85%) for day-to-day market stabilization with an expanding gold cushion (~9–10%) that appreciates during global uncertainty."
+        },
+        {
+          "heading": "The Path Toward $1 Trillion Forex",
+          "body": "As India scales 500 GW of renewable energy to trim its oil import bill and grows electronics and defense exports past $50B+, India's balance of payments is steadily strengthening for the next decade."
+        }
+      ],
+      "sources": [
+        "RBI Half-Yearly Report on Foreign Exchange Reserves",
+        "World Gold Council",
+        "PIB / Ministry of Finance"
+      ],
+      "cover": "/assets/covers/D12L2_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "ins-aridhaman-s4-india-3rd-nuclear-submarine-k4-slbm-2027",
       "title": "INS Aridhaman (S4) Explained: How India's 7,000-Tonne 3rd Nuclear Submarine Doubles Missile Power",
@@ -53,7 +149,7 @@
         "Press Information Bureau (PIB)"
       ],
       "cover": "/assets/covers/D12L1_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "ins-arighaat-vs-ins-aridhaman-india-nuclear-triad-comparison-2027",

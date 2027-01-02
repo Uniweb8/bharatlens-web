@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d12l2-india-700b-forex-fortress-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #38 • 35% OFF",
+      "title": "India's $700B Forex Fortress & 850+ Tonne RBI Gold Strategy — Global Dossier #38 (PDF)",
+      "shortTitle": "India's $700B Forex Reserves & Gold Strategy Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page macroeconomic dossier analyzing India's journey from the 1991 $1.2B balance-of-payments crisis to a ~$700B World #4 forex fortress, RBI's 850+ tonne gold repatriation strategy, and the road to $1 Trillion reserves.",
+      "description": "6-page macroeconomic dossier analyzing India's journey from the 1991 $1.2B balance-of-payments crisis to a ~$700B World #4 forex fortress, RBI's 850+ tonne gold repatriation strategy, and the road to $1 Trillion reserves.",
+      "cover": "/assets/covers/D12L2_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D12L2_India_700B_Forex_Reserves_Fortress_2027.pdf",
+      "previewUrl": "/notes/BharatLens_D12L2_India_700B_Forex_Reserves_Fortress_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "RBI",
+        "Forex Reserves",
+        "Indian Economy",
+        "Gold Reserves"
+      ]
+    },
+    {
+      "id": "kit-d12l2-india-forex-fortress-4file-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "India's $700B Forex Fortress & RBI Gold Strategy — 4-File Research Kit",
+      "shortTitle": "India $700B Forex Fortress — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file macro analyst kit covering India's $700B World #4 forex reserves, 850+ tonne gold repatriation, 1991 vs 2027 comparison & $1T roadmap.",
+      "description": "Complete 4-file macro analyst kit covering India's $700B World #4 forex reserves, 850+ tonne gold repatriation, 1991 vs 2027 comparison & $1T roadmap.",
+      "cover": "/assets/covers/kit_D12L2_India_Forex_Fortress_2027_cover.png",
+      "fileUrl": "/kits/BharatLens_D12L2_India_Forex_Fortress_2027_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D12L2_India_700B_Forex_Reserves_Fortress_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "RBI",
+        "Forex Reserves",
+        "Indian Economy",
+        "Gold Reserves"
+      ]
+    },
+    {
       "id": "note-d12l1-ins-aridhaman-s4-ssbn-2027",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -3276,5 +3333,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2027-01-02T07:50:38+05:30"
+  "lastUpdated": "2027-01-02T08:05:05+05:30"
 }
