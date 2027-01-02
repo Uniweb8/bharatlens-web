@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d12l3-drdo-pinaka-export-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #39 • 35% OFF",
+      "title": "DRDO Guided Pinaka (75–120 km) & Global Export Boom — Global Dossier #39 (PDF)",
+      "shortTitle": "DRDO Guided Pinaka & Artillery Export Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page defense industry dossier covering DRDO's Guided Pinaka (75–120 km), Armenia export delivery, French Army evaluation, ₹10,000+ Cr Indian Army procurement, and India's private-sector artillery ecosystem.",
+      "description": "6-page defense industry dossier covering DRDO's Guided Pinaka (75–120 km), Armenia export delivery, French Army evaluation, ₹10,000+ Cr Indian Army procurement, and India's private-sector artillery ecosystem.",
+      "cover": "/assets/covers/D12L3_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D12L3_DRDO_Pinaka_Guided_Rockets_Export_2027.pdf",
+      "previewUrl": "/notes/BharatLens_D12L3_DRDO_Pinaka_Guided_Rockets_Export_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "Pinaka",
+        "DRDO",
+        "Defence Exports",
+        "Indian Army"
+      ]
+    },
+    {
+      "id": "kit-d12l3-drdo-pinaka-export-4file-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "DRDO Guided Pinaka (75–120 km) & Export Boom — 4-File Research Kit",
+      "shortTitle": "DRDO Guided Pinaka Export — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file defense kit covering DRDO Guided Pinaka, 72-rocket 44-second salvo, Armenia delivery, France evaluation & Pinaka vs HIMARS.",
+      "description": "Complete 4-file defense kit covering DRDO Guided Pinaka, 72-rocket 44-second salvo, Armenia delivery, France evaluation & Pinaka vs HIMARS.",
+      "cover": "/assets/covers/kit_D12L3_DRDO_Pinaka_Export_2027_cover.png",
+      "fileUrl": "/kits/BharatLens_D12L3_DRDO_Pinaka_Export_2027_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D12L3_DRDO_Pinaka_Guided_Rockets_Export_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "Pinaka",
+        "DRDO",
+        "Defence Exports",
+        "Indian Army"
+      ]
+    },
+    {
       "id": "note-d12l2-india-700b-forex-fortress-2027",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -3333,5 +3390,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2027-01-02T08:05:05+05:30"
+  "lastUpdated": "2027-01-02T08:17:29+05:30"
 }
