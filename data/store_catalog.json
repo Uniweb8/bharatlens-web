@@ -61,6 +61,63 @@
   ],
   "products": [
     {
+      "id": "note-d12l1-ins-aridhaman-s4-ssbn-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "GLOBAL DOSSIER #37 • 35% OFF",
+      "title": "INS Aridhaman (S4) & India's 3-SSBN Nuclear Triad — Global Dossier #37 (PDF)",
+      "shortTitle": "INS Aridhaman (S4) Nuclear Submarine Dossier (6-Page PDF)",
+      "priceInr": 19,
+      "price": 19,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "6-Page A4 Executive PDF • Dual INR/USD • Primary-Source Verified",
+      "summary": "6-page strategic security dossier analyzing India's 3rd indigenous nuclear submarine INS Aridhaman (S4), its 7,000-tonne stretched hull with 8 K-4 SLBM tubes, 24x7 credible second-strike deterrence, and the S5 roadmap.",
+      "description": "6-page strategic security dossier analyzing India's 3rd indigenous nuclear submarine INS Aridhaman (S4), its 7,000-tonne stretched hull with 8 K-4 SLBM tubes, 24x7 credible second-strike deterrence, and the S5 roadmap.",
+      "cover": "/assets/covers/D12L1_art1_cover.jpg",
+      "fileUrl": "/notes/BharatLens_D12L1_INS_Aridhaman_S4_Nuclear_Triad_2027.pdf",
+      "previewUrl": "/notes/BharatLens_D12L1_INS_Aridhaman_S4_Nuclear_Triad_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "INS Aridhaman",
+        "INS Arighaat",
+        "Nuclear Triad",
+        "Indian Navy"
+      ]
+    },
+    {
+      "id": "kit-d12l1-ins-aridhaman-s4-4file-2027",
+      "category": "soft-digital",
+      "categoryName": "Soft Digital Products",
+      "badge": "🚀 4-FILE RESEARCH KIT • 35% OFF",
+      "title": "INS Aridhaman (S4) & 3,500 km K-4 Nuclear Triad — 4-File Research Kit",
+      "shortTitle": "INS Aridhaman (S4) Nuclear SSBN — 4-File Research Kit (ZIP)",
+      "priceInr": 29,
+      "price": 29,
+      "mrpInr": 99,
+      "mrp": 99,
+      "format": "4-File Instant ZIP: 6-Page PDF + 1400×1800 HD Poster PNG + Excel CSV Dataset + 5-Slide Deck PDF",
+      "summary": "Complete 4-file strategic defense kit covering INS Aridhaman (S4), 8 K-4 SLBM tubes, 24x7 nuclear triad doctrine & Project 77 SSN roadmap.",
+      "description": "Complete 4-file strategic defense kit covering INS Aridhaman (S4), 8 K-4 SLBM tubes, 24x7 nuclear triad doctrine & Project 77 SSN roadmap.",
+      "cover": "/assets/covers/kit_D12L1_INS_Aridhaman_S4_2027_cover.png",
+      "fileUrl": "/kits/BharatLens_D12L1_INS_Aridhaman_S4_2027_4File_Research_Kit.zip",
+      "previewUrl": "/notes/BharatLens_D12L1_INS_Aridhaman_S4_Nuclear_Triad_2027.pdf",
+      "requiresShipping": false,
+      "requiresBrief": false,
+      "featured": true,
+      "tags": [
+        "4-File Research Kit",
+        "CSV Dataset",
+        "5-Slide Deck",
+        "INS Aridhaman",
+        "INS Arighaat",
+        "Nuclear Triad",
+        "Indian Navy"
+      ]
+    },
+    {
       "id": "note-d11l5-india-electronics-export-2027",
       "category": "soft-digital",
       "categoryName": "Soft Digital Products",
@@ -3219,5 +3276,5 @@
       "originalYearlyInr": 8999
     }
   ],
-  "lastUpdated": "2027-01-01T06:59:03+05:30"
+  "lastUpdated": "2027-01-02T07:50:38+05:30"
 }

@@ -4,9 +4,105 @@
     "domain": "https://bharatlenshq.com",
     "handle": "@BharatLens_HQ",
     "tagline": "Deep-Dive Analysis on India's Space, Defense, Geopolitics & Economy",
-    "lastUpdated": "2027-01-01T06:59:03+05:30"
+    "lastUpdated": "2027-01-02T07:50:38+05:30"
   },
   "articles": [
+    {
+      "id": "ins-aridhaman-s4-india-3rd-nuclear-submarine-k4-slbm-2027",
+      "title": "INS Aridhaman (S4) Explained: How India's 7,000-Tonne 3rd Nuclear Submarine Doubles Missile Power",
+      "category": "Defense & Geopolitics",
+      "series": "Atmanirbhar Defense",
+      "date": "2027-01-02",
+      "readTime": "6 min read",
+      "summary": "With a stretched 7,000-tonne hull and 8 vertical launch tubes for 3,500 km K-4 SLBMs, INS Aridhaman (S4) completes India's continuous 24×7 at-sea nuclear deterrent.",
+      "keyStats": [
+        {
+          "value": "7,000 Ton",
+          "label": "Stretched SSBN Hull"
+        },
+        {
+          "value": "8 Tubes",
+          "label": "2× Arihant Capacity"
+        },
+        {
+          "value": "3,500 km",
+          "label": "K-4 SLBM Range"
+        },
+        {
+          "value": "6 Nations",
+          "label": "Elite Global SSBN Club"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Doubling Firepower Over INS Arihant & INS Arighaat",
+          "body": "While INS Arihant (S2) and INS Arighaat (S3) proved India's mastery of indigenous nuclear submarine engineering with 6,000-tonne hulls and 4 missile tubes, INS Aridhaman (S4) stretches displacement to ~7,000 tonnes to house 8 vertical launch tubes — capable of carrying up to 8 long-range K-4 SLBMs."
+        },
+        {
+          "heading": "Why 3 SSBNs Guarantee 365-Day Second-Strike Security",
+          "body": "Under naval doctrine's Rule of Three, operating three nuclear ballistic missile submarines ensures at least one silent SSBN remains on deep submerged patrol 365 days a year while sister boats rotate through training and refits — making India's No First Use nuclear shield truly unbreakable."
+        },
+        {
+          "heading": "Indigenous BARC Reactor & Road to Project 77 SSNs",
+          "body": "Powered by an indigenous Pressurized Water Reactor built with BARC and Indian private engineering leaders, INS Aridhaman lays the industrial foundation for India's cleared Project 77 nuclear attack submarines (SSNs) and future 13,500-tonne S5-class boomers."
+        }
+      ],
+      "sources": [
+        "Indian Navy & MoD Briefings",
+        "DRDO Strategic Systems Releases",
+        "Press Information Bureau (PIB)"
+      ],
+      "cover": "/assets/covers/D12L1_art1_cover.jpg",
+      "featured": true
+    },
+    {
+      "id": "ins-arighaat-vs-ins-aridhaman-india-nuclear-triad-comparison-2027",
+      "title": "INS Arighaat vs INS Aridhaman: Inside India's Rapidly Expanding Undersea Nuclear Triad",
+      "category": "Defense & Geopolitics",
+      "series": "Atmanirbhar Defense",
+      "date": "2027-01-02",
+      "readTime": "5 min read",
+      "summary": "A side-by-side technical breakdown comparing INS Arihant, INS Arighaat, and the larger 8-tube INS Aridhaman — plus what Project 77 SSNs mean for the Indian Ocean.",
+      "keyStats": [
+        {
+          "value": "4 → 8",
+          "label": "Launch Tube Jump"
+        },
+        {
+          "value": "83 MW",
+          "label": "Indigenous PWR Core"
+        },
+        {
+          "value": "24×7",
+          "label": "At-Sea Deterrence"
+        },
+        {
+          "value": "S5 Class",
+          "label": "13,500-Ton Next Gen"
+        }
+      ],
+      "sections": [
+        {
+          "heading": "Evolution of the Arihant-Class Architecture",
+          "body": "Each successive hull from Visakhapatnam's Ship Building Centre has incorporated quieter propulsion mounts, refined sonar arrays, and higher indigenous content — turning a prototype capability into serial strategic production."
+        },
+        {
+          "heading": "How 3,500 km K-4 SLBMs Protect Indian Patrol Zones",
+          "body": "Longer-range K-4 missiles allow Indian SSBNs to stay deep inside heavily defended Bay of Bengal bastion waters while still holding distant strategic targets at risk — drastically reducing vulnerability to hostile anti-submarine aircraft."
+        },
+        {
+          "heading": "Completing the Undersea Shield with Project 77 SSNs",
+          "body": "Paired with newly cleared indigenous nuclear-powered attack submarines (SSNs) tasked with escorting carriers and hunting adversary subs, India's undersea command is entering the top tier of Indo-Pacific naval powers."
+        }
+      ],
+      "sources": [
+        "Ministry of Defence / PIB",
+        "Indian Navy Maritime Doctrine",
+        "Strategic Defence Reviews"
+      ],
+      "cover": "/assets/covers/D12L1_art2_cover.jpg",
+      "featured": false
+    },
     {
       "id": "india-electronics-export-35-billion-99-percent-made-in-india-2027",
       "title": "From 78% Importer to 99.2% Made in India: How Electronics Became India's $35B+ Top-3 Export Engine",
@@ -53,7 +149,7 @@
         "Press Information Bureau (PIB)"
       ],
       "cover": "/assets/covers/D11L5_art1_cover.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "india-vs-china-vs-vietnam-global-factory-shift-pli-2030-2027",
